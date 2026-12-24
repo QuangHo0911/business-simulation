@@ -110,7 +110,8 @@ function classifyNode(name: string): { bucket: LayerBucket; isNorthWall: boolean
   const isNorthWall =
     n.includes('wall_north') ||
     n.endsWith('_wc_n') ||
-    n.endsWith('parapet_n');
+    n.endsWith('parapet_n') ||
+    n.includes('elev_wall_n');
 
   if (n.startsWith('ghost_')) return { bucket: 'ghost', isNorthWall: false, explodeIndex: 0 };
   if (n.startsWith('ctx_')) return { bucket: 'context', isNorthWall: false, explodeIndex: 0 };
@@ -133,11 +134,18 @@ const TAG_STYLE: Record<string, { bg: string; label: string }> = {
   estimated_assumption: { bg: 'bg-zinc-100 text-zinc-700 border-zinc-200', label: 'Giả định mặc định' },
 };
 
-export const BuildingViewer3D: React.FC = () => {
+export interface BuildingViewer3DProps {
+  presetId?: string;
+  onSelectPreset?: (id: string) => void;
+}
+
+export const BuildingViewer3D: React.FC<BuildingViewer3DProps> = ({ presetId, onSelectPreset }) => {
   const mountRef = useRef<HTMLDivElement | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const [selectedModel, setSelectedModel] = useState<PresetModel>(PRESET_MODELS[0]);
+  const [selectedModel, setSelectedModel] = useState<PresetModel>(
+    () => PRESET_MODELS.find((m) => m.id === presetId) ?? PRESET_MODELS[0]
+  );
   const [customModel, setCustomModel] = useState<{ label: string; url: string } | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -573,6 +581,7 @@ export const BuildingViewer3D: React.FC = () => {
                     setSelectedModel(m);
                     setExplode(0);
                     setHideNorthWall(false);
+                    onSelectPreset?.(m.id);
                   }}
                   className={`rounded-lg border p-2.5 text-left transition-colors ${
                     active

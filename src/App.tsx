@@ -50,7 +50,7 @@ import type {
 } from './types/simulation';
 
 export function App() {
-  const [workspaceMode, setWorkspaceMode] = useState<'simulation' | 'building3d'>('simulation');
+  const [workspaceMode, setWorkspaceMode] = useState<'simulation' | '49-pdc' | '388-nct'>('simulation');
   const [config, setConfig] = useState<SpaceConfig>(DEFAULT_CONFIG);
   const [timeMode, setTimeMode] = useState<TimeMode>('peak');
   const [scenario, setScenario] = useState<RecoveryScenario>('normal');
@@ -243,14 +243,25 @@ export function App() {
             </button>
             <button
               type="button"
-              onClick={() => setWorkspaceMode('building3d')}
+              onClick={() => setWorkspaceMode('49-pdc')}
               className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
-                workspaceMode === 'building3d'
+                workspaceMode === '49-pdc'
                   ? 'bg-[#b83f0a] text-white'
                   : 'text-zinc-600 hover:text-zinc-950'
               }`}
             >
-              Khảo sát Nhà 3D
+              49 PDC
+            </button>
+            <button
+              type="button"
+              onClick={() => setWorkspaceMode('388-nct')}
+              className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
+                workspaceMode === '388-nct'
+                  ? 'bg-[#b83f0a] text-white'
+                  : 'text-zinc-600 hover:text-zinc-950'
+              }`}
+            >
+              388 NCT
             </button>
           </div>
 
@@ -299,8 +310,15 @@ export function App() {
       </header>
 
       {/* Main 3-Column Studio Workspace */}
-      {workspaceMode === 'building3d' ? (
-        <BuildingViewer3D />
+      {workspaceMode !== 'simulation' ? (
+        <BuildingViewer3D
+          key={workspaceMode}
+          presetId={workspaceMode === '388-nct' ? '388-nguyen-cong-tru' : '49-pho-duc-chinh'}
+          onSelectPreset={(id) => {
+            if (id === '388-nguyen-cong-tru') setWorkspaceMode('388-nct');
+            else if (id === '49-pho-duc-chinh') setWorkspaceMode('49-pdc');
+          }}
+        />
       ) : (
       <div className="flex min-h-0 flex-1 overflow-hidden">
         {/* Left Input Panel */}

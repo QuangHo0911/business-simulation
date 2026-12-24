@@ -97,7 +97,10 @@ def main():
     mat_sidewalk = make_mat("Context_Sidewalk", (0.81, 0.79, 0.75), roughness=0.88)
     mat_ghost = make_mat("Post1996_Ghost", (0.90, 0.45, 0.22), roughness=0.30, alpha=0.14)
     mat_void = make_mat("Accent_VoidEdge", (0.82, 0.35, 0.18), roughness=0.55)
-    mat_inox = make_mat("Elevator_Inox", (0.76, 0.78, 0.80), roughness=0.22, metallic=0.92)
+    mat_inox = make_mat("Elevator_Inox", (0.58, 0.64, 0.72), roughness=0.30, metallic=0.55)
+    mat_elev_shaft = make_mat("Elevator_ShaftGlass", (0.34, 0.56, 0.78), roughness=0.18, metallic=0.12, alpha=0.32)
+    mat_elev_cab = make_mat("Elevator_CabSteel", (0.20, 0.35, 0.52), roughness=0.36, metallic=0.42)
+    mat_pccc_red = make_mat("Accent_PCCCRed", (0.78, 0.14, 0.14), roughness=0.42)
     mat_teal = make_mat("Sign_TealSoffit", (0.06, 0.42, 0.47), roughness=0.55)
     mat_sign = make_mat("Sign_Charcoal", (0.20, 0.21, 0.23), roughness=0.52, metallic=0.25)
     mat_white_stone = make_mat("Stair_WhiteStone", (0.89, 0.86, 0.80), roughness=0.35)
@@ -423,16 +426,44 @@ def main():
         col_el = get_col("Elevator_Core")
         ex0, ex1, ey0, ey1 = float(elev["x0"]), float(elev["x1"]), float(elev["y0"]), float(elev["y1"])
         ez0, ez1 = float(elev["z0"]), float(elev["z1"])
-        ew = 0.12
-        add_box("elev_wall_w", ex0, ex0 + ew, ey0, ey1, ez0, ez1, col_el, mat_int)
-        add_box("elev_wall_s", ex0 + ew, ex1, ey0, ey0 + ew, ez0, ez1, col_el, mat_int)
-        add_box("elev_wall_n", ex0 + ew, ex1, ey1 - ew, ey1, ez0, ez1, col_el, mat_int)
-        fe_wall = add_box("elev_wall_e", ex1 - ew, ex1, ey0 + ew, ey1 - ew, ez0, ez1, col_el, mat_int)
+        ew = 0.10
+        # Steel corner guide rails so the shaft stays unmistakably legible from every angle
+        add_box("elev_frame_sw", ex0, ex0 + 0.08, ey0, ey0 + 0.08, ez0, ez1, col_el, mat_dark)
+        add_box("elev_frame_nw", ex0, ex0 + 0.08, ey1 - 0.08, ey1, ez0, ez1, col_el, mat_dark)
+        add_box("elev_frame_se", ex1 - 0.08, ex1, ey0, ey0 + 0.08, ez0, ez1, col_el, mat_dark)
+        add_box("elev_frame_ne", ex1 - 0.08, ex1, ey1 - 0.08, ey1, ez0, ez1, col_el, mat_dark)
+        # Translucent shaft glazing on side/rear so elevator cab & doors remain clearly visible in cutaway
+        add_box("elev_wall_w", ex0, ex0 + ew, ey0 + 0.08, ey1 - 0.08, ez0, ez1, col_el, mat_elev_shaft)
+        add_box("elev_wall_s", ex0 + 0.08, ex1 - 0.08, ey0, ey0 + ew, ez0, ez1, col_el, mat_elev_shaft)
+        add_box("elev_wall_n", ex0 + 0.08, ex1 - 0.08, ey1 - ew, ey1, ez0, ez1, col_el, mat_elev_shaft, is_north=True)
+        # Extend front elevator wall stub slightly toward stair so red PCCC box is solidly anchored (C2Y 00:51)
         dy0, dy1 = float(elev["door_y0"]), float(elev["door_y1"])
+        dmid = 0.5 * (dy0 + dy1)
+        ey_front_max = min(w - wt, max(ey1 - 0.08, dy1 + 0.57))
+        fe_wall = add_box("elev_wall_e", ex1 - ew, ex1, ey0 + 0.08, ey_front_max, ez0, ez1, col_el, mat_int)
         for df in elev.get("door_levels_z", []):
-            bool_cut(fe_wall, ex1 - 0.25, ex1 + 0.1, dy0, dy1, float(df), float(df) + 2.10, f"elev_door_{df:.2f}")
-            add_box(f"elev_inox_{df:.2f}", ex1 - 0.08, ex1 - 0.03, dy0, dy1, float(df), float(df) + 2.10, col_el, mat_inox)
-        add_box("elev_cap", ex0, ex1, ey0, ey1, ez1 + st_t, ez1 + st_t + 0.18, col_el, mat_slab)
+            fz = float(df)
+            bool_cut(fe_wall, ex1 - 0.25, ex1 + 0.1, dy0, dy1, fz, fz + 2.10, f"elev_door_{df:.2f}")
+            # Horizontal shaft collar ring at each stop so the vertical core reads across all floors in cutaway
+            add_box(f"elev_collar_n_{df:.2f}", ex0 + 0.08, ex1 - 0.08, ey1 - 0.06, ey1, fz - 0.04, fz + 0.04, col_el, mat_dark)
+            add_box(f"elev_collar_s_{df:.2f}", ex0 + 0.08, ex1 - 0.08, ey0, ey0 + 0.06, fz - 0.04, fz + 0.04, col_el, mat_dark)
+            # Double stainless-steel doors with dark frame & center seam + call indicator panel
+            add_box(f"elev_inox_l_{df:.2f}", ex1 - 0.08, ex1 - 0.02, dy0 + 0.02, dmid - 0.01, fz, fz + 2.08, col_el, mat_inox)
+            add_box(f"elev_inox_r_{df:.2f}", ex1 - 0.08, ex1 - 0.02, dmid + 0.01, dy1 - 0.02, fz, fz + 2.08, col_el, mat_inox)
+            add_box(f"elev_door_hdr_{df:.2f}", ex1 - 0.09, ex1 + 0.01, dy0 - 0.02, dy1 + 0.02, fz + 2.08, fz + 2.16, col_el, mat_dark)
+            add_box(f"elev_panel_{df:.2f}", ex1 - 0.02, ex1 + 0.03, dy1 + 0.06, dy1 + 0.16, fz + 1.05, fz + 1.65, col_el, mat_dark)
+            # Red PCCC fire-cabinet beside elevator (seen in C2Y 00:51)
+            add_box(f"elev_pccc_{df:.2f}", ex1 - 0.02, ex1 + 0.06, dy1 + 0.22, dy1 + 0.55, fz + 1.15, fz + 1.75, col_el, mat_pccc_red)
+        # Solid elevator cab parked at L1/L2 (z=10.28 mid-tower) + steel guide rails so it reads instantly inside the shaft!
+        cab_z0 = float(elev.get("cab_z_base", 10.28 if ez1 > 16.0 else (7.30 if ez1 > 12.0 else ez0 + 0.20)))
+        add_box("elev_cab_body", ex0 + 0.14, ex1 - 0.14, ey0 + 0.14, ey1 - 0.14, cab_z0, cab_z0 + 2.25, col_el, mat_elev_cab)
+        add_box("elev_cab_floor", ex0 + 0.12, ex1 - 0.12, ey0 + 0.12, ey1 - 0.12, cab_z0 - 0.08, cab_z0, col_el, mat_dark)
+        add_box("elev_cab_top", ex0 + 0.12, ex1 - 0.12, ey0 + 0.12, ey1 - 0.12, cab_z0 + 2.25, cab_z0 + 2.38, col_el, mat_dark)
+        # Counterweight / hoist cable line from cab top up to roof machine room cap
+        cx_el, cy_el = 0.5 * (ex0 + ex1), 0.5 * (ey0 + ey1)
+        add_box("elev_cable_l", cx_el - 0.03, cx_el + 0.03, cy_el - 0.14, cy_el - 0.10, cab_z0 + 2.38, ez1, col_el, mat_dark)
+        add_box("elev_cable_r", cx_el - 0.03, cx_el + 0.03, cy_el + 0.10, cy_el + 0.14, cab_z0 + 2.38, ez1, col_el, mat_dark)
+        add_box("elev_cap", ex0, ex1, ey0, ey1, ez1 + st_t, ez1 + st_t + 0.22, col_el, mat_dark)
 
     # Street context
     col_ctx = get_col("Context_Street")
