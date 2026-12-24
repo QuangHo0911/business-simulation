@@ -1,0 +1,129 @@
+Source-URL: https://arxiv.org/abs/2602.09016
+Fetched: 2026-12-24T10:32:35+00:00
+
+Skip to main content
+Search
+Submit
+Donate
+Log in
+Search arXiv
+Press Enter to search · Advanced search
+Computer Science > Computer Vision and Pattern Recognition
+arXiv:2602.09016 (cs)
+[Submitted on 9 Feb 2026 (v1), last revised 7 Aug 2026 (this version, v3)]
+Title:Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction
+Authors:Hao Phung, Hadar Averbuch-Elor
+View a PDF of the paper titled Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction, by Hao Phung and 1 other authors
+View PDF
+HTML (experimental)
+Abstract:Reconstructing a structured vector-graphics representation from a rasterized floorplan image is typically an important prerequisite for computational tasks involving floorplans such as automated understanding or CAD workflows. However, existing techniques struggle in faithfully generating the structure and semantics conveyed by complex floorplans that depict large indoor spaces with many rooms and a varying numbers of polygon corners. To this end, we propose Raster2Seq, framing floorplan reconstruction as a sequence-to-sequence task in which floorplan elements--such as rooms, windows, and doors--are represented as labeled polygon sequences that jointly encode geometry and semantics. Our approach introduces an autoregressive decoder that learns to predict the next corner conditioned on image features and previously generated corners using guidance from learnable anchors. These anchors represent spatial coordinates in image space, hence allowing for effectively directing the attention mechanism to focus on informative image regions. By embracing the autoregressive mechanism, our method offers flexibility in the output format, enabling for efficiently handling complex floorplans with numerous rooms and diverse polygon structures. Our method achieves state-of-the-art performance on standard benchmarks such as Structure3D, CubiCasa5K, and Raster2Graph, while also demonstrating strong generalization to more challenging datasets like WAFFLE, which contain diverse room structures and complex geometric variations.
+Comments:
+Accepted to SIGGRAPH 2026. Project page: this https URL
+Subjects:
+Computer Vision and Pattern Recognition (cs.CV)
+Cite as:
+arXiv:2602.09016 [cs.CV]
+(or
+arXiv:2602.09016v3 [cs.CV] for this version)
+https://doi.org/10.48550/arXiv.2602.09016
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Hao Phung [view email]
+[v1]
+Mon, 9 Feb 2026 18:58:46 UTC (16,108 KB)
+[v2]
+Mon, 11 May 2026 03:15:33 UTC (14,966 KB)
+[v3]
+Fri, 7 Aug 2026 03:12:49 UTC (13,822 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction, by Hao Phung and 1 other authors
+View PDF
+HTML (experimental)
+TeX Source
+view license
+Additional Features
+Audio Summary
+Current browse context:
+cs.CV
+< prev
+|
+next >
+new
+|
+recent
+| 2026-02
+Change to browse by:
+cs
+References & Citations
+SciX
+Google Scholar
+Semantic Scholar
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer (What is the Explorer?)
+Connected Papers Toggle
+Connected Papers (What is Connected Papers?)
+Litmaps Toggle
+Litmaps (What is Litmaps?)
+scite.ai Toggle
+scite Smart Citations (What are Smart Citations?)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv (What is alphaXiv?)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+DagsHub Toggle
+DagsHub (What is DagsHub?)
+GotitPub Toggle
+Gotit.pub (What is GotitPub?)
+Huggingface Toggle
+Hugging Face (What is Huggingface?)
+ScienceCast Toggle
+ScienceCast (What is ScienceCast?)
+Demos
+Demos
+Replicate Toggle
+Replicate (What is Replicate?)
+Spaces Toggle
+Hugging Face Spaces (What is Spaces?)
+Spaces Toggle
+TXYZ.AI (What is TXYZ.AI?)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower (What are Influence Flowers?)
+Core recommender toggle
+CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+Which authors of this paper are endorsers? |
+Disable MathJax (What is MathJax?)
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)

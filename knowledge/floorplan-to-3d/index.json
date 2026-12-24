@@ -1,0 +1,3672 @@
+[
+  {
+    "id": "benchmarks-and-failure-modes",
+    "path": "benchmarks-and-failure-modes.md",
+    "sha256": "816c1a71a64c9a596f35b64e24a80bc317d5ef23e2519bb3843bff043738d9a8",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Benchmarking a floorplan reconstruction model or avoiding dataset/metric blind spots",
+      "Understanding failure modes on low-res scans, non-apartment townhouses, and synthetic-only evaluations"
+    ],
+    "description": "Overview of major floorplan/CAD/AEC benchmarks, performance metrics, dataset maintenance risks, and empirical VLM drawing-literacy gaps.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "aecv-bench-symbol-counting-gap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-lowres-scan-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cubicasa5k-5000-polygons"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "drawingvqa-multidepth-complexity"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "floorplan-vlm-fpbench-iou"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "floorplancad-15k-svg-benchmark"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "floorplancad-shutdown-risk"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "resplan-17k-metric-graphs"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "single-region-dataset-bias"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "synthetic-benchmark-generalization-gap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "waffle-20k-in-the-wild"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cubicasa5k"
+      },
+      {
+        "link_type": "about",
+        "target_id": "floorplancad"
+      },
+      {
+        "link_type": "about",
+        "target_id": "waffle"
+      },
+      {
+        "link_type": "about",
+        "target_id": "resplan"
+      },
+      {
+        "link_type": "about",
+        "target_id": "floorplanvlm"
+      },
+      {
+        "link_type": "about",
+        "target_id": "aecv-bench"
+      },
+      {
+        "link_type": "about",
+        "target_id": "drawingvqa"
+      },
+      {
+        "link_type": "about",
+        "target_id": "guarded-plan2model"
+      },
+      {
+        "link_type": "about",
+        "target_id": "49-pho-duc-chinh"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "vectorization-frameworks-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      }
+    ],
+    "source_count": 8,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "blender-architectural-3d-workflow",
+    "path": "blender-architectural-3d-workflow.md",
+    "sha256": "407604f435c2c64b283b8c9e3358a945ab4b790541d3a1215b015e1d6d92e754",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Generating a scale-accurate 3D house model in headless Blender 5.3 from a calibrated floor-plan JSON spec",
+      "Exporting architectural geometry from Z-up Blender into Y-up meter-scale glTF 2.0 (.glb) for Three.js inspection"
+    ],
+    "description": "Practical execution guide turning a calibrated metric house JSON spec into clean manifold .blend/.glb models with walls, slab cutouts, stairs, balconies, automated bbox/topology audits, and headless QA renders.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "blender-bmesh-recalc-normals"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-boolean-exact-solver"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-boolean-solver-pitfall"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-gltf-export-yup-apply"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-headless-render-still"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "blender-unitsettings-metric"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-spec-vertex-meters"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-spec-yup-right-handed"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifc4-slab-floor-roof"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifc4-stair-vertical-passageway"
+      },
+      {
+        "link_type": "about",
+        "target_id": "blender-bpy"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ifc4"
+      },
+      {
+        "link_type": "about",
+        "target_id": "49-pho-duc-chinh"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "choosing-a-3d-reconstruction-pipeline",
+    "path": "choosing-a-3d-reconstruction-pipeline.md",
+    "sha256": "728a3a2d88a59d8fdf8726905147d6de0629e2d81673f38351e9db4eb2603cb4",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Deciding which frameworks to combine for a specific house drawing packet",
+      "Applying the recommended hybrid recipe to Vietnamese s\u1ed5 h\u1ed3ng multi-floor scans like 49 Ph\u00f3 \u0110\u1ee9c Ch\u00ednh"
+    ],
+    "description": "Input-to-output decision matrix matching clean CAD/DXF, clean raster, and low-res legal scans (\u00b1 facade photo) to the right vectorization, calibration, Z-lifting, and export stack.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "aecv-bench-symbol-counting-gap"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cadspotting-lscad-3d-interior"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-ground-arithmetic-closure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dimension-aware-ocr-calibration"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-iso-runtime-standard"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "guarded-agentic-deterministic-stage"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifcopenshell-bim-export"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "raster2seq-waffle-generalization"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "single-view-metrology-height"
+      },
+      {
+        "link_type": "about",
+        "target_id": "raster2seq"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cadspotting"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ec3-dim-bim"
+      },
+      {
+        "link_type": "about",
+        "target_id": "guarded-plan2model"
+      },
+      {
+        "link_type": "about",
+        "target_id": "single-view-metrology"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ifcopenshell"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "aecv-bench"
+      },
+      {
+        "link_type": "about",
+        "target_id": "49-pho-duc-chinh"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "vectorization-frameworks-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "scale-calibration-and-dimension-constraints"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "multi-floor-alignment-and-height-estimation"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-lowres-scan-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-upper-floor-axis-alignment"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "links_in": [],
+    "source_count": 8,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "aecv-bench-symbol-counting-gap",
+    "path": "claims/aecv-bench-symbol-counting-gap.md",
+    "sha256": "ae6c7a6c3ba04709bd77397ee3b452411ec9f0ad5db7579d93b822d5ccd24769",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2601-04819"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "blender-bmesh-recalc-normals",
+    "path": "claims/blender-bmesh-recalc-normals.md",
+    "sha256": "55f76126f57fba5b49e24f32697252fe36f3b730b8aa862196fdcc9da2d020bc",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-api-current-bmesh-ops-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-boolean-exact-solver",
+    "path": "claims/blender-boolean-exact-solver.md",
+    "sha256": "f09ba6d58dc8cf0ef01016c23fc489e077a31b6e9f23c2b0a708052c524d3eb1",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-api-current-bpy-types-booleanmodifier-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-boolean-solver-pitfall",
+    "path": "claims/blender-boolean-solver-pitfall.md",
+    "sha256": "6d8ef3e6a22a6f4d293d735525e3c4819cab9b698fc263e8debf22f25e57d359",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-api-current-bpy-types-booleanmodifier-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-gltf-export-yup-apply",
+    "path": "claims/blender-gltf-export-yup-apply.md",
+    "sha256": "df64426bbacce72a34040d83e360fa4ba13f7bef53508a9eeb993c4b52593baa",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-api-current-bpy-ops-export-scene-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-headless-render-still",
+    "path": "claims/blender-headless-render-still.md",
+    "sha256": "71c2dd8d44ac742cece3ee6d611ce64ebe75e3668957f07378b9aaa6d1fce823",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-api-current-bpy-ops-render-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "blender-unitsettings-metric",
+    "path": "claims/blender-unitsettings-metric.md",
+    "sha256": "fa8c1873308e244d09c93fba0f7a9ad8ed2a23303b7d3b2b6cb426f1e8bbf14b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-blender-org-api-current-bpy-types-unitsettings-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cadspotting-lscad-3d-interior",
+    "path": "claims/cadspotting-lscad-3d-interior.md",
+    "sha256": "e5cee8e8cad1cb762e71769cf38e5481ab30eb5b65d15c234e3c101f792ecdec",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2412-07377"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "case-49-pdc-area-listing-contradiction",
+    "path": "claims/case-49-pdc-area-listing-contradiction.md",
+    "sha256": "1dbfe6ae693827644bb5255bc0a2f8ad86737f3cc7ff04987a2c1deb465ad143",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-floorplan-to-3d-261224-sources-case-49-pho"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "case-49-pdc-ground-arithmetic-closure"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "case-49-pdc-ground-arithmetic-closure",
+    "path": "claims/case-49-pdc-ground-arithmetic-closure.md",
+    "sha256": "b66be0916b58b9125dd6df45e9ec6becc5b1e27bee1d1e3a6b87ca8d800b9d7e",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-floorplan-to-3d-261224-sources-case-49-pho"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "case-49-pdc-area-listing-contradiction"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "case-49-pdc-lowres-scan-failure",
+    "path": "claims/case-49-pdc-lowres-scan-failure.md",
+    "sha256": "9587f47f1ec1512ec6fd6990cc13241fdddc1d8ae6afbb88cf0a8184f3962d30",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-floorplan-to-3d-261224-sources-case-49-pho"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "case-49-pdc-upper-floor-axis-alignment",
+    "path": "claims/case-49-pdc-upper-floor-axis-alignment.md",
+    "sha256": "569de60cb6fd5a5bed51f2a687f4b1c60973a58a74ac0f92d487382c485722be",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-floorplan-to-3d-261224-sources-case-49-pho"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "cubicasa5k-5000-polygons",
+    "path": "claims/cubicasa5k-5000-polygons.md",
+    "sha256": "6dd6d686744c2d269f101656534128b9f58a9f26da273ef7d55f1b5e76ba3fd8",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-1904-01920"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cubicasa5k-multitask-cnn",
+    "path": "claims/cubicasa5k-multitask-cnn.md",
+    "sha256": "222bc439ee1e383046b65dedf326caf816ac22f838434d44a8565073079be9bf",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-1904-01920"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "dimension-aware-ocr-calibration",
+    "path": "claims/dimension-aware-ocr-calibration.md",
+    "sha256": "8d4315974be217614faf3e413ed02f1a3c2740d77b70b99f31f74a924db82e05",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "ec-3-org-publication-ec32026-212"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "drawingvqa-multidepth-complexity",
+    "path": "claims/drawingvqa-multidepth-complexity.md",
+    "sha256": "488fbe71100b8baa4e2bb532dd7677ee96f393a6295dcbba91e5123acc7aee54",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2607-15418"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "floor-sp-roomwise-dp",
+    "path": "claims/floor-sp-roomwise-dp.md",
+    "sha256": "ea9e571f7f27e94b394c9e6646b2837e7ff79576bedff916005bb753b7e142e9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-1908-06702"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "floorplan-vlm-fpbench-iou",
+    "path": "claims/floorplan-vlm-fpbench-iou.md",
+    "sha256": "376baa8af6f88ad31f8baf6e813bf2b5c20ed698d59e53f622e880b3bf442965",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2602-06507"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "floorplan-vlm-json-sft-grpo",
+    "path": "claims/floorplan-vlm-json-sft-grpo.md",
+    "sha256": "1076ad693a952544aecbde93159b3bc1cf6e6b94d2f9c1382b8d19bbec0dfbd4",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2602-06507"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "vlm-drawing-literacy-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "floorplan2guide-graph-gain",
+    "path": "claims/floorplan2guide-graph-gain.md",
+    "sha256": "2b072b85dc17e2e1f294167235fdabb1b44d89c5197edfe32423820ca9cd9fc3",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2512-12177"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "floorplancad-15k-svg-benchmark",
+    "path": "claims/floorplancad-15k-svg-benchmark.md",
+    "sha256": "3c70a999f08fd8b84e595c003c2f7289369a1b183f63e0ba898e5597cf37a8fb",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "floorplancad-github-io"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "floorplancad-shutdown-risk",
+    "path": "claims/floorplancad-shutdown-risk.md",
+    "sha256": "31aed7e61f4ad6b872024f7f3c3370829fdc4c65b33c57dda80d8149f5662fa1",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "floorplancad-github-io"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf2-iso-runtime-standard",
+    "path": "claims/gltf2-iso-runtime-standard.md",
+    "sha256": "68efa9313089db3977c9401cc929aa804a8ea05970133f6fed73f37f180c8e72",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-khronos-org-gltf"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "gltf2-spec-vertex-meters",
+    "path": "claims/gltf2-spec-vertex-meters.md",
+    "sha256": "18830ae127243f5b90f0a64a29a3c1cf1d2343da65f4e395d4e54031c632ce37",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gltf2-spec-yup-right-handed",
+    "path": "claims/gltf2-spec-yup-right-handed.md",
+    "sha256": "7b3ddc05f0a5fed4a4339034a5cb509a042dace6608590eec964678c3f735033",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "guarded-agentic-deterministic-stage",
+    "path": "claims/guarded-agentic-deterministic-stage.md",
+    "sha256": "bbd4cbc39f6fd064713716fadae96cebfa9a76c9f74224767dfd4666b5784e59",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2608-17237"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "guarded-agentic-scale-precision",
+    "path": "claims/guarded-agentic-scale-precision.md",
+    "sha256": "34e0d5b4202d7a75d2e76d73dece35b85ca3e88901219e08d9d05ec0852c1fac",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2608-17237"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "heuristic-global-scaling-failure",
+    "path": "claims/heuristic-global-scaling-failure.md",
+    "sha256": "591179087332e3034177172abff997ed4cc559d524c355f6c5133a1298638340",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "ec-3-org-publication-ec32026-212"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "ifc4-slab-floor-roof",
+    "path": "claims/ifc4-slab-floor-roof.md",
+    "sha256": "de697e7b4b17c6a4b35b374a147f6a837641e45d7058ff9896a1634be8a1012b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-3"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "ifc4-stair-vertical-passageway",
+    "path": "claims/ifc4-stair-vertical-passageway.md",
+    "sha256": "d70e31da3fcf1f6f808eeb9036fb5056e7b5bcfd495aebff7877620cc38964fe",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-4"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "ifc4-storey-elevation-datum",
+    "path": "claims/ifc4-storey-elevation-datum.md",
+    "sha256": "516e15e7efe39f10ddc7279696f728380ff422abd38553215a904f0d7318e556",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "ifc4-wall-layerset-deprecation",
+    "path": "claims/ifc4-wall-layerset-deprecation.md",
+    "sha256": "4f655a565dc7e3c9a675688c1dcbb4a194d8a25fdb85218f3c7b3809c508d290",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "ifcopenshell-bim-export",
+    "path": "claims/ifcopenshell-bim-export.md",
+    "sha256": "bfd7c5598842b1bddacb5f65d8139b3919349e03c0e0882fae2887a336b3e439",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "docs-ifcopenshell-org-ifcopenshell-python-geometry-creation"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "mansion-multifloor-vertical-constraints",
+    "path": "claims/mansion-multifloor-vertical-constraints.md",
+    "sha256": "4ecb181e4221f924bcb99e22f37021623f97d4677216bdf4b1909349792e8bda",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2603-11554"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "multi-unit-cubicasa-f1",
+    "path": "claims/multi-unit-cubicasa-f1.md",
+    "sha256": "1fd5488d9740bd271beb05ef206ecd3db7a2ad6e2f53279344983967aaf53547",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2408-01526"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "plan2scene-mesh-texture-lift",
+    "path": "claims/plan2scene-mesh-texture-lift.md",
+    "sha256": "0c3dcbba4b35ebcce76d85df7b96fe083638f5404224019dd37d901a436bc0e9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2106-05375"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "raster-to-vector-3d-popup",
+    "path": "claims/raster-to-vector-3d-popup.md",
+    "sha256": "9bc97cf452b1f1086f08724b2afeb0a32a94f975525f067a08fd8e4ba12d51b6",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "github-com-art-programmer-floorplantransformation"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "raster-to-vector-ip-recovery",
+    "path": "claims/raster-to-vector-ip-recovery.md",
+    "sha256": "af66bb1dfb61c6b4ea9f17e5bd018fbd4c85408d9386981df2825752248da5a9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "github-com-art-programmer-floorplantransformation"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "raster2seq-polygon-seq",
+    "path": "claims/raster2seq-polygon-seq.md",
+    "sha256": "bdc6312b541d72005d38a3e35eaf13f90eacc3a27406d9e2c2b0e9a4511e0054",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2602-09016"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "raster2seq-waffle-generalization",
+    "path": "claims/raster2seq-waffle-generalization.md",
+    "sha256": "2b1ca7b9d24a0c64f8a8d9739ca4a7c9b55c18618b3bf0eabaad5be5c128ba8f",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2602-09016"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "resplan-17k-metric-graphs",
+    "path": "claims/resplan-17k-metric-graphs.md",
+    "sha256": "ed9739c752a15de14f6c85875c59115f491488b2c90154d9016dc7e8cf4675a0",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2508-14006"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "roomformer-two-level-queries",
+    "path": "claims/roomformer-two-level-queries.md",
+    "sha256": "057e5adb844b8846e592859d68ee0eb32d99050e55873d80aa004aa69585b58a",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2211-15658"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "single-region-dataset-bias",
+    "path": "claims/single-region-dataset-bias.md",
+    "sha256": "78993d6412fda75014efde1d70a30d4ceb0d1bf1628c0daa534efcd7eea24d36",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2412-00955"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "single-view-metrology-height",
+    "path": "claims/single-view-metrology-height.md",
+    "sha256": "7ad1396814e010598c76975a775f0d16dd799f49f6b92ce1779662fb45bfec2c",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-microsoft-com-en-us-research-publication-single-view"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "sympoint-point-cloud-cad",
+    "path": "claims/sympoint-point-cloud-cad.md",
+    "sha256": "5ac45df8b9c5c67e925a166aa45b1b86af3fd76ea8bd20bd94fda9e84e3a9cd7",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2401-10556"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "synthetic-benchmark-generalization-gap",
+    "path": "claims/synthetic-benchmark-generalization-gap.md",
+    "sha256": "ecf482867778925c700bc8f7b36a3cebafd0c8b1cc4c0d1f39a42b29ec38fc8c",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2608-17237"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vlm-drawing-literacy-contradiction",
+    "path": "claims/vlm-drawing-literacy-contradiction.md",
+    "sha256": "d84f22e3cacfd4181da43894cbe5afe307dae08969905c08cf087e4d709b5eb6",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2601-04819"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "floorplan-vlm-json-sft-grpo"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "waffle-20k-in-the-wild",
+    "path": "claims/waffle-20k-in-the-wild.md",
+    "sha256": "584861368cf5d4fb2fea438af6a406bf84a8f22e9fa5000ac5bf02af53c0bd41",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "arxiv-org-abs-2412-00955"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "49-pho-duc-chinh",
+    "path": "entities/49-pho-duc-chinh.md",
+    "sha256": "45dd1712312b06ee1cc35106296320ed6f231b7a5a364443fc2b03aa93912e8b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "blender-architectural-3d-workflow"
+      },
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      },
+      {
+        "link_type": "about",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "aecv-bench",
+    "path": "entities/aecv-bench.md",
+    "sha256": "6dae7563de5ef1ae89bb6ab8df11efbc12af44f51e06e47b37f26dc5d6875008",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "blender-bpy",
+    "path": "entities/blender-bpy.md",
+    "sha256": "28ad8938556c963b621fa0fd6e5e5f60be0e30f8249070c517610f76961a985a",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "blender-architectural-3d-workflow"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "cadspotting",
+    "path": "entities/cadspotting.md",
+    "sha256": "4d8246eca9482351509c248bda9d3181f6b3f117b0e316292c954b2ddd28147e",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "cubicasa5k",
+    "path": "entities/cubicasa5k.md",
+    "sha256": "a2f1ba4dd47dc93c99316e05fba0f1aa2d8e928dfee7f164452b4b7703831784",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "drawingvqa",
+    "path": "entities/drawingvqa.md",
+    "sha256": "8cecf1f464cd749cf6ba21021eeb8ab694baf976a61fdbff23322ae9b065f3f7",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "ec3-dim-bim",
+    "path": "entities/ec3-dim-bim.md",
+    "sha256": "26e1efa20a7f3e9f60930399ec21e0c07c9a4aa64a8fb154eaf1bb79a43789d9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "floor-sp",
+    "path": "entities/floor-sp.md",
+    "sha256": "6a3986877ffdb99d9612b246727f20a302616908cb54489adef446992ae341ba",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "floorplan2guide",
+    "path": "entities/floorplan2guide.md",
+    "sha256": "aa142e7b3ac8a1340e8401f92d6586002b72c22bdf24d02e2d456c2f8d61352b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "floorplancad",
+    "path": "entities/floorplancad.md",
+    "sha256": "23da0a6493b89184f59d9f0bd882b6158987bc6ab89badd74c59ea7e5fea6406",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "floorplanvlm",
+    "path": "entities/floorplanvlm.md",
+    "sha256": "f0eb36455be28d8225add91524a5129096c8eb8c7a37b2d8b319fc51430b965f",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "gltf2",
+    "path": "entities/gltf2.md",
+    "sha256": "92fd93366960e3c6d0ca4e360a0e5bc70c0ff35f247638ca1290ef2219fc49cb",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "blender-architectural-3d-workflow"
+      },
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "guarded-plan2model",
+    "path": "entities/guarded-plan2model.md",
+    "sha256": "dc873b7c09bcc27bc3152f3c37b7f87cfb1d8ed5c5dc2888c5bf570ed099dfd8",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "ifc4",
+    "path": "entities/ifc4.md",
+    "sha256": "e0e3780f36ee96796613e6146f6f7ad72c336b6b772d8e59ec7fd8ad1eaef62a",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "entity",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "blender-architectural-3d-workflow"
+      },
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "ifcopenshell",
+    "path": "entities/ifcopenshell.md",
+    "sha256": "364c843c1df712756b81b4ad39ba5616f1fccb5436cd698c442ff52c7a72cbfd",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "mansion",
+    "path": "entities/mansion.md",
+    "sha256": "52054f38e68ea9f560f3b87a610e676520bd6f5fac2da3efa6912747bbd6b4bc",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "multi-unit-seg",
+    "path": "entities/multi-unit-seg.md",
+    "sha256": "4b352cbac1ac8f4b0cf7ce05bdc91b8f79294c191395bfd79aaa651e9cc5e511",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "plan2scene",
+    "path": "entities/plan2scene.md",
+    "sha256": "1586973b486136344ce4fb925cc2d3298e4fbb23dbeb5248fa7325d282188255",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "raster-to-vector",
+    "path": "entities/raster-to-vector.md",
+    "sha256": "56ba834d559e7445ba2a5aee3e0320c0cff7ff474001fc7faac5acc28f43c31e",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "raster2seq",
+    "path": "entities/raster2seq.md",
+    "sha256": "2c2f89c9d158bbde0ab6f91ad97499b88a9aa48e2a0279d0d026bc17a01c6e36",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "resplan",
+    "path": "entities/resplan.md",
+    "sha256": "7deb4bae956d00b38f371dc0270ae12173f4e8c98c7e40fc3936bfe39aab5d14",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "roomformer",
+    "path": "entities/roomformer.md",
+    "sha256": "304add857b5c304c0f2dc581e9a77d1b8ecb1c8a29db940576c70753325dd6fb",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "single-view-metrology",
+    "path": "entities/single-view-metrology.md",
+    "sha256": "ea85a10b2afa2feb18e3eb84baf25a45d97feb3b34af48f1f456f764eb78e429",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "about",
+        "source_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "about",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "sympoint",
+    "path": "entities/sympoint.md",
+    "sha256": "ccda2d19944b1d5c2449a38927d35e603ddf92a92a47b5dff003f1c5cd7c811f",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 1
+  },
+  {
+    "id": "waffle",
+    "path": "entities/waffle.md",
+    "sha256": "2878d506ec6ef3f1cc59246032bd20bd390ddb169615c8c0bbf3002c4e737885",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "framework",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "benchmarks-and-failure-modes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "vectorization-frameworks-comparison"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 2
+  },
+  {
+    "id": "floorplan-to-3d-fundamentals",
+    "path": "floorplan-to-3d-fundamentals.md",
+    "sha256": "58c58cb756632abb0caaaa5f523fa7aae2561dc95eaba7c9cad0c5063dde5a65",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "concept",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Designing or auditing a 2D-drawing-to-3D reconstruction pipeline",
+      "Explaining why naive pixel-to-extrusion fails on real-world legal scans like 49 Ph\u00f3 \u0110\u1ee9c Ch\u00ednh"
+    ],
+    "description": "End-to-end architecture converting any house drawing (low-res scans, clean raster, CAD/DXF, plus optional facade photos) into a proportionally accurate 3D model.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-lowres-scan-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dimension-aware-ocr-calibration"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-iso-runtime-standard"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "heuristic-global-scaling-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifcopenshell-bim-export"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "raster-to-vector-3d-popup"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "raster-to-vector-ip-recovery"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "single-view-metrology-height"
+      },
+      {
+        "link_type": "about",
+        "target_id": "raster-to-vector"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ec3-dim-bim"
+      },
+      {
+        "link_type": "about",
+        "target_id": "single-view-metrology"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ifcopenshell"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ifc4"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "49-pho-duc-chinh"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "compares",
+        "source_id": "vectorization-frameworks-comparison"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "multi-floor-alignment-and-height-estimation"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "scale-calibration-and-dimension-constraints"
+      }
+    ],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "multi-floor-alignment-and-height-estimation",
+    "path": "multi-floor-alignment-and-height-estimation.md",
+    "sha256": "0cace66484e96c20fd91129792908c5be07456baa2b34aa71c6af58992d60d9f",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Reconstructing multi-storey houses from plan-only sheets lacking cross-sections or elevations",
+      "Mapping calibrated floors into IFC4 BIM entities or Y-up glTF/Three.js scenes without axis errors"
+    ],
+    "description": "How to stack multi-floor sheets along shared vertical shafts, recover missing storey heights from facade photos via Single View Metrology, and export accurately to IFC4 or glTF 2.0.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-upper-floor-axis-alignment"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "gltf2-iso-runtime-standard"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifc4-storey-elevation-datum"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifc4-wall-layerset-deprecation"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "ifcopenshell-bim-export"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "mansion-multifloor-vertical-constraints"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "plan2scene-mesh-texture-lift"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "single-view-metrology-height"
+      },
+      {
+        "link_type": "about",
+        "target_id": "mansion"
+      },
+      {
+        "link_type": "about",
+        "target_id": "single-view-metrology"
+      },
+      {
+        "link_type": "about",
+        "target_id": "plan2scene"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ifcopenshell"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ifc4"
+      },
+      {
+        "link_type": "about",
+        "target_id": "gltf2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "49-pho-duc-chinh"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "floorplan-to-3d-fundamentals"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "blender-architectural-3d-workflow"
+      },
+      {
+        "link_type": "depends-on",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      }
+    ],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "scale-calibration-and-dimension-constraints",
+    "path": "scale-calibration-and-dimension-constraints.md",
+    "sha256": "4cd9a57dff5b1a8fa067505aca6a147d28f936e2a6fb0fa0ee9db48c6ec1419f",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Calibrating drawings with explicit dimension strings (cm/mm/m) and labeled areas",
+      "Reconciling conflicting or blurred annotations between legal plans and real-estate listings"
+    ],
+    "description": "Practical guide to recovering true metric scale from annotated drawings via OCR-guided text-geometry matching, dimension-ratio consensus, and arithmetic closure checks.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-area-listing-contradiction"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "case-49-pdc-ground-arithmetic-closure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dimension-aware-ocr-calibration"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "guarded-agentic-deterministic-stage"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "guarded-agentic-scale-precision"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "heuristic-global-scaling-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "resplan-17k-metric-graphs"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ec3-dim-bim"
+      },
+      {
+        "link_type": "about",
+        "target_id": "guarded-plan2model"
+      },
+      {
+        "link_type": "about",
+        "target_id": "resplan"
+      },
+      {
+        "link_type": "about",
+        "target_id": "49-pho-duc-chinh"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "floorplan-to-3d-fundamentals"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-1904-01920",
+    "path": "sources/arxiv-org-abs-1904-01920.md",
+    "sha256": "13ac36fce2a922860419fcd353db59ea1c2257001d811802839b62210519c1c8",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cubicasa5k-5000-polygons"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "cubicasa5k-multitask-cnn"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "arxiv-org-abs-1908-06702",
+    "path": "sources/arxiv-org-abs-1908-06702.md",
+    "sha256": "e3126e2862c062ba32c02ffa0157931949e8c3a0fa31ef428efe5e11e2a6ad09",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "floor-sp-roomwise-dp"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2106-05375",
+    "path": "sources/arxiv-org-abs-2106-05375.md",
+    "sha256": "5492847b593339dd35cb7e403419fbafd1580ae1c4e0447834a3366e0bc20072",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "plan2scene-mesh-texture-lift"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2211-15658",
+    "path": "sources/arxiv-org-abs-2211-15658.md",
+    "sha256": "7570c1f6a648eb3389cd26b2d38480246bb79318e264fa89691f221d67617955",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "roomformer-two-level-queries"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2401-10556",
+    "path": "sources/arxiv-org-abs-2401-10556.md",
+    "sha256": "6874c5a9d19063343cfc7e610e96d178ca0b98d63403b0060550c8a2a98bb418",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "sympoint-point-cloud-cad"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2408-01526",
+    "path": "sources/arxiv-org-abs-2408-01526.md",
+    "sha256": "b9a281ecff7f4e57ad8f3fb342ed690986c7d0bf80f676a4f880c1bff21692f9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "multi-unit-cubicasa-f1"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2412-00955",
+    "path": "sources/arxiv-org-abs-2412-00955.md",
+    "sha256": "76390189ad39e7a4d420a58740850d9dbb4c24e9bcb2863ad49095470f6e39ed",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "single-region-dataset-bias"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "waffle-20k-in-the-wild"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "arxiv-org-abs-2412-07377",
+    "path": "sources/arxiv-org-abs-2412-07377.md",
+    "sha256": "7763497642fa4ca7d3eaf21588ed936fdad6771b86dc6ba5ec5595d324de8f52",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cadspotting-lscad-3d-interior"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2508-14006",
+    "path": "sources/arxiv-org-abs-2508-14006.md",
+    "sha256": "eac65b14c2adb07429d010c9d762445b914774c7b4e2f9bdf537d6568347e3e7",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "resplan-17k-metric-graphs"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2512-12177",
+    "path": "sources/arxiv-org-abs-2512-12177.md",
+    "sha256": "d3083b940817e27c4d6e76827bd8c1049bf5ae5e3ea2e5200077fa8dc6caa66e",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "floorplan2guide-graph-gain"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2601-04819",
+    "path": "sources/arxiv-org-abs-2601-04819.md",
+    "sha256": "af3e7b266dcd3fc83c882a7c7e574ba2e6499b162c0b2dddfa1dd7490e2ec035",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "aecv-bench-symbol-counting-gap"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "vlm-drawing-literacy-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "arxiv-org-abs-2602-06507",
+    "path": "sources/arxiv-org-abs-2602-06507.md",
+    "sha256": "905f39b7409ffa84b658fb40b7d00ad790c14ec4959d3378d3d1af2088857e5e",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "floorplan-vlm-fpbench-iou"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "floorplan-vlm-json-sft-grpo"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "arxiv-org-abs-2602-09016",
+    "path": "sources/arxiv-org-abs-2602-09016.md",
+    "sha256": "51fed5b7edcf1c7770801b0175f4158876a96148fbc8f621401ba8fd799dd349",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "raster2seq-polygon-seq"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "raster2seq-waffle-generalization"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "arxiv-org-abs-2603-11554",
+    "path": "sources/arxiv-org-abs-2603-11554.md",
+    "sha256": "ae67b891a681fb4752ee437d277d8361e30770a1a12df8da19f87ea4011bcfa7",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "mansion-multifloor-vertical-constraints"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2607-15418",
+    "path": "sources/arxiv-org-abs-2607-15418.md",
+    "sha256": "6da8e67cb827e74c3fa712871e9579039cbfd5e7cc97112d33d57ae3d699182b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "drawingvqa-multidepth-complexity"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "arxiv-org-abs-2608-17237",
+    "path": "sources/arxiv-org-abs-2608-17237.md",
+    "sha256": "b0256b175f23952721b16e5a51f7c951b29920a8d39cef6fdd9fa90bdb9505b9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "guarded-agentic-deterministic-stage"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "guarded-agentic-scale-precision"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "synthetic-benchmark-generalization-gap"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "docs-blender-org-api-current-bmesh-ops-html",
+    "path": "sources/docs-blender-org-api-current-bmesh-ops-html.md",
+    "sha256": "c67aa4e61d74dba557a222c52b68971d7aff32a26a0890f003c56fbaec9240fa",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-bmesh-recalc-normals"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-blender-org-api-current-bpy-ops-export-scene-html",
+    "path": "sources/docs-blender-org-api-current-bpy-ops-export-scene-html.md",
+    "sha256": "614cb9cb6dfa5298905ba6b8067585d2f2f15d67fef451033867c58b8bc9fd77",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-gltf-export-yup-apply"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-blender-org-api-current-bpy-ops-render-html",
+    "path": "sources/docs-blender-org-api-current-bpy-ops-render-html.md",
+    "sha256": "993809f01b7afd39b27accc60c482987351a40b7d2f2761c26c593f3a494cfa0",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-headless-render-still"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-blender-org-api-current-bpy-types-booleanmodifier-html",
+    "path": "sources/docs-blender-org-api-current-bpy-types-booleanmodifier-html.md",
+    "sha256": "c772f6466b4022468733b9f9fce075362f4e31cf8e44ff427c9af4beafd6a233",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-boolean-exact-solver"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-boolean-solver-pitfall"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "docs-blender-org-api-current-bpy-types-unitsettings-html",
+    "path": "sources/docs-blender-org-api-current-bpy-types-unitsettings-html.md",
+    "sha256": "e9f0926b11d7d3b8c5fdb65ee438b3549623898bfcf0caa78e4b222828eb60a2",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "blender-unitsettings-metric"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "docs-ifcopenshell-org-ifcopenshell-python-geometry-creation",
+    "path": "sources/docs-ifcopenshell-org-ifcopenshell-python-geometry-creation.md",
+    "sha256": "25f091bac6f5ea293f3c0f3ab98aca8a41fa43e2ef1ef603d06fce5093d02b74",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "ifcopenshell-bim-export"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "ec-3-org-publication-ec32026-212",
+    "path": "sources/ec-3-org-publication-ec32026-212.md",
+    "sha256": "9d891bdea48fc24f9f4d1c427772eadfd553fa640a6bb09735ae318fbadb2d62",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dimension-aware-ocr-calibration"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "heuristic-global-scaling-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "floorplancad-github-io",
+    "path": "sources/floorplancad-github-io.md",
+    "sha256": "5ce8b6f7012423ff77b00523188a1660d7678493dd3804d636ab8222175be5d3",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "floorplancad-15k-svg-benchmark"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "floorplancad-shutdown-risk"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "github-com-art-programmer-floorplantransformation",
+    "path": "sources/github-com-art-programmer-floorplantransformation.md",
+    "sha256": "7d667678ea75bc7a010bd84aa824f20cc8d28014eff6175d3cbc74232be799f9",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "raster-to-vector-3d-popup"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "raster-to-vector-ip-recovery"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "local-evidence-floorplan-to-3d-261224-sources-case-49-pho",
+    "path": "sources/local-evidence-floorplan-to-3d-261224-sources-case-49-pho.md",
+    "sha256": "9c4092b5babcf83b489fcfcdb17bd78d0b1f49e668b326622f8741debdb538da",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "case-49-pdc-area-listing-contradiction"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "case-49-pdc-ground-arithmetic-closure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "case-49-pdc-lowres-scan-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "case-49-pdc-upper-floor-axis-alignment"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "registry-khronos-org-gltf-specs-2-0-gltf-2-0-html",
+    "path": "sources/registry-khronos-org-gltf-specs-2-0-gltf-2-0-html.md",
+    "sha256": "890a991bf7b8cb637c0c378c6e4f88ce4b105ecd95a829d1a4591f21a9d63325",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-spec-vertex-meters"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-spec-yup-right-handed"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-2",
+    "path": "sources/standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-2.md",
+    "sha256": "86fa769a6a3ea2542fec702378890f0499c11d0cdf1cf135c24b0519be329cbd",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "ifc4-wall-layerset-deprecation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-3",
+    "path": "sources/standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-3.md",
+    "sha256": "016084eab50a800e2c2c8900b15ca8f29e768a4279f49f4ab8bb7237ccc9e167",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "ifc4-slab-floor-roof"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-4",
+    "path": "sources/standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html-4.md",
+    "sha256": "bd840e5474bb4c358721ea9d4ce37513ecb7cc8a07d275246b0e79b7dc7ff60b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "ifc4-stair-vertical-passageway"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html",
+    "path": "sources/standards-buildingsmart-org-ifc-release-ifc4-add2-tc1-html.md",
+    "sha256": "6bcff08a7363cad2f4677a4bfd510062af660764a96c8d77cadcaf06876abc96",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "ifc4-storey-elevation-datum"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-khronos-org-gltf",
+    "path": "sources/www-khronos-org-gltf.md",
+    "sha256": "d244e20c34db127d61b4f798011eb51a1b3a4e82cdb72b9ba74ea5ed07b3a899",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "gltf2-iso-runtime-standard"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-microsoft-com-en-us-research-publication-single-view",
+    "path": "sources/www-microsoft-com-en-us-research-publication-single-view.md",
+    "sha256": "996638520c221db91b70e586ffb3721610e8f82a3bcbf631a38b5494649c43bc",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "single-view-metrology-height"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "vectorization-frameworks-comparison",
+    "path": "vectorization-frameworks-comparison.md",
+    "sha256": "b64978aebd46b8bf69aed3308622437c676ab1666e901065e718ee511ddd3a3b",
+    "ontology_sha256": "0438e2b25173399e4dce134f08b88f433f3126af1d2a090182a34ea0ebdde08e",
+    "object_type": "comparison",
+    "superseded_by": null,
+    "domain": "spatial-ai",
+    "trust_tier": "draft",
+    "when": [
+      "Selecting a 2D-to-vector backbone for raster scans, clean floor plans, or CAD/SVG drawings",
+      "Weighing end-to-end learning versus deterministic geometry and guarded agentic correction"
+    ],
+    "description": "Evidence-backed comparison across CNN+IP, optimization/DP, Transformer/Seq2Seq, point-based CAD symbol spotting, and VLM/agentic paradigms.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "cadspotting-lscad-3d-interior"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cubicasa5k-multitask-cnn"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "floor-sp-roomwise-dp"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "floorplan-vlm-json-sft-grpo"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "floorplan2guide-graph-gain"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "multi-unit-cubicasa-f1"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "raster-to-vector-ip-recovery"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "raster2seq-polygon-seq"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "raster2seq-waffle-generalization"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "roomformer-two-level-queries"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "sympoint-point-cloud-cad"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "vlm-drawing-literacy-contradiction"
+      },
+      {
+        "link_type": "about",
+        "target_id": "raster-to-vector"
+      },
+      {
+        "link_type": "about",
+        "target_id": "floor-sp"
+      },
+      {
+        "link_type": "about",
+        "target_id": "roomformer"
+      },
+      {
+        "link_type": "about",
+        "target_id": "raster2seq"
+      },
+      {
+        "link_type": "about",
+        "target_id": "sympoint"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cadspotting"
+      },
+      {
+        "link_type": "about",
+        "target_id": "multi-unit-seg"
+      },
+      {
+        "link_type": "about",
+        "target_id": "floorplanvlm"
+      },
+      {
+        "link_type": "about",
+        "target_id": "floorplan2guide"
+      },
+      {
+        "link_type": "about",
+        "target_id": "cubicasa5k"
+      },
+      {
+        "link_type": "about",
+        "target_id": "waffle"
+      },
+      {
+        "link_type": "about",
+        "target_id": "floorplancad"
+      },
+      {
+        "link_type": "about",
+        "target_id": "aecv-bench"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "floorplan-to-3d-fundamentals"
+      },
+      {
+        "link_type": "compares",
+        "target_id": "benchmarks-and-failure-modes"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "choosing-a-3d-reconstruction-pipeline"
+      }
+    ],
+    "source_count": 11,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]

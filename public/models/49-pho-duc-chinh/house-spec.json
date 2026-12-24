@@ -1,0 +1,183 @@
+{
+  "project": "49 Pho Duc Chinh, Ben Thanh Ward (formerly Nguyen Thai Binh Ward), District 1, HCMC",
+  "source_basis": {
+    "legal_plan": "1996 sô hồng Mục II c/ Sơ đồ (scanned 737x422 px public image)",
+    "facade_photo": "mat_tien_49_pdc.jpg (1600x2025 px, 2026 listing showing post-1996 street-front balconies)",
+    "kb_pack": "/Users/apple/business-simulation/knowledge/floorplan-to-3d"
+  },
+  "units": "meters",
+  "coordinate_convention": {
+    "blender_internal": "Right-handed Z-up: X = depth rear (0.00) -> front street (17.18), Y = width south (0.00) -> north (4.00), Z = elevation above sidewalk (0.00)",
+    "gltf_export": "glTF 2.0 Section 3.4 right-handed +Y up, meters (export_yup=true, export_apply=true)"
+  },
+  "provenance_tags": {
+    "verified_plan": "Explicitly written and arithmetically closed on 1996 sô hồng drawing",
+    "measured_scan_pixel": "Measured via pixel grid overlay on scanned floor plan (~0.05-0.15 m uncertainty)",
+    "estimated_svm_facade": "Estimated from 2026 facade photo via Single View Metrology ratios (±0.35 m uncertainty)",
+    "estimated_assumption": "Typical Vietnamese townhouse construction default (no section/CAD drawings publicly available)"
+  },
+  "global": {
+    "main_width_y": { "value": 4.00, "tag": "verified_plan", "note": "400 cm exact; 4.00 x 17.18 = 68.72 m²" },
+    "main_length_x": { "value": 17.18, "tag": "verified_plan", "note": "543 + 1175 = 1718 cm" },
+    "upper_length_x": { "value": 10.38, "tag": "verified_plan", "note": "338 + 205 + 495 = 1038 cm" },
+    "rear_zone_x": { "value": 3.38, "tag": "verified_plan" },
+    "core_zone_x": { "value": 2.05, "tag": "verified_plan", "note": "338 + 205 = 543 cm (aligns with ground kitchen wall)" },
+    "front_zone_lower_x": { "value": 11.75, "tag": "verified_plan" },
+    "front_zone_upper_x": { "value": 4.95, "tag": "verified_plan" },
+    "balcony_depth_x": { "value": 0.95, "tag": "measured_scan_pixel", "note": "Label ~95 cm blurred on scan" },
+    "ext_wall_thickness": { "value": 0.20, "tag": "estimated_assumption" },
+    "int_wall_thickness": { "value": 0.10, "tag": "estimated_assumption" },
+    "slab_thickness": { "value": 0.15, "tag": "estimated_assumption" },
+    "parapet_height": { "value": 0.45, "tag": "estimated_assumption" },
+    "railing_height": { "value": 0.95, "tag": "estimated_svm_facade", "note": "Old 1960s/1990s steel railing visually ~0.90-1.05 m" },
+    "door_height": { "value": 2.20, "tag": "estimated_assumption" }
+  },
+  "void_shaft_upper": {
+    "tag": "measured_scan_pixel",
+    "x0": 3.38,
+    "x1": 5.43,
+    "y0": 0.20,
+    "y1": 2.30,
+    "note": "Floors 3 & 4 X-marked skylight/void shaft aligned across 205 cm core (~2.30 m Y label on Tầng III scan)"
+  },
+  "void_shaft_floor2": {
+    "tag": "measured_scan_pixel",
+    "x0": 3.95,
+    "x1": 5.30,
+    "y0": 0.85,
+    "y1": 2.30,
+    "note": "Floor 2 X-marked void (135 cm X label) aligned vertically inside 205 cm core"
+  },
+  "rear_wc_floor1": {
+    "tag": "measured_scan_pixel",
+    "x0": -1.35,
+    "x1": 0.00,
+    "y0": 0.00,
+    "y1": 3.08,
+    "height": 2.75,
+    "note": "135 cm deep rear projection (~308 cm wide, blurred on scan), flush with south wall Y=0"
+  },
+  "floors": [
+    {
+      "id": "floor_1_tret",
+      "label": "Tầng I (Trệt / Ground)",
+      "z_base": 0.00,
+      "gross_height": 4.00,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.18,
+      "has_rear_wc": true,
+      "balcony_depth": 0.0,
+      "partitions": [
+        { "id": "f1_kitchen_wall", "axis": "y", "pos": 5.43, "y0": 0.20, "y1": 3.80, "door_y0": 1.65, "door_y1": 2.85, "tag": "verified_plan" }
+      ],
+      "front_opening": { "type": "roller_shutter", "y0": 0.30, "y1": 3.70, "z0": 0.15, "z1": 3.25, "tag": "estimated_svm_facade" },
+      "rear_opening": { "type": "door", "y0": 1.15, "y1": 2.05, "z0": 0.15, "z1": 2.25, "tag": "estimated_assumption" },
+      "stair_up": {
+        "style": "straight",
+        "x0": 6.00,
+        "x1": 9.85,
+        "y0": 0.20,
+        "y1": 1.15,
+        "steps": 21,
+        "tag": "measured_scan_pixel",
+        "note": "Along south party wall, lower cut ~6.5-7.8 m arriving at Floor 2 near x=9.85 m"
+      },
+      "slab_cutouts": []
+    },
+    {
+      "id": "floor_2_lau1",
+      "label": "Tầng II (Lầu 1)",
+      "z_base": 4.00,
+      "gross_height": 3.50,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.18,
+      "has_rear_wc": false,
+      "balcony_depth": 0.0,
+      "partitions": [
+        { "id": "f2_rear_wall", "axis": "y", "pos": 3.38, "y0": 0.20, "y1": 3.80, "door_y0": 2.55, "door_y1": 3.45, "tag": "verified_plan" },
+        { "id": "f2_core_wall", "axis": "y", "pos": 5.43, "y0": 0.20, "y1": 3.80, "door_y0": 2.55, "door_y1": 3.45, "tag": "verified_plan" }
+      ],
+      "front_opening": { "type": "double_window_door", "y0": 0.45, "y1": 3.55, "z0": 4.15, "z1": 6.75, "tag": "estimated_svm_facade" },
+      "rear_opening": { "type": "window", "y0": 1.30, "y1": 2.70, "z0": 5.10, "z1": 6.60, "tag": "estimated_assumption" },
+      "stair_up": {
+        "style": "l_shaped",
+        "short_leg": { "x0": 5.43, "x1": 6.38, "y0": 1.15, "y1": 2.25, "steps": 6 },
+        "main_leg": { "x0": 6.38, "x1": 9.40, "y0": 0.20, "y1": 1.15, "steps": 13 },
+        "tag": "measured_scan_pixel"
+      },
+      "slab_cutouts": [
+        { "id": "f2_stair_well", "x0": 5.95, "x1": 9.90, "y0": 0.18, "y1": 1.18 },
+        { "id": "f2_void_x", "x0": 3.95, "x1": 5.30, "y0": 0.85, "y1": 2.30 }
+      ]
+    },
+    {
+      "id": "floor_3_lau2",
+      "label": "Tầng III (Lầu 2)",
+      "z_base": 7.50,
+      "gross_height": 3.40,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 10.38,
+      "has_rear_wc": false,
+      "balcony_depth": 0.95,
+      "partitions": [
+        { "id": "f3_rear_wall", "axis": "y", "pos": 3.38, "y0": 0.20, "y1": 3.80, "door_y0": 2.45, "door_y1": 3.35, "tag": "verified_plan" },
+        { "id": "f3_core_wall", "axis": "y", "pos": 5.43, "y0": 0.20, "y1": 3.80, "door_y0": 2.45, "door_y1": 3.35, "tag": "verified_plan" },
+        { "id": "f3_rear_subroom_h", "axis": "x", "pos": 2.75, "x0": 0.20, "x1": 3.38, "door_x0": 1.65, "door_x1": 2.40, "tag": "measured_scan_pixel" },
+        { "id": "f3_rear_subroom_v", "axis": "y", "pos": 1.25, "y0": 2.75, "y1": 3.80, "door_y0": null, "door_y1": null, "tag": "measured_scan_pixel" }
+      ],
+      "front_opening": { "type": "balcony_doors", "y0": 0.45, "y1": 3.55, "z0": 7.65, "z1": 10.15, "tag": "estimated_assumption" },
+      "rear_opening": { "type": "window", "y0": 0.90, "y1": 2.20, "z0": 8.60, "z1": 10.00, "tag": "estimated_assumption" },
+      "stair_up": {
+        "style": "l_shaped",
+        "short_leg": { "x0": 5.43, "x1": 6.35, "y0": 1.15, "y1": 2.20, "steps": 6 },
+        "main_leg": { "x0": 6.35, "x1": 9.15, "y0": 0.20, "y1": 1.15, "steps": 13 },
+        "tag": "measured_scan_pixel"
+      },
+      "slab_cutouts": [
+        { "id": "f3_stair_well_m", "x0": 5.43, "x1": 9.45, "y0": 0.18, "y1": 1.18 },
+        { "id": "f3_stair_well_s", "x0": 5.43, "x1": 6.40, "y0": 1.15, "y1": 2.25 },
+        { "id": "f3_void_x", "x0": 3.38, "x1": 5.38, "y0": 0.20, "y1": 2.30 }
+      ]
+    },
+    {
+      "id": "floor_4_lau3",
+      "label": "Tầng IV (Lầu 3)",
+      "z_base": 10.90,
+      "gross_height": 3.30,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 10.38,
+      "has_rear_wc": false,
+      "balcony_depth": 0.95,
+      "partitions": [
+        { "id": "f4_rear_wall", "axis": "y", "pos": 3.38, "y0": 0.20, "y1": 3.80, "door_y0": 2.45, "door_y1": 3.35, "tag": "verified_plan" },
+        { "id": "f4_core_wall", "axis": "y", "pos": 5.43, "y0": 0.20, "y1": 3.80, "door_y0": 2.45, "door_y1": 3.35, "tag": "verified_plan" }
+      ],
+      "front_opening": { "type": "balcony_doors", "y0": 0.45, "y1": 3.55, "z0": 11.05, "z1": 13.45, "tag": "estimated_assumption" },
+      "rear_opening": { "type": "window", "y0": 1.30, "y1": 2.70, "z0": 11.95, "z1": 13.30, "tag": "estimated_assumption" },
+      "stair_up": null,
+      "slab_cutouts": [
+        { "id": "f4_stair_well_m", "x0": 5.43, "x1": 9.20, "y0": 0.18, "y1": 1.18 },
+        { "id": "f4_stair_well_s", "x0": 5.43, "x1": 6.40, "y0": 1.15, "y1": 2.20 },
+        { "id": "f4_void_x", "x0": 3.38, "x1": 5.38, "y0": 0.20, "y1": 2.30 }
+      ]
+    }
+  ],
+  "roof": {
+    "z_base": 14.20,
+    "x_min": 0.00,
+    "x_max": 10.38,
+    "skylight_cutout": { "x0": 3.38, "x1": 5.38, "y0": 0.20, "y1": 2.30 }
+  },
+  "post1996_renovation_ghost": {
+    "enabled": true,
+    "note": "Translucent reference envelope showing upper-floor street-front balconies visible in 2026 photo (mat_tien_49_pdc.jpg), separated from the solid 1996 legal sô hồng massing.",
+    "x_start": 10.38,
+    "x_end": 17.18,
+    "z_start": 7.50,
+    "z_end": 14.35
+  }
+}

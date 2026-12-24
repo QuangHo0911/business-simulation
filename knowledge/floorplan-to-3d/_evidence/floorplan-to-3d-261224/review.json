@@ -1,0 +1,205 @@
+{
+  "reviewer_runtime": "antigravity-claude-opus",
+  "verdict": "pass",
+  "note": "38/38 quotes verbatim, digests match captures. a34/a37 resolutions scoped and honest (a37 rests on first-party agent dossier; listing figure second-hand). Minor overreach: a12 'watermarks' unsupported; a29 Y-up export is inference; a13 95cm marked blurry in source. Version/execution NA honest: claims are spec-versioned (IFC4, glTF 2.0) not library-API-bound; only exec capture is cat of dossier.",
+  "reviewed_at": "2026-12-24T12:02:36+00:00",
+  "ledger_sha256": "6c3d8118886cb83f2aec8b90e6ca9da88d905ed5c1833aeda0342620ba2526d9",
+  "captures_sha256": "1b6661777be517c0d23474ab8b189a59efe97f1bc934d9832a413fc0333cbc30",
+  "claims_sha256": "961a19537163515c4a55a4e9fed116960c32ac96368341f53211ba20e68926d0",
+  "confirm_version_na": true,
+  "confirm_execution_na": true,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1904.01920",
+      "path": "_evidence/floorplan-to-3d-261224/sources/cubicasa5k-2019.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.06702",
+      "path": "_evidence/floorplan-to-3d-261224/sources/floor-sp-2019.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.15658",
+      "path": "_evidence/floorplan-to-3d-261224/sources/roomformer-2022.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://floorplancad.github.io/",
+      "path": "_evidence/floorplan-to-3d-261224/sources/floorplancad-2021.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.00955",
+      "path": "_evidence/floorplan-to-3d-261224/sources/waffle-2024.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.07377",
+      "path": "_evidence/floorplan-to-3d-261224/sources/cadspotting-2024.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.10556",
+      "path": "_evidence/floorplan-to-3d-261224/sources/sympoint-2024.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.09016",
+      "path": "_evidence/floorplan-to-3d-261224/sources/raster2seq-2026.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.06507",
+      "path": "_evidence/floorplan-to-3d-261224/sources/floorplanvlm-2026.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.14006",
+      "path": "_evidence/floorplan-to-3d-261224/sources/resplan-2025.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.05375",
+      "path": "_evidence/floorplan-to-3d-261224/sources/plan2scene-2021.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.11554",
+      "path": "_evidence/floorplan-to-3d-261224/sources/mansion-2026.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.01526",
+      "path": "_evidence/floorplan-to-3d-261224/sources/multi-unit-2024.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://github.com/art-programmer/FloorplanTransformation",
+      "path": "_evidence/floorplan-to-3d-261224/sources/raster-to-vector-repo.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/schema/ifcproductextension/lexical/ifcbuildingstorey.htm",
+      "path": "_evidence/floorplan-to-3d-261224/sources/ifc4-buildingstorey.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/schema/ifcsharedbldgelements/lexical/ifcwall.htm",
+      "path": "_evidence/floorplan-to-3d-261224/sources/ifc4-wall.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/single-view-metrology-3/",
+      "path": "_evidence/floorplan-to-3d-261224/sources/criminisi-msr-2000.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.17237",
+      "path": "_evidence/floorplan-to-3d-261224/sources/guarded-agentic-plan2model-2026.txt",
+      "status": "ok",
+      "quotes_found": 3,
+      "quotes_total": 3,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.04819",
+      "path": "_evidence/floorplan-to-3d-261224/sources/aecv-bench-2026.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.12177",
+      "path": "_evidence/floorplan-to-3d-261224/sources/floorplan2guide-2025.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.15418",
+      "path": "_evidence/floorplan-to-3d-261224/sources/drawingvqa-2026.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://www.khronos.org/gltf/",
+      "path": "_evidence/floorplan-to-3d-261224/sources/khronos-gltf2.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://ec-3.org/publication/ec32026_212/",
+      "path": "_evidence/floorplan-to-3d-261224/sources/ec3-2026-dim-bim.txt",
+      "status": "ok",
+      "quotes_found": 2,
+      "quotes_total": 2,
+      "missing_atoms": []
+    },
+    {
+      "url": "https://docs.ifcopenshell.org/ifcopenshell-python/geometry_creation.html",
+      "path": "_evidence/floorplan-to-3d-261224/sources/ifcopenshell-geom-creation.txt",
+      "status": "ok",
+      "quotes_found": 1,
+      "quotes_total": 1,
+      "missing_atoms": []
+    }
+  ]
+}

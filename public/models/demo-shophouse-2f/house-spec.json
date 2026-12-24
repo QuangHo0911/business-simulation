@@ -1,0 +1,73 @@
+{
+  "project": "Demo Shophouse 2F (5x12m Test Fixture)",
+  "source_basis": {
+    "legal_plan": "Synthetic verification fixture proving pipeline generalizes beyond 49 Pho Duc Chinh",
+    "kb_pack": "/Users/apple/business-simulation/knowledge/floorplan-to-3d"
+  },
+  "units": "meters",
+  "global": {
+    "main_width_y": { "value": 5.00, "tag": "verified_plan" },
+    "main_length_x": { "value": 12.00, "tag": "verified_plan" },
+    "labeled_area_m2": { "value": 60.00, "tag": "verified_plan" },
+    "upper_length_x": { "value": 8.50, "tag": "verified_plan" },
+    "rear_zone_x": { "value": 3.00, "tag": "verified_plan" },
+    "core_zone_x": { "value": 2.00, "tag": "verified_plan" },
+    "front_zone_lower_x": { "value": 7.00, "tag": "verified_plan" },
+    "front_zone_upper_x": { "value": 3.50, "tag": "verified_plan" },
+    "balcony_depth_x": { "value": 1.00, "tag": "verified_plan" },
+    "ext_wall_thickness": { "value": 0.20, "tag": "estimated_assumption" },
+    "int_wall_thickness": { "value": 0.10, "tag": "estimated_assumption" },
+    "slab_thickness": { "value": 0.15, "tag": "estimated_assumption" },
+    "parapet_height": { "value": 0.45, "tag": "estimated_assumption" },
+    "railing_height": { "value": 1.05, "tag": "estimated_assumption" },
+    "door_height": { "value": 2.20, "tag": "estimated_assumption" }
+  },
+  "floors": [
+    {
+      "id": "floor_1_tret",
+      "label": "Tầng 1 (Trệt)",
+      "z_base": 0.00,
+      "gross_height": 3.80,
+      "height_tag": "estimated_assumption",
+      "x_min": 0.00,
+      "x_max": 12.00,
+      "has_rear_wc": false,
+      "balcony_depth": 0.0,
+      "partitions": [
+        { "id": "d_f1_rear", "axis": "y", "pos": 3.00, "y0": 0.20, "y1": 4.80, "door_y0": 2.00, "door_y1": 3.00, "tag": "verified_plan" }
+      ],
+      "front_opening": { "type": "roller_shutter", "y0": 0.40, "y1": 4.60, "z0": 0.15, "z1": 3.10, "tag": "estimated_assumption" },
+      "rear_opening": { "type": "window", "y0": 1.70, "y1": 3.30, "z0": 1.10, "z1": 2.50, "tag": "estimated_assumption" },
+      "stair_up": { "style": "straight", "x0": 4.20, "x1": 8.00, "y0": 0.20, "y1": 1.15, "steps": 19, "tag": "verified_plan" },
+      "slab_cutouts": []
+    },
+    {
+      "id": "floor_2_lau1",
+      "label": "Tầng 2 (Lầu 1)",
+      "z_base": 3.80,
+      "gross_height": 3.40,
+      "height_tag": "estimated_assumption",
+      "x_min": 0.00,
+      "x_max": 8.50,
+      "has_rear_wc": false,
+      "balcony_depth": 1.00,
+      "partitions": [
+        { "id": "d_f2_rear", "axis": "y", "pos": 3.00, "y0": 0.20, "y1": 4.80, "door_y0": 2.50, "door_y1": 3.40, "tag": "verified_plan" },
+        { "id": "d_f2_core", "axis": "y", "pos": 5.00, "y0": 0.20, "y1": 4.80, "door_y0": 2.50, "door_y1": 3.40, "tag": "verified_plan" }
+      ],
+      "front_opening": { "type": "balcony_doors", "y0": 0.60, "y1": 4.40, "z0": 3.95, "z1": 6.45, "tag": "estimated_assumption" },
+      "rear_opening": { "type": "window", "y0": 1.80, "y1": 3.20, "z0": 4.80, "z1": 6.20, "tag": "estimated_assumption" },
+      "stair_up": null,
+      "slab_cutouts": [
+        { "id": "d_f2_stair_well", "x0": 4.15, "x1": 8.05, "y0": 0.18, "y1": 1.18 },
+        { "id": "d_f2_void_x", "x0": 3.15, "x1": 4.85, "y0": 1.30, "y1": 2.80 }
+      ]
+    }
+  ],
+  "roof": {
+    "z_base": 7.20,
+    "x_min": 0.00,
+    "x_max": 8.50,
+    "skylight_cutout": { "x0": 3.15, "x1": 4.85, "y0": 1.30, "y1": 2.80 }
+  }
+}

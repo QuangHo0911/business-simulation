@@ -1,0 +1,9 @@
+Source-URL: https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/
+Fetched: 2026-12-24T10:33:20+00:00
+
+Specification of data schema standard for the construction and fm industries
+Industry Foundation Classes
+Release IFC4, Official release
+published by buildingSMART International Ltd.
+copyright by buildingSMART International Ltd. 1996-2020
+using the IFC4 documentation requires a browser capable to display frames.

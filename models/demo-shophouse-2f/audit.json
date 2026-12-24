@@ -1,0 +1,65 @@
+{
+  "project": "Demo Shophouse 2F (5x12m Test Fixture)",
+  "slug": "demo-shophouse-2f",
+  "blender_version": "5.3.0",
+  "unit_system": "METRIC",
+  "scale_length": 1.0,
+  "arch_object_count": 100,
+  "total_verts": 882,
+  "total_faces": 650,
+  "non_manifold_objects": [],
+  "non_unit_scale_objects": [],
+  "bbox_all_arch_m": {
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": [
+      12.55,
+      5.0,
+      7.8
+    ],
+    "size_xyz": [
+      12.55,
+      5.0,
+      7.8
+    ]
+  },
+  "bbox_main_block_m": {
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": [
+      12.0,
+      5.0,
+      7.8
+    ],
+    "size_xyz": [
+      12.0,
+      5.0,
+      7.8
+    ]
+  },
+  "expected_main_block_xy_m": [
+    12.0,
+    5.0
+  ],
+  "glb_verification": {
+    "file": "/Users/apple/business-simulation/models/demo-shophouse-2f/demo-shophouse-2f.glb",
+    "bytes": 134088,
+    "magic": "glTF",
+    "version": 2,
+    "node_count": 103,
+    "mesh_count": 103,
+    "material_count": 10
+  },
+  "renders": [
+    "01_exterior_3quarter.png",
+    "02_facade_elevation.png",
+    "03_cutaway_interior.png",
+    "04_top_plan_cut.png"
+  ]
+}

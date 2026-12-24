@@ -1,0 +1,3654 @@
+Source-URL: https://docs.blender.org/api/current/bmesh.ops.html
+Fetched: 2026-12-24T12:20:17+00:00
+
+Skip to content
+Blender Python API
+Blender Python API
+Documentation
+Quickstart
+API Overview
+API Reference Usage
+Best Practice
+Tips and Tricks
+Gotchas
+Troubleshooting Errors & Crashes
+Python Threads are Not Supported
+Internal Data & Their Python Objects
+Using Operators
+Modes and Mesh Access
+Bones & Armatures
+File Paths & String Encoding
+Advanced
+Blender as a Python Module
+Change Log
+Contribute Documentation
+Application Modules
+Context Access (bpy.context)
+Data Access (bpy.data)
+Message Bus (bpy.msgbus)
+Operators (bpy.ops)
+Action Operators
+Anim Operators
+Armature Operators
+Asset Operators
+Boid Operators
+Brush Operators
+Buttons Operators
+Cachefile Operators
+Camera Operators
+Clip Operators
+Cloth Operators
+Collection Operators
+Console Operators
+Constraint Operators
+Curve Operators
+Curves Operators
+Cycles Operators
+Dpaint Operators
+Ed Operators
+Export Anim Operators
+Export Scene Operators
+Extensions Operators
+File Operators
+Fluid Operators
+Font Operators
+Geometry Operators
+Gizmogroup Operators
+Gpencil Operators
+Graph Operators
+Grease Pencil Operators
+Image Operators
+Import Anim Operators
+Import Curve Operators
+Import Scene Operators
+Info Operators
+Lattice Operators
+Marker Operators
+Mask Operators
+Material Operators
+Mball Operators
+Mesh Operators
+Nla Operators
+Node Operators
+Object Operators
+Outliner Operators
+Paint Operators
+Paintcurve Operators
+Palette Operators
+Particle Operators
+Pointcloud Operators
+Pose Operators
+Poselib Operators
+Preferences Operators
+Project Operators
+Ptcache Operators
+Render Operators
+Rigidbody Operators
+Scene Operators
+Screen Operators
+Script Operators
+Sculpt Operators
+Sculpt Curves Operators
+Sequencer Operators
+Sound Operators
+Spreadsheet Operators
+Surface Operators
+Text Operators
+Text Editor Operators
+Texture Operators
+Transform Operators
+Ui Operators
+Uilist Operators
+Uv Operators
+View2D Operators
+View3D Operators
+Wm Operators
+Workspace Operators
+World Operators
+Types (bpy.types)
+bpy_struct
+AOV(bpy_struct)
+AOVs(bpy_prop_collection)
+ActionChannelbag(bpy_struct)
+ActionChannelbagFCurves(bpy_prop_collection)
+ActionChannelbagGroups(bpy_prop_collection)
+ActionChannelbags(bpy_prop_collection)
+ActionGroup(bpy_struct)
+ActionLayer(bpy_struct)
+ActionLayers(bpy_prop_collection)
+ActionPoseMarkers(bpy_prop_collection)
+ActionSlot(bpy_struct)
+ActionSlots(bpy_prop_collection)
+ActionStrip(bpy_struct)
+ActionKeyframeStrip(ActionStrip)
+ActionStrips(bpy_prop_collection)
+Addon(bpy_struct)
+AddonPreferences(bpy_struct)
+Addons(bpy_prop_collection)
+AnimData(bpy_struct)
+AnimDataDrivers(bpy_prop_collection)
+AnimViz(bpy_struct)
+AnimVizMotionPaths(bpy_struct)
+AnnotationFrame(bpy_struct)
+AnnotationFrames(bpy_prop_collection)
+AnnotationLayer(bpy_struct)
+AnnotationLayers(bpy_prop_collection)
+AnnotationStroke(bpy_struct)
+AnnotationStrokePoint(bpy_struct)
+AnnotationStrokePoints(bpy_prop_collection)
+AnnotationStrokes(bpy_prop_collection)
+AnyType(bpy_struct)
+Area(bpy_struct)
+AreaSpaces(bpy_prop_collection)
+ArmatureBones(bpy_prop_collection)
+ArmatureConstraintTargets(bpy_prop_collection)
+ArmatureEditBones(bpy_prop_collection)
+AssetLibrary(bpy_struct)
+AssetLibraryCollection(bpy_prop_collection)
+AssetLibraryReference(bpy_struct)
+AssetMetaData(bpy_struct)
+AssetRepresentation(bpy_struct)
+AssetShelf(bpy_struct)
+IMAGE_AST_brush_paint(AssetShelf)
+NODE_AST_compositor(AssetShelf)
+VIEW3D_AST_brush_gpencil_paint(AssetShelf)
+VIEW3D_AST_brush_gpencil_sculpt(AssetShelf)
+VIEW3D_AST_brush_gpencil_vertex(AssetShelf)
+VIEW3D_AST_brush_gpencil_weight(AssetShelf)
+VIEW3D_AST_brush_sculpt(AssetShelf)
+VIEW3D_AST_brush_sculpt_curves(AssetShelf)
+VIEW3D_AST_brush_texture_paint(AssetShelf)
+VIEW3D_AST_brush_vertex_paint(AssetShelf)
+VIEW3D_AST_brush_weight_paint(AssetShelf)
+VIEW3D_AST_pose_library(AssetShelf)
+AssetTag(bpy_struct)
+AssetTags(bpy_prop_collection)
+AssetWeakReference(bpy_struct)
+Attribute(bpy_struct)
+BoolAttribute(Attribute)
+ByteColorAttribute(Attribute)
+ByteIntAttribute(Attribute)
+Float2Attribute(Attribute)
+Float4Attribute(Attribute)
+Float4x4Attribute(Attribute)
+FloatAttribute(Attribute)
+FloatColorAttribute(Attribute)
+FloatVectorAttribute(Attribute)
+Int2Attribute(Attribute)
+IntAttribute(Attribute)
+QuaternionAttribute(Attribute)
+Short2Attribute(Attribute)
+StringAttribute(Attribute)
+AttributeGroupCurves(bpy_prop_collection)
+AttributeGroupGreasePencil(bpy_prop_collection)
+AttributeGroupGreasePencilDrawing(bpy_prop_collection)
+AttributeGroupMesh(bpy_prop_collection)
+AttributeGroupPointCloud(bpy_prop_collection)
+BakeSettings(bpy_struct)
+BezierSplinePoint(bpy_struct)
+BlendData(bpy_struct)
+BlendDataActions(bpy_prop_collection)
+BlendDataAnnotations(bpy_prop_collection)
+BlendDataArmatures(bpy_prop_collection)
+BlendDataBrushes(bpy_prop_collection)
+BlendDataCacheFiles(bpy_prop_collection)
+BlendDataCameras(bpy_prop_collection)
+BlendDataCollections(bpy_prop_collection)
+BlendDataCurves(bpy_prop_collection)
+BlendDataFonts(bpy_prop_collection)
+BlendDataGreasePencilsV3(bpy_prop_collection)
+BlendDataHairCurves(bpy_prop_collection)
+BlendDataImages(bpy_prop_collection)
+BlendDataLattices(bpy_prop_collection)
+BlendDataLibraries(bpy_prop_collection)
+BlendDataLights(bpy_prop_collection)
+BlendDataLineStyles(bpy_prop_collection)
+BlendDataMasks(bpy_prop_collection)
+BlendDataMaterials(bpy_prop_collection)
+BlendDataMeshes(bpy_prop_collection)
+BlendDataMetaBalls(bpy_prop_collection)
+BlendDataMovieClips(bpy_prop_collection)
+BlendDataNodeTrees(bpy_prop_collection)
+BlendDataObjects(bpy_prop_collection)
+BlendDataPaintCurves(bpy_prop_collection)
+BlendDataPalettes(bpy_prop_collection)
+BlendDataParticles(bpy_prop_collection)
+BlendDataPointClouds(bpy_prop_collection)
+BlendDataProbes(bpy_prop_collection)
+BlendDataScenes(bpy_prop_collection)
+BlendDataScreens(bpy_prop_collection)
+BlendDataSounds(bpy_prop_collection)
+BlendDataSpeakers(bpy_prop_collection)
+BlendDataTexts(bpy_prop_collection)
+BlendDataTextures(bpy_prop_collection)
+BlendDataVolumes(bpy_prop_collection)
+BlendDataWindowManagers(bpy_prop_collection)
+BlendDataWorkSpaces(bpy_prop_collection)
+BlendDataWorlds(bpy_prop_collection)
+BlendFileColorspace(bpy_struct)
+BlendImportContext(bpy_struct)
+BlendImportContextItem(bpy_struct)
+BlendImportContextItems(bpy_prop_collection)
+BlendImportContextLibraries(bpy_prop_collection)
+BlendImportContextLibrary(bpy_struct)
+BlenderProject(bpy_struct)
+BlenderRNA(bpy_struct)
+BoidRule(bpy_struct)
+BoidRuleAverageSpeed(BoidRule)
+BoidRuleAvoid(BoidRule)
+BoidRuleAvoidCollision(BoidRule)
+BoidRuleFight(BoidRule)
+BoidRuleFollowLeader(BoidRule)
+BoidRuleGoal(BoidRule)
+BoidSettings(bpy_struct)
+BoidState(bpy_struct)
+Bone(bpy_struct)
+BoneCollection(bpy_struct)
+BoneCollectionMemberships(bpy_prop_collection)
+BoneCollections(bpy_prop_collection)
+BoneColor(bpy_struct)
+BoolAttributeValue(bpy_struct)
+BrushCapabilities(bpy_struct)
+BrushCapabilitiesImagePaint(bpy_struct)
+BrushCapabilitiesSculpt(bpy_struct)
+BrushCapabilitiesVertexPaint(bpy_struct)
+BrushCapabilitiesWeightPaint(bpy_struct)
+BrushCurvesSculptSettings(bpy_struct)
+BrushGpencilSettings(bpy_struct)
+ByteColorAttributeValue(bpy_struct)
+ByteIntAttributeValue(bpy_struct)
+CacheFileLayer(bpy_struct)
+CacheFileLayers(bpy_prop_collection)
+CacheObjectPath(bpy_struct)
+CacheObjectPaths(bpy_prop_collection)
+CameraBackgroundImage(bpy_struct)
+CameraBackgroundImages(bpy_prop_collection)
+CameraDOFSettings(bpy_struct)
+CameraStereoData(bpy_struct)
+ChannelDriverVariables(bpy_prop_collection)
+ChildParticle(bpy_struct)
+ClothCollisionSettings(bpy_struct)
+ClothSettings(bpy_struct)
+ClothSolverResult(bpy_struct)
+CollectionChild(bpy_struct)
+CollectionChildren(bpy_prop_collection)
+CollectionExport(bpy_struct)
+CollectionExports(bpy_prop_collection)
+CollectionImport(bpy_struct)
+CollectionLightLinking(bpy_struct)
+CollectionObject(bpy_struct)
+CollectionObjects(bpy_prop_collection)
+CollisionSettings(bpy_struct)
+ColorManagedDisplaySettings(bpy_struct)
+ColorManagedInputColorspaceSettings(bpy_struct)
+ColorManagedSequencerColorspaceSettings(bpy_struct)
+ColorManagedViewSettings(bpy_struct)
+ColorMapping(bpy_struct)
+ColorRamp(bpy_struct)
+ColorRampElement(bpy_struct)
+ColorRampElements(bpy_prop_collection)
+CombineListItem(bpy_struct)
+ConsoleLine(bpy_struct)
+Constraint(bpy_struct)
+ActionConstraint(Constraint)
+ArmatureConstraint(Constraint)
+CameraSolverConstraint(Constraint)
+ChildOfConstraint(Constraint)
+ClampToConstraint(Constraint)
+CopyLocationConstraint(Constraint)
+CopyRotationConstraint(Constraint)
+CopyScaleConstraint(Constraint)
+CopyTransformsConstraint(Constraint)
+DampedTrackConstraint(Constraint)
+FloorConstraint(Constraint)
+FollowPathConstraint(Constraint)
+FollowTrackConstraint(Constraint)
+GeometryAttributeConstraint(Constraint)
+KinematicConstraint(Constraint)
+LimitDistanceConstraint(Constraint)
+LimitLocationConstraint(Constraint)
+LimitRotationConstraint(Constraint)
+LimitScaleConstraint(Constraint)
+LockedTrackConstraint(Constraint)
+MaintainVolumeConstraint(Constraint)
+ObjectSolverConstraint(Constraint)
+PivotConstraint(Constraint)
+ShrinkwrapConstraint(Constraint)
+SplineIKConstraint(Constraint)
+StretchToConstraint(Constraint)
+TrackToConstraint(Constraint)
+TransformCacheConstraint(Constraint)
+TransformConstraint(Constraint)
+ConstraintTarget(bpy_struct)
+ConstraintTargetBone(bpy_struct)
+Context(bpy_struct)
+CryptomatteEntry(bpy_struct)
+CurveMap(bpy_struct)
+CurveMapPoint(bpy_struct)
+CurveMapPoints(bpy_prop_collection)
+CurveMapping(bpy_struct)
+CurvePaintSettings(bpy_struct)
+CurvePoint(bpy_struct)
+CurveProfile(bpy_struct)
+CurveProfilePoint(bpy_struct)
+CurveProfilePoints(bpy_prop_collection)
+CurveSlice(bpy_struct)
+CurveSplines(bpy_prop_collection)
+Depsgraph(bpy_struct)
+DepsgraphObjectInstance(bpy_struct)
+DepsgraphUpdate(bpy_struct)
+DisplaySafeAreas(bpy_struct)
+DopeSheet(bpy_struct)
+Driver(bpy_struct)
+DriverTarget(bpy_struct)
+DriverVariable(bpy_struct)
+DynamicPaintBrushSettings(bpy_struct)
+DynamicPaintCanvasSettings(bpy_struct)
+DynamicPaintSurface(bpy_struct)
+DynamicPaintSurfaces(bpy_prop_collection)
+EQCurveMappingData(bpy_struct)
+EditBone(bpy_struct)
+EffectorWeights(bpy_struct)
+EnumPropertyItem(bpy_struct)
+Event(bpy_struct)
+FCurve(bpy_struct)
+FCurveKeyframePoints(bpy_prop_collection)
+FCurveModifiers(bpy_prop_collection)
+FCurveSample(bpy_struct)
+FFmpegSettings(bpy_struct)
+FModifier(bpy_struct)
+FModifierCycles(FModifier)
+FModifierEnvelope(FModifier)
+FModifierFunctionGenerator(FModifier)
+FModifierGenerator(FModifier)
+FModifierLimits(FModifier)
+FModifierNoise(FModifier)
+FModifierSmooth(FModifier)
+FModifierStepped(FModifier)
+FModifierEnvelopeControlPoint(bpy_struct)
+FModifierEnvelopeControlPoints(bpy_prop_collection)
+FieldSettings(bpy_struct)
+FileAssetSelectIDFilter(bpy_struct)
+FileBrowserFSMenuEntry(bpy_struct)
+FileHandler(bpy_struct)
+IMAGE_FH_drop_handler(FileHandler)
+IO_FH_gltf2(FileHandler)
+IO_FH_svg_as_curves(FileHandler)
+NODE_FH_image_node(FileHandler)
+SEQUENCER_FH_image_strip(FileHandler)
+SEQUENCER_FH_movie_strip(FileHandler)
+SEQUENCER_FH_sound_strip(FileHandler)
+SEQUENCER_FH_text_strip(FileHandler)
+VIEW3D_FH_camera_background_image(FileHandler)
+VIEW3D_FH_empty_image(FileHandler)
+VIEW3D_FH_vdb_volume(FileHandler)
+FileSelectEntry(bpy_struct)
+FileSelectIDFilter(bpy_struct)
+FileSelectParams(bpy_struct)
+FileAssetSelectParams(FileSelectParams)
+Float2AttributeValue(bpy_struct)
+Float4AttributeValue(bpy_struct)
+Float4x4AttributeValue(bpy_struct)
+FloatAttributeValue(bpy_struct)
+FloatColorAttributeValue(bpy_struct)
+FloatVectorAttributeValue(bpy_struct)
+FloatVectorValueReadOnly(bpy_struct)
+FluidDomainSettings(bpy_struct)
+FluidEffectorSettings(bpy_struct)
+FluidFlowSettings(bpy_struct)
+ForeachGeometryElementGenerationItem(bpy_struct)
+ForeachGeometryElementInputItem(bpy_struct)
+ForeachGeometryElementMainItem(bpy_struct)
+FreestyleLineSet(bpy_struct)
+FreestyleModuleSettings(bpy_struct)
+FreestyleModules(bpy_prop_collection)
+FreestyleSettings(bpy_struct)
+Function(bpy_struct)
+GPencilInterpolateSettings(bpy_struct)
+GPencilSculptGuide(bpy_struct)
+GPencilSculptSettings(bpy_struct)
+GeometryNodeClosureToListItem(bpy_struct)
+GeometryNodeClosureToListItems(bpy_prop_collection)
+GeometryNodeFieldToGridItem(bpy_struct)
+GeometryNodeFieldToGridItems(bpy_prop_collection)
+GeometryNodeFieldToListItem(bpy_struct)
+GeometryNodeFieldToListItems(bpy_prop_collection)
+Gizmo(bpy_struct)
+GizmoGroup(bpy_struct)
+GizmoGroupProperties(bpy_struct)
+GizmoProperties(bpy_struct)
+Gizmos(bpy_prop_collection)
+GreasePencilDashModifierSegment(bpy_struct)
+GreasePencilDrawing(bpy_struct)
+GreasePencilFrame(bpy_struct)
+GreasePencilFrames(bpy_prop_collection)
+GreasePencilLayerMask(bpy_struct)
+GreasePencilLayerMasks(bpy_prop_collection)
+GreasePencilTimeModifierSegment(bpy_struct)
+GreasePencilTreeNode(bpy_struct)
+GreasePencilLayer(GreasePencilTreeNode)
+GreasePencilLayerGroup(GreasePencilTreeNode)
+GreasePencilv3LayerGroup(bpy_prop_collection)
+GreasePencilv3Layers(bpy_prop_collection)
+Header(bpy_struct)
+Histogram(bpy_struct)
+ID(bpy_struct)
+Action(ID)
+Annotation(ID)
+Armature(ID)
+Brush(ID)
+CacheFile(ID)
+Camera(ID)
+Collection(ID)
+Curve(ID)
+SurfaceCurve(Curve)
+TextCurve(Curve)
+Curves(ID)
+FreestyleLineStyle(ID)
+GreasePencil(ID)
+Image(ID)
+Key(ID)
+Lattice(ID)
+Library(ID)
+Light(ID)
+AreaLight(Light)
+PointLight(Light)
+SpotLight(Light)
+SunLight(Light)
+LightProbe(ID)
+LightProbePlane(LightProbe)
+LightProbeSphere(LightProbe)
+LightProbeVolume(LightProbe)
+Mask(ID)
+Material(ID)
+Mesh(ID)
+MetaBall(ID)
+MovieClip(ID)
+NodeTree(ID)
+CompositorNodeTree(NodeTree)
+GeometryNodeTree(NodeTree)
+ShaderNodeTree(NodeTree)
+TextureNodeTree(NodeTree)
+Object(ID)
+PaintCurve(ID)
+Palette(ID)
+ParticleSettings(ID)
+PointCloud(ID)
+Scene(ID)
+Screen(ID)
+Sound(ID)
+Speaker(ID)
+Text(ID)
+Texture(ID)
+BlendTexture(Texture)
+CloudsTexture(Texture)
+DistortedNoiseTexture(Texture)
+ImageTexture(Texture)
+MagicTexture(Texture)
+MarbleTexture(Texture)
+MusgraveTexture(Texture)
+NoiseTexture(Texture)
+StucciTexture(Texture)
+VoronoiTexture(Texture)
+WoodTexture(Texture)
+VectorFont(ID)
+Volume(ID)
+WindowManager(ID)
+WorkSpace(ID)
+World(ID)
+IDMaterials(bpy_prop_collection)
+IDOverrideLibrary(bpy_struct)
+IDOverrideLibraryProperties(bpy_prop_collection)
+IDOverrideLibraryProperty(bpy_struct)
+IDOverrideLibraryPropertyOperation(bpy_struct)
+IDOverrideLibraryPropertyOperations(bpy_prop_collection)
+IDPropertyWrapPtr(bpy_struct)
+IKParam(bpy_struct)
+Itasc(IKParam)
+ImageFormatSettings(bpy_struct)
+ImagePackedFile(bpy_struct)
+ImagePreview(bpy_struct)
+ImageUser(bpy_struct)
+IndexSwitchItem(bpy_struct)
+Int2AttributeValue(bpy_struct)
+IntAttributeValue(bpy_struct)
+KeyConfig(bpy_struct)
+KeyConfigPreferences(bpy_struct)
+KeyConfigurations(bpy_prop_collection)
+KeyMap(bpy_struct)
+KeyMapItem(bpy_struct)
+KeyMapItems(bpy_prop_collection)
+KeyMaps(bpy_prop_collection)
+Keyframe(bpy_struct)
+KeyingSet(bpy_struct)
+KeyingSetInfo(bpy_struct)
+KeyingSetPath(bpy_struct)
+KeyingSetPaths(bpy_prop_collection)
+KeyingSets(bpy_prop_collection)
+KeyingSetsAll(bpy_prop_collection)
+LatticePoint(bpy_struct)
+LayerCollection(bpy_struct)
+LayerObjects(bpy_prop_collection)
+LayoutPanelState(bpy_struct)
+LibraryWeakReference(bpy_struct)
+Lightgroup(bpy_struct)
+Lightgroups(bpy_prop_collection)
+LineStyleAlphaModifiers(bpy_prop_collection)
+LineStyleColorModifiers(bpy_prop_collection)
+LineStyleGeometryModifiers(bpy_prop_collection)
+LineStyleModifier(bpy_struct)
+LineStyleAlphaModifier(LineStyleModifier)
+LineStyleAlphaModifier_AlongStroke(LineStyleAlphaModifier)
+LineStyleAlphaModifier_CreaseAngle(LineStyleAlphaModifier)
+LineStyleAlphaModifier_Curvature_3D(LineStyleAlphaModifier)
+LineStyleAlphaModifier_DistanceFromCamera(LineStyleAlphaModifier)
+LineStyleAlphaModifier_DistanceFromObject(LineStyleAlphaModifier)
+LineStyleAlphaModifier_Material(LineStyleAlphaModifier)
+LineStyleAlphaModifier_Noise(LineStyleAlphaModifier)
+LineStyleAlphaModifier_Tangent(LineStyleAlphaModifier)
+LineStyleColorModifier(LineStyleModifier)
+LineStyleColorModifier_AlongStroke(LineStyleColorModifier)
+LineStyleColorModifier_CreaseAngle(LineStyleColorModifier)
+LineStyleColorModifier_Curvature_3D(LineStyleColorModifier)
+LineStyleColorModifier_DistanceFromCamera(LineStyleColorModifier)
+LineStyleColorModifier_DistanceFromObject(LineStyleColorModifier)
+LineStyleColorModifier_Material(LineStyleColorModifier)
+LineStyleColorModifier_Noise(LineStyleColorModifier)
+LineStyleColorModifier_Tangent(LineStyleColorModifier)
+LineStyleGeometryModifier(LineStyleModifier)
+LineStyleGeometryModifier_2DOffset(LineStyleGeometryModifier)
+LineStyleGeometryModifier_2DTransform(LineStyleGeometryModifier)
+LineStyleGeometryModifier_BackboneStretcher(LineStyleGeometryModifier)
+LineStyleGeometryModifier_BezierCurve(LineStyleGeometryModifier)
+LineStyleGeometryModifier_Blueprint(LineStyleGeometryModifier)
+LineStyleGeometryModifier_GuidingLines(LineStyleGeometryModifier)
+LineStyleGeometryModifier_PerlinNoise1D(LineStyleGeometryModifier)
+LineStyleGeometryModifier_PerlinNoise2D(LineStyleGeometryModifier)
+LineStyleGeometryModifier_Polygonalization(LineStyleGeometryModifier)
+LineStyleGeometryModifier_Sampling(LineStyleGeometryModifier)
+LineStyleGeometryModifier_Simplification(LineStyleGeometryModifier)
+LineStyleGeometryModifier_SinusDisplacement(LineStyleGeometryModifier)
+LineStyleGeometryModifier_SpatialNoise(LineStyleGeometryModifier)
+LineStyleGeometryModifier_TipRemover(LineStyleGeometryModifier)
+LineStyleThicknessModifier(LineStyleModifier)
+LineStyleThicknessModifier_AlongStroke(LineStyleThicknessModifier)
+LineStyleThicknessModifier_Calligraphy(LineStyleThicknessModifier)
+LineStyleThicknessModifier_CreaseAngle(LineStyleThicknessModifier)
+LineStyleThicknessModifier_Curvature_3D(LineStyleThicknessModifier)
+LineStyleThicknessModifier_DistanceFromCamera(LineStyleThicknessModifier)
+LineStyleThicknessModifier_DistanceFromObject(LineStyleThicknessModifier)
+LineStyleThicknessModifier_Material(LineStyleThicknessModifier)
+LineStyleThicknessModifier_Noise(LineStyleThicknessModifier)
+LineStyleThicknessModifier_Tangent(LineStyleThicknessModifier)
+LineStyleTextureSlots(bpy_prop_collection)
+LineStyleThicknessModifiers(bpy_prop_collection)
+Linesets(bpy_prop_collection)
+LoopColors(bpy_prop_collection)
+Macro(bpy_struct)
+MaskLayer(bpy_struct)
+MaskLayers(bpy_prop_collection)
+MaskParent(bpy_struct)
+MaskSpline(bpy_struct)
+MaskSplinePoint(bpy_struct)
+MaskSplinePointUW(bpy_struct)
+MaskSplinePoints(bpy_prop_collection)
+MaskSplines(bpy_prop_collection)
+MaterialGPencilStyle(bpy_struct)
+MaterialLineArt(bpy_struct)
+MaterialSlot(bpy_struct)
+Menu(bpy_struct)
+MeshAutomaskingSettings(bpy_struct)
+MeshEdge(bpy_struct)
+MeshEdges(bpy_prop_collection)
+MeshLoop(bpy_struct)
+MeshLoopColor(bpy_struct)
+MeshLoopColorLayer(bpy_struct)
+MeshLoopTriangle(bpy_struct)
+MeshLoopTriangles(bpy_prop_collection)
+MeshLoops(bpy_prop_collection)
+MeshNormalValue(bpy_struct)
+MeshPolygon(bpy_struct)
+MeshPolygons(bpy_prop_collection)
+MeshSkinVertex(bpy_struct)
+MeshSkinVertexLayer(bpy_struct)
+MeshStatVis(bpy_struct)
+MeshUVLoop(bpy_struct)
+MeshUVLoopLayer(bpy_struct)
+MeshVertex(bpy_struct)
+MeshVertices(bpy_prop_collection)
+MetaBallElements(bpy_prop_collection)
+MetaElement(bpy_struct)
+Modifier(bpy_struct)
+ArmatureModifier(Modifier)
+ArrayModifier(Modifier)
+BevelModifier(Modifier)
+BooleanModifier(Modifier)
+BuildModifier(Modifier)
+CastModifier(Modifier)
+ClothModifier(Modifier)
+CollisionModifier(Modifier)
+CorrectiveSmoothModifier(Modifier)
+CurveModifier(Modifier)
+DataTransferModifier(Modifier)
+DecimateModifier(Modifier)
+DisplaceModifier(Modifier)
+DynamicPaintModifier(Modifier)
+EdgeSplitModifier(Modifier)
+ExplodeModifier(Modifier)
+FluidModifier(Modifier)
+GreasePencilArmatureModifier(Modifier)
+GreasePencilArrayModifier(Modifier)
+GreasePencilBuildModifier(Modifier)
+GreasePencilColorModifier(Modifier)
+GreasePencilDashModifierData(Modifier)
+GreasePencilEnvelopeModifier(Modifier)
+GreasePencilHookModifier(Modifier)
+GreasePencilLatticeModifier(Modifier)
+GreasePencilLengthModifier(Modifier)
+GreasePencilLineartModifier(Modifier)
+GreasePencilMirrorModifier(Modifier)
+GreasePencilMultiplyModifier(Modifier)
+GreasePencilNoiseModifier(Modifier)
+GreasePencilOffsetModifier(Modifier)
+GreasePencilOpacityModifier(Modifier)
+GreasePencilOutlineModifier(Modifier)
+GreasePencilShrinkwrapModifier(Modifier)
+GreasePencilSimplifyModifier(Modifier)
+GreasePencilSmoothModifier(Modifier)
+GreasePencilSubdivModifier(Modifier)
+GreasePencilTextureModifier(Modifier)
+GreasePencilThickModifierData(Modifier)
+GreasePencilTimeModifier(Modifier)
+GreasePencilTintModifier(Modifier)
+GreasePencilWeightAngleModifier(Modifier)
+GreasePencilWeightProximityModifier(Modifier)
+HookModifier(Modifier)
+LaplacianDeformModifier(Modifier)
+LaplacianSmoothModifier(Modifier)
+LatticeModifier(Modifier)
+MaskModifier(Modifier)
+MeshCacheModifier(Modifier)
+MeshDeformModifier(Modifier)
+MeshSequenceCacheModifier(Modifier)
+MeshToVolumeModifier(Modifier)
+MirrorModifier(Modifier)
+MultiresModifier(Modifier)
+NodesModifier(Modifier)
+NormalEditModifier(Modifier)
+OceanModifier(Modifier)
+ParticleInstanceModifier(Modifier)
+ParticleSystemModifier(Modifier)
+RemeshModifier(Modifier)
+ScrewModifier(Modifier)
+ShrinkwrapModifier(Modifier)
+SimpleDeformModifier(Modifier)
+SkinModifier(Modifier)
+SmoothModifier(Modifier)
+SoftBodyModifier(Modifier)
+SolidifyModifier(Modifier)
+SubsurfModifier(Modifier)
+SurfaceDeformModifier(Modifier)
+SurfaceModifier(Modifier)
+TriangulateModifier(Modifier)
+UVProjectModifier(Modifier)
+UVWarpModifier(Modifier)
+VertexWeightEditModifier(Modifier)
+VertexWeightMixModifier(Modifier)
+VertexWeightProximityModifier(Modifier)
+VolumeDisplaceModifier(Modifier)
+VolumeToMeshModifier(Modifier)
+WarpModifier(Modifier)
+WaveModifier(Modifier)
+WeightedNormalModifier(Modifier)
+WeldModifier(Modifier)
+WireframeModifier(Modifier)
+MotionPath(bpy_struct)
+MotionPathVert(bpy_struct)
+MovieClipProxy(bpy_struct)
+MovieClipScopes(bpy_struct)
+MovieClipUser(bpy_struct)
+MovieReconstructedCamera(bpy_struct)
+MovieTracking(bpy_struct)
+MovieTrackingCamera(bpy_struct)
+MovieTrackingDopesheet(bpy_struct)
+MovieTrackingMarker(bpy_struct)
+MovieTrackingMarkers(bpy_prop_collection)
+MovieTrackingObject(bpy_struct)
+MovieTrackingObjectPlaneTracks(bpy_prop_collection)
+MovieTrackingObjectTracks(bpy_prop_collection)
+MovieTrackingObjects(bpy_prop_collection)
+MovieTrackingPlaneMarker(bpy_struct)
+MovieTrackingPlaneMarkers(bpy_prop_collection)
+MovieTrackingPlaneTrack(bpy_struct)
+MovieTrackingPlaneTracks(bpy_prop_collection)
+MovieTrackingReconstructedCameras(bpy_prop_collection)
+MovieTrackingReconstruction(bpy_struct)
+MovieTrackingSettings(bpy_struct)
+MovieTrackingStabilization(bpy_struct)
+MovieTrackingTrack(bpy_struct)
+MovieTrackingTracks(bpy_prop_collection)
+NDOFMotionEventData(bpy_struct)
+NlaStrip(bpy_struct)
+NlaStripFCurves(bpy_prop_collection)
+NlaStrips(bpy_prop_collection)
+NlaTrack(bpy_struct)
+NlaTracks(bpy_prop_collection)
+Node(bpy_struct)
+NodeCustomGroup(Node)
+NodeInternal(Node)
+CompositorNode(NodeInternal)
+CompositorNodeAlphaOver(CompositorNode)
+CompositorNodeAntiAliasing(CompositorNode)
+CompositorNodeBilateralblur(CompositorNode)
+CompositorNodeBlankImage(CompositorNode)
+CompositorNodeBlur(CompositorNode)
+CompositorNodeBokehBlur(CompositorNode)
+CompositorNodeBokehImage(CompositorNode)
+CompositorNodeBoxMask(CompositorNode)
+CompositorNodeBrightContrast(CompositorNode)
+CompositorNodeChannelMatte(CompositorNode)
+CompositorNodeChromaMatte(CompositorNode)
+CompositorNodeColorBalance(CompositorNode)
+CompositorNodeColorCorrection(CompositorNode)
+CompositorNodeColorMatte(CompositorNode)
+CompositorNodeColorSpill(CompositorNode)
+CompositorNodeCombineColor(CompositorNode)
+CompositorNodeConvertColorSpace(CompositorNode)
+CompositorNodeConvertToDisplay(CompositorNode)
+CompositorNodeConvolve(CompositorNode)
+CompositorNodeCornerPin(CompositorNode)
+CompositorNodeCrop(CompositorNode)
+CompositorNodeCryptomatte(CompositorNode)
+CompositorNodeCryptomatteV2(CompositorNode)
+CompositorNodeCurveRGB(CompositorNode)
+CompositorNodeCustomGroup(CompositorNode)
+CompositorNodeDBlur(CompositorNode)
+CompositorNodeDefocus(CompositorNode)
+CompositorNodeDenoise(CompositorNode)
+CompositorNodeDespeckle(CompositorNode)
+CompositorNodeDiffMatte(CompositorNode)
+CompositorNodeDilateErode(CompositorNode)
+CompositorNodeDisplace(CompositorNode)
+CompositorNodeDistanceMatte(CompositorNode)
+CompositorNodeDoubleEdgeMask(CompositorNode)
+CompositorNodeEllipseMask(CompositorNode)
+CompositorNodeExposure(CompositorNode)
+CompositorNodeFilter(CompositorNode)
+CompositorNodeFlip(CompositorNode)
+CompositorNodeGamma(CompositorNode)
+CompositorNodeGlare(CompositorNode)
+CompositorNodeGroup(CompositorNode)
+CompositorNodeHueCorrect(CompositorNode)
+CompositorNodeHueSat(CompositorNode)
+CompositorNodeIDMask(CompositorNode)
+CompositorNodeImage(CompositorNode)
+CompositorNodeImageCoordinates(CompositorNode)
+CompositorNodeImageInfo(CompositorNode)
+CompositorNodeInpaint(CompositorNode)
+CompositorNodeInvert(CompositorNode)
+CompositorNodeKeying(CompositorNode)
+CompositorNodeKeyingScreen(CompositorNode)
+CompositorNodeKuwahara(CompositorNode)
+CompositorNodeLensdist(CompositorNode)
+CompositorNodeLevels(CompositorNode)
+CompositorNodeLumaMatte(CompositorNode)
+CompositorNodeMapUV(CompositorNode)
+CompositorNodeMask(CompositorNode)
+CompositorNodeMaskToSDF(CompositorNode)
+CompositorNodeMovieClip(CompositorNode)
+CompositorNodeMovieDistortion(CompositorNode)
+CompositorNodeNormal(CompositorNode)
+CompositorNodeNormalize(CompositorNode)
+CompositorNodeOutputFile(CompositorNode)
+CompositorNodePixelate(CompositorNode)
+CompositorNodePlaneTrackDeform(CompositorNode)
+CompositorNodePosterize(CompositorNode)
+CompositorNodePremulKey(CompositorNode)
+CompositorNodeRGB(CompositorNode)
+CompositorNodeRGBToBW(CompositorNode)
+CompositorNodeRLayers(CompositorNode)
+CompositorNodeRelativeToPixel(CompositorNode)
+CompositorNodeRotate(CompositorNode)
+CompositorNodeScale(CompositorNode)
+CompositorNodeSceneTime(CompositorNode)
+CompositorNodeSeparateColor(CompositorNode)
+CompositorNodeSequencerStripInfo(CompositorNode)
+CompositorNodeSetAlpha(CompositorNode)
+CompositorNodeSplit(CompositorNode)
+CompositorNodeStabilize(CompositorNode)
+CompositorNodeStringToImage(CompositorNode)
+CompositorNodeSwitch(CompositorNode)
+CompositorNodeSwitchView(CompositorNode)
+CompositorNodeTime(CompositorNode)
+CompositorNodeTonemap(CompositorNode)
+CompositorNodeTrackPos(CompositorNode)
+CompositorNodeTransform(CompositorNode)
+CompositorNodeTranslate(CompositorNode)
+CompositorNodeVecBlur(CompositorNode)
+CompositorNodeViewer(CompositorNode)
+CompositorNodeZcombine(CompositorNode)
+FunctionNode(NodeInternal)
+FunctionNodeAlignEulerToVector(FunctionNode)
+FunctionNodeAlignRotationToVector(FunctionNode)
+FunctionNodeAxesToRotation(FunctionNode)
+FunctionNodeAxisAngleToRotation(FunctionNode)
+FunctionNodeBitMath(FunctionNode)
+FunctionNodeBooleanMath(FunctionNode)
+FunctionNodeCombineColor(FunctionNode)
+FunctionNodeCombineMatrix(FunctionNode)
+FunctionNodeCombineTransform(FunctionNode)
+FunctionNodeCompare(FunctionNode)
+FunctionNodeEulerToRotation(FunctionNode)
+FunctionNodeFindInString(FunctionNode)
+FunctionNodeFloatToInt(FunctionNode)
+FunctionNodeFormatString(FunctionNode)
+FunctionNodeGetVectorComponent(FunctionNode)
+FunctionNodeHashValue(FunctionNode)
+FunctionNodeInputBool(FunctionNode)
+FunctionNodeInputColor(FunctionNode)
+FunctionNodeInputInt(FunctionNode)
+FunctionNodeInputIntVector(FunctionNode)
+FunctionNodeInputMenu(FunctionNode)
+FunctionNodeInputRotation(FunctionNode)
+FunctionNodeInputSpecialCharacters(FunctionNode)
+FunctionNodeInputString(FunctionNode)
+FunctionNodeInputVector(FunctionNode)
+FunctionNodeIntegerMath(FunctionNode)
+FunctionNodeInvertMatrix(FunctionNode)
+FunctionNodeInvertRotation(FunctionNode)
+FunctionNodeMatchString(FunctionNode)
+FunctionNodeMatrixDeterminant(FunctionNode)
+FunctionNodeMatrixMultiply(FunctionNode)
+FunctionNodeMatrixSVD(FunctionNode)
+FunctionNodeProjectPoint(FunctionNode)
+FunctionNodeQuaternionToRotation(FunctionNode)
+FunctionNodeRandomValue(FunctionNode)
+FunctionNodeReplaceString(FunctionNode)
+FunctionNodeReverseString(FunctionNode)
+FunctionNodeRotateEuler(FunctionNode)
+FunctionNodeRotateRotation(FunctionNode)
+FunctionNodeRotateVector(FunctionNode)
+FunctionNodeRotationToAxisAngle(FunctionNode)
+FunctionNodeRotationToEuler(FunctionNode)
+FunctionNodeRotationToQuaternion(FunctionNode)
+FunctionNodeSeparateColor(FunctionNode)
+FunctionNodeSeparateMatrix(FunctionNode)
+FunctionNodeSeparateTransform(FunctionNode)
+FunctionNodeSetStringCase(FunctionNode)
+FunctionNodeSliceString(FunctionNode)
+FunctionNodeSplitString(FunctionNode)
+FunctionNodeStringLength(FunctionNode)
+FunctionNodeStringToValue(FunctionNode)
+FunctionNodeTransformDirection(FunctionNode)
+FunctionNodeTransformPoint(FunctionNode)
+FunctionNodeTransposeMatrix(FunctionNode)
+FunctionNodeTrimString(FunctionNode)
+FunctionNodeValueToString(FunctionNode)
+GeometryNode(NodeInternal)
+GeometryNodeAccumulateField(GeometryNode)
+GeometryNodeApplySimulatedData(GeometryNode)
+GeometryNodeAttributeDomainSize(GeometryNode)
+GeometryNodeAttributeStatistic(GeometryNode)
+GeometryNodeBake(GeometryNode)
+GeometryNodeBlurAttribute(GeometryNode)
+GeometryNodeBoneInfo(GeometryNode)
+GeometryNodeBoundBox(GeometryNode)
+GeometryNodeCameraInfo(GeometryNode)
+GeometryNodeCaptureAttribute(GeometryNode)
+GeometryNodeClosureToList(GeometryNode)
+GeometryNodeClusterByConnected(GeometryNode)
+GeometryNodeClusterByDistance(GeometryNode)
+GeometryNodeCollectionChildren(GeometryNode)
+GeometryNodeCollectionInfo(GeometryNode)
+GeometryNodeCombineList(GeometryNode)
+GeometryNodeConstructCurves(GeometryNode)
+GeometryNodeConvexHull(GeometryNode)
+GeometryNodeCornersOfEdge(GeometryNode)
+GeometryNodeCornersOfFace(GeometryNode)
+GeometryNodeCornersOfVertex(GeometryNode)
+GeometryNodeCubeGridTopology(GeometryNode)
+GeometryNodeCurveArc(GeometryNode)
+GeometryNodeCurveEndpointSelection(GeometryNode)
+GeometryNodeCurveHandleTypeSelection(GeometryNode)
+GeometryNodeCurveLength(GeometryNode)
+GeometryNodeCurveOfPoint(GeometryNode)
+GeometryNodeCurvePrimitiveBezierSegment(GeometryNode)
+GeometryNodeCurvePrimitiveCircle(GeometryNode)
+GeometryNodeCurvePrimitiveLine(GeometryNode)
+GeometryNodeCurvePrimitiveQuadrilateral(GeometryNode)
+GeometryNodeCurveQuadraticBezier(GeometryNode)
+GeometryNodeCurveSetHandles(GeometryNode)
+GeometryNodeCurveSpiral(GeometryNode)
+GeometryNodeCurveSplineType(GeometryNode)
+GeometryNodeCurveStar(GeometryNode)
+GeometryNodeCurveToMesh(GeometryNode)
+GeometryNodeCurveToPoints(GeometryNode)
+GeometryNodeCurvesToGreasePencil(GeometryNode)
+GeometryNodeCustomGroup(GeometryNode)
+GeometryNodeDeformCurvesOnSurface(GeometryNode)
+GeometryNodeDeleteGeometry(GeometryNode)
+GeometryNodeDistributePointsInGrid(GeometryNode)
+GeometryNodeDistributePointsInVolume(GeometryNode)
+GeometryNodeDistributePointsOnFaces(GeometryNode)
+GeometryNodeDualMesh(GeometryNode)
+GeometryNodeDuplicateElements(GeometryNode)
+GeometryNodeEdgePathsToCurves(GeometryNode)
+GeometryNodeEdgePathsToSelection(GeometryNode)
+GeometryNodeEdgesOfCorner(GeometryNode)
+GeometryNodeEdgesOfVertex(GeometryNode)
+GeometryNodeEdgesToFaceGroups(GeometryNode)
+GeometryNodeExtrudeMesh(GeometryNode)
+GeometryNodeFaceOfCorner(GeometryNode)
+GeometryNodeFieldAtIndex(GeometryNode)
+GeometryNodeFieldAverage(GeometryNode)
+GeometryNodeFieldMinAndMax(GeometryNode)
+GeometryNodeFieldOnDomain(GeometryNode)
+GeometryNodeFieldToGrid(GeometryNode)
+GeometryNodeFieldToList(GeometryNode)
+GeometryNodeFieldVariance(GeometryNode)
+GeometryNodeFillCurve(GeometryNode)
+GeometryNodeFilletCurve(GeometryNode)
+GeometryNodeFilterList(GeometryNode)
+GeometryNodeFlipFaces(GeometryNode)
+GeometryNodeForeachGeometryElementInput(GeometryNode)
+GeometryNodeForeachGeometryElementOutput(GeometryNode)
+GeometryNodeGeometryMaterials(GeometryNode)
+GeometryNodeGeometryToInstance(GeometryNode)
+GeometryNodeGetAttributeNames(GeometryNode)
+GeometryNodeGetGeometryBundle(GeometryNode)
+GeometryNodeGetGeometryComponent(GeometryNode)
+GeometryNodeGetGridNames(GeometryNode)
+GeometryNodeGetNamedGrid(GeometryNode)
+GeometryNodeGizmoDial(GeometryNode)
+GeometryNodeGizmoLinear(GeometryNode)
+GeometryNodeGizmoTransform(GeometryNode)
+GeometryNodeGreasePencilColor(GeometryNode)
+GeometryNodeGreasePencilDrawTime(GeometryNode)
+GeometryNodeGreasePencilFillID(GeometryNode)
+GeometryNodeGreasePencilOpacity(GeometryNode)
+GeometryNodeGreasePencilStrokeSoftness(GeometryNode)
+GeometryNodeGreasePencilStrokeVisibility(GeometryNode)
+GeometryNodeGreasePencilToCurves(GeometryNode)
+GeometryNodeGridAdvect(GeometryNode)
+GeometryNodeGridClip(GeometryNode)
+GeometryNodeGridCurl(GeometryNode)
+GeometryNodeGridDeactivateVoxels(GeometryNode)
+GeometryNodeGridDilateAndErode(GeometryNode)
+GeometryNodeGridDivergence(GeometryNode)
+GeometryNodeGridGradient(GeometryNode)
+GeometryNodeGridInfo(GeometryNode)
+GeometryNodeGridLaplacian(GeometryNode)
+GeometryNodeGridMean(GeometryNode)
+GeometryNodeGridMedian(GeometryNode)
+GeometryNodeGridPrune(GeometryNode)
+GeometryNodeGridSolvePoisson(GeometryNode)
+GeometryNodeGridToMesh(GeometryNode)
+GeometryNodeGridToPoints(GeometryNode)
+GeometryNodeGridTopologyBoolean(GeometryNode)
+GeometryNodeGridVoxelize(GeometryNode)
+GeometryNodeGroup(GeometryNode)
+GeometryNodeImageInfo(GeometryNode)
+GeometryNodeImageTexture(GeometryNode)
+GeometryNodeImportCSV(GeometryNode)
+GeometryNodeImportOBJ(GeometryNode)
+GeometryNodeImportPLY(GeometryNode)
+GeometryNodeImportSPZ(GeometryNode)
+GeometryNodeImportSTL(GeometryNode)
+GeometryNodeImportText(GeometryNode)
+GeometryNodeImportVDB(GeometryNode)
+GeometryNodeIndexOfNearest(GeometryNode)
+GeometryNodeIndexSwitch(GeometryNode)
+GeometryNodeInputActiveCamera(GeometryNode)
+GeometryNodeInputCollection(GeometryNode)
+GeometryNodeInputCurveHandlePositions(GeometryNode)
+GeometryNodeInputCurveTilt(GeometryNode)
+GeometryNodeInputEdgeSmooth(GeometryNode)
+GeometryNodeInputFont(GeometryNode)
+GeometryNodeInputID(GeometryNode)
+GeometryNodeInputImage(GeometryNode)
+GeometryNodeInputIndex(GeometryNode)
+GeometryNodeInputInstanceBounds(GeometryNode)
+GeometryNodeInputInstanceReference(GeometryNode)
+GeometryNodeInputInstanceRotation(GeometryNode)
+GeometryNodeInputInstanceScale(GeometryNode)
+GeometryNodeInputMaterial(GeometryNode)
+GeometryNodeInputMaterialIndex(GeometryNode)
+GeometryNodeInputMeshEdgeAngle(GeometryNode)
+GeometryNodeInputMeshEdgeNeighbors(GeometryNode)
+GeometryNodeInputMeshEdgeVertices(GeometryNode)
+GeometryNodeInputMeshFaceArea(GeometryNode)
+GeometryNodeInputMeshFaceIsPlanar(GeometryNode)
+GeometryNodeInputMeshFaceNeighbors(GeometryNode)
+GeometryNodeInputMeshIsland(GeometryNode)
+GeometryNodeInputMeshVertexNeighbors(GeometryNode)
+GeometryNodeInputNamedAttribute(GeometryNode)
+GeometryNodeInputNamedLayerSelection(GeometryNode)
+GeometryNodeInputNormal(GeometryNode)
+GeometryNodeInputObject(GeometryNode)
+GeometryNodeInputPosition(GeometryNode)
+GeometryNodeInputRadius(GeometryNode)
+GeometryNodeInputSceneTime(GeometryNode)
+GeometryNodeInputShadeSmooth(GeometryNode)
+GeometryNodeInputShortestEdgePaths(GeometryNode)
+GeometryNodeInputSplineCyclic(GeometryNode)
+GeometryNodeInputSplineResolution(GeometryNode)
+GeometryNodeInputTangent(GeometryNode)
+GeometryNodeInputVoxelIndex(GeometryNode)
+GeometryNodeInstanceOnPoints(GeometryNode)
+GeometryNodeInstanceTransform(GeometryNode)
+GeometryNodeInstancesToPoints(GeometryNode)
+GeometryNodeInterpolateCurves(GeometryNode)
+GeometryNodeIsViewport(GeometryNode)
+GeometryNodeJoinGeometry(GeometryNode)
+GeometryNodeListGetItem(GeometryNode)
+GeometryNodeListLength(GeometryNode)
+GeometryNodeMaterialSelection(GeometryNode)
+GeometryNodeMenuSwitch(GeometryNode)
+GeometryNodeMergeByDistance(GeometryNode)
+GeometryNodeMergeLayers(GeometryNode)
+GeometryNodeMergePoints(GeometryNode)
+GeometryNodeMeshBevel(GeometryNode)
+GeometryNodeMeshBoolean(GeometryNode)
+GeometryNodeMeshCircle(GeometryNode)
+GeometryNodeMeshCone(GeometryNode)
+GeometryNodeMeshCube(GeometryNode)
+GeometryNodeMeshCylinder(GeometryNode)
+GeometryNodeMeshFaceSetBoundaries(GeometryNode)
+GeometryNodeMeshGrid(GeometryNode)
+GeometryNodeMeshIcoSphere(GeometryNode)
+GeometryNodeMeshLine(GeometryNode)
+GeometryNodeMeshToCurve(GeometryNode)
+GeometryNodeMeshToDensityGrid(GeometryNode)
+GeometryNodeMeshToPoints(GeometryNode)
+GeometryNodeMeshToSDFGrid(GeometryNode)
+GeometryNodeMeshToVolume(GeometryNode)
+GeometryNodeMeshUVSphere(GeometryNode)
+GeometryNodeNURBSOrder(GeometryNode)
+GeometryNodeNURBSWeight(GeometryNode)
+GeometryNodeObjectInfo(GeometryNode)
+GeometryNodeOffsetCornerInFace(GeometryNode)
+GeometryNodeOffsetPointInCurve(GeometryNode)
+GeometryNodePoints(GeometryNode)
+GeometryNodePointsOfCurve(GeometryNode)
+GeometryNodePointsSetType(GeometryNode)
+GeometryNodePointsToCurves(GeometryNode)
+GeometryNodePointsToSDFGrid(GeometryNode)
+GeometryNodePointsToVertices(GeometryNode)
+GeometryNodePointsToVolume(GeometryNode)
+GeometryNodeProximity(GeometryNode)
+GeometryNodeRasterizePoints(GeometryNode)
+GeometryNodeRaycast(GeometryNode)
+GeometryNodeRealizeInstances(GeometryNode)
+GeometryNodeRemoveAttribute(GeometryNode)
+GeometryNodeRenameAttribute(GeometryNode)
+GeometryNodeRepeatInput(GeometryNode)
+GeometryNodeRepeatOutput(GeometryNode)
+GeometryNodeReplaceMaterial(GeometryNode)
+GeometryNodeResampleCurve(GeometryNode)
+GeometryNodeReverseCurve(GeometryNode)
+GeometryNodeRotateInstances(GeometryNode)
+GeometryNodeSDFGridBoolean(GeometryNode)
+GeometryNodeSDFGridFillet(GeometryNode)
+GeometryNodeSDFGridLaplacian(GeometryNode)
+GeometryNodeSDFGridMean(GeometryNode)
+GeometryNodeSDFGridMeanCurvature(GeometryNode)
+GeometryNodeSDFGridMedian(GeometryNode)
+GeometryNodeSDFGridOffset(GeometryNode)
+GeometryNodeSampleCurve(GeometryNode)
+GeometryNodeSampleGrid(GeometryNode)
+GeometryNodeSampleGridIndex(GeometryNode)
+GeometryNodeSampleIndex(GeometryNode)
+GeometryNodeSampleNearest(GeometryNode)
+GeometryNodeSampleNearestSurface(GeometryNode)
+GeometryNodeSampleSoundFrequencies(GeometryNode)
+GeometryNodeSampleUVSurface(GeometryNode)
+GeometryNodeScaleElements(GeometryNode)
+GeometryNodeScaleInstances(GeometryNode)
+GeometryNodeSelfObject(GeometryNode)
+GeometryNodeSeparateComponents(GeometryNode)
+GeometryNodeSeparateGeometry(GeometryNode)
+GeometryNodeSetCurveHandlePositions(GeometryNode)
+GeometryNodeSetCurveNormal(GeometryNode)
+GeometryNodeSetCurveRadius(GeometryNode)
+GeometryNodeSetCurveTilt(GeometryNode)
+GeometryNodeSetGeometryBundle(GeometryNode)
+GeometryNodeSetGeometryName(GeometryNode)
+GeometryNodeSetGreasePencilColor(GeometryNode)
+GeometryNodeSetGreasePencilDepth(GeometryNode)
+GeometryNodeSetGreasePencilSoftness(GeometryNode)
+GeometryNodeSetGridBackground(GeometryNode)
+GeometryNodeSetGridTransform(GeometryNode)
+GeometryNodeSetID(GeometryNode)
+GeometryNodeSetInstanceTransform(GeometryNode)
+GeometryNodeSetMaterial(GeometryNode)
+GeometryNodeSetMaterialIndex(GeometryNode)
+GeometryNodeSetMeshNormal(GeometryNode)
+GeometryNodeSetNURBSOrder(GeometryNode)
+GeometryNodeSetNURBSWeight(GeometryNode)
+GeometryNodeSetPointRadius(GeometryNode)
+GeometryNodeSetPosition(GeometryNode)
+GeometryNodeSetShadeSmooth(GeometryNode)
+GeometryNodeSetSplineCyclic(GeometryNode)
+GeometryNodeSetSplineResolution(GeometryNode)
+GeometryNodeSimulationInput(GeometryNode)
+GeometryNodeSimulationOutput(GeometryNode)
+GeometryNodeSortElements(GeometryNode)
+GeometryNodeSortList(GeometryNode)
+GeometryNodeSplineLength(GeometryNode)
+GeometryNodeSplineParameter(GeometryNode)
+GeometryNodeSplitEdges(GeometryNode)
+GeometryNodeSplitToInstances(GeometryNode)
+GeometryNodeStoreNamedAttribute(GeometryNode)
+GeometryNodeStoreNamedGrid(GeometryNode)
+GeometryNodeStringJoin(GeometryNode)
+GeometryNodeStringToCurves(GeometryNode)
+GeometryNodeSubdivideCurve(GeometryNode)
+GeometryNodeSubdivideMesh(GeometryNode)
+GeometryNodeSubdivisionSurface(GeometryNode)
+GeometryNodeSwitch(GeometryNode)
+GeometryNodeTagFilter(GeometryNode)
+GeometryNodeTool3DCursor(GeometryNode)
+GeometryNodeToolActiveElement(GeometryNode)
+GeometryNodeToolFaceSet(GeometryNode)
+GeometryNodeToolMousePosition(GeometryNode)
+GeometryNodeToolSelection(GeometryNode)
+GeometryNodeToolSetFaceSet(GeometryNode)
+GeometryNodeToolSetSelection(GeometryNode)
+GeometryNodeTransferAttributes(GeometryNode)
+GeometryNodeTransform(GeometryNode)
+GeometryNodeTranslateInstances(GeometryNode)
+GeometryNodeTriangulate(GeometryNode)
+GeometryNodeTrimCurve(GeometryNode)
+GeometryNodeUVPackIslands(GeometryNode)
+GeometryNodeUVTangent(GeometryNode)
+GeometryNodeUVUnwrap(GeometryNode)
+GeometryNodeVertexOfCorner(GeometryNode)
+GeometryNodeViewer(GeometryNode)
+GeometryNodeViewportTransform(GeometryNode)
+GeometryNodeVolumeCube(GeometryNode)
+GeometryNodeVolumeToMesh(GeometryNode)
+GeometryNodeWarning(GeometryNode)
+GeometryNodeXPBDSolver(GeometryNode)
+NodeClosureInput(NodeInternal)
+NodeClosureOutput(NodeInternal)
+NodeCombineBundle(NodeInternal)
+NodeComment(NodeInternal)
+NodeEnableOutput(NodeInternal)
+NodeEvaluateClosure(NodeInternal)
+NodeFrame(NodeInternal)
+NodeGetBundleItem(NodeInternal)
+NodeGetNestedBundlePaths(NodeInternal)
+NodeGroup(NodeInternal)
+NodeGroupInput(NodeInternal)
+NodeGroupOutput(NodeInternal)
+NodeImplicitConversion(NodeInternal)
+NodeJoinBundle(NodeInternal)
+NodeReroute(NodeInternal)
+NodeSeparateBundle(NodeInternal)
+NodeStoreBundleItem(NodeInternal)
+ShaderNode(NodeInternal)
+ShaderNodeAddShader(ShaderNode)
+ShaderNodeAmbientOcclusion(ShaderNode)
+ShaderNodeAttribute(ShaderNode)
+ShaderNodeBackground(ShaderNode)
+ShaderNodeBevel(ShaderNode)
+ShaderNodeBlackbody(ShaderNode)
+ShaderNodeBrightContrast(ShaderNode)
+ShaderNodeBsdfAnisotropic(ShaderNode)
+ShaderNodeBsdfDiffuse(ShaderNode)
+ShaderNodeBsdfGlass(ShaderNode)
+ShaderNodeBsdfHair(ShaderNode)
+ShaderNodeBsdfHairPrincipled(ShaderNode)
+ShaderNodeBsdfMetallic(ShaderNode)
+ShaderNodeBsdfPrincipled(ShaderNode)
+ShaderNodeBsdfRayPortal(ShaderNode)
+ShaderNodeBsdfRefraction(ShaderNode)
+ShaderNodeBsdfSheen(ShaderNode)
+ShaderNodeBsdfToon(ShaderNode)
+ShaderNodeBsdfTranslucent(ShaderNode)
+ShaderNodeBsdfTransparent(ShaderNode)
+ShaderNodeBump(ShaderNode)
+ShaderNodeCameraData(ShaderNode)
+ShaderNodeClamp(ShaderNode)
+ShaderNodeCombineColor(ShaderNode)
+ShaderNodeCombineXYZ(ShaderNode)
+ShaderNodeCustomGroup(ShaderNode)
+ShaderNodeDisplacement(ShaderNode)
+ShaderNodeEeveeSpecular(ShaderNode)
+ShaderNodeEmission(ShaderNode)
+ShaderNodeFloatCurve(ShaderNode)
+ShaderNodeFresnel(ShaderNode)
+ShaderNodeGamma(ShaderNode)
+ShaderNodeGroup(ShaderNode)
+ShaderNodeHairInfo(ShaderNode)
+ShaderNodeHoldout(ShaderNode)
+ShaderNodeHueSaturation(ShaderNode)
+ShaderNodeInvert(ShaderNode)
+ShaderNodeLayerWeight(ShaderNode)
+ShaderNodeLightAccumulation(ShaderNode)
+ShaderNodeLightEvaluation(ShaderNode)
+ShaderNodeLightFalloff(ShaderNode)
+ShaderNodeLightInfo(ShaderNode)
+ShaderNodeLightIterInternalInput(ShaderNode)
+ShaderNodeLightIterInternalOutput(ShaderNode)
+ShaderNodeLightPath(ShaderNode)
+ShaderNodeMapRange(ShaderNode)
+ShaderNodeMapping(ShaderNode)
+ShaderNodeMath(ShaderNode)
+ShaderNodeMix(ShaderNode)
+ShaderNodeMixRGB(ShaderNode)
+ShaderNodeMixShader(ShaderNode)
+ShaderNodeNewGeometry(ShaderNode)
+ShaderNodeNormal(ShaderNode)
+ShaderNodeNormalMap(ShaderNode)
+ShaderNodeObjectInfo(ShaderNode)
+ShaderNodeOutputAOV(ShaderNode)
+ShaderNodeOutputLight(ShaderNode)
+ShaderNodeOutputLineStyle(ShaderNode)
+ShaderNodeOutputMaterial(ShaderNode)
+ShaderNodeOutputWorld(ShaderNode)
+ShaderNodeParticleInfo(ShaderNode)
+ShaderNodePointInfo(ShaderNode)
+ShaderNodeRGB(ShaderNode)
+ShaderNodeRGBCurve(ShaderNode)
+ShaderNodeRGBToBW(ShaderNode)
+ShaderNodeRadialTiling(ShaderNode)
+ShaderNodeRaycast(ShaderNode)
+ShaderNodeScript(ShaderNode)
+ShaderNodeSeparateColor(ShaderNode)
+ShaderNodeSeparateXYZ(ShaderNode)
+ShaderNodeShaderToRGB(ShaderNode)
+ShaderNodeShadowRaycast(ShaderNode)
+ShaderNodeSqueeze(ShaderNode)
+ShaderNodeSubsurfaceScattering(ShaderNode)
+ShaderNodeTangent(ShaderNode)
+ShaderNodeTexBrick(ShaderNode)
+ShaderNodeTexChecker(ShaderNode)
+ShaderNodeTexCoord(ShaderNode)
+ShaderNodeTexEnvironment(ShaderNode)
+ShaderNodeTexGabor(ShaderNode)
+ShaderNodeTexGradient(ShaderNode)
+ShaderNodeTexIES(ShaderNode)
+ShaderNodeTexImage(ShaderNode)
+ShaderNodeTexMagic(ShaderNode)
+ShaderNodeTexNoise(ShaderNode)
+ShaderNodeTexSky(ShaderNode)
+ShaderNodeTexVoronoi(ShaderNode)
+ShaderNodeTexWave(ShaderNode)
+ShaderNodeTexWhiteNoise(ShaderNode)
+ShaderNodeUVAlongStroke(ShaderNode)
+ShaderNodeUVMap(ShaderNode)
+ShaderNodeValToRGB(ShaderNode)
+ShaderNodeValue(ShaderNode)
+ShaderNodeVectorCurve(ShaderNode)
+ShaderNodeVectorDisplacement(ShaderNode)
+ShaderNodeVectorMath(ShaderNode)
+ShaderNodeVectorRotate(ShaderNode)
+ShaderNodeVectorTransform(ShaderNode)
+ShaderNodeVertexColor(ShaderNode)
+ShaderNodeVolumeAbsorption(ShaderNode)
+ShaderNodeVolumeCoefficients(ShaderNode)
+ShaderNodeVolumeInfo(ShaderNode)
+ShaderNodeVolumePrincipled(ShaderNode)
+ShaderNodeVolumeScatter(ShaderNode)
+ShaderNodeWavelength(ShaderNode)
+ShaderNodeWireframe(ShaderNode)
+TextureNode(NodeInternal)
+TextureNodeAt(TextureNode)
+TextureNodeBricks(TextureNode)
+TextureNodeChecker(TextureNode)
+TextureNodeCombineColor(TextureNode)
+TextureNodeCompose(TextureNode)
+TextureNodeCoordinates(TextureNode)
+TextureNodeCurveRGB(TextureNode)
+TextureNodeCurveTime(TextureNode)
+TextureNodeDecompose(TextureNode)
+TextureNodeDistance(TextureNode)
+TextureNodeGroup(TextureNode)
+TextureNodeHueSaturation(TextureNode)
+TextureNodeImage(TextureNode)
+TextureNodeInvert(TextureNode)
+TextureNodeMath(TextureNode)
+TextureNodeMixRGB(TextureNode)
+TextureNodeOutput(TextureNode)
+TextureNodeRGBToBW(TextureNode)
+TextureNodeRotate(TextureNode)
+TextureNodeScale(TextureNode)
+TextureNodeSeparateColor(TextureNode)
+TextureNodeTexBlend(TextureNode)
+TextureNodeTexClouds(TextureNode)
+TextureNodeTexDistNoise(TextureNode)
+TextureNodeTexMagic(TextureNode)
+TextureNodeTexMarble(TextureNode)
+TextureNodeTexMusgrave(TextureNode)
+TextureNodeTexNoise(TextureNode)
+TextureNodeTexStucci(TextureNode)
+TextureNodeTexVoronoi(TextureNode)
+TextureNodeTexWood(TextureNode)
+TextureNodeTexture(TextureNode)
+TextureNodeTranslate(TextureNode)
+TextureNodeValToNor(TextureNode)
+TextureNodeValToRGB(TextureNode)
+TextureNodeViewer(TextureNode)
+NodeClosureInputItem(bpy_struct)
+NodeClosureInputItems(bpy_prop_collection)
+NodeClosureOutputItem(bpy_struct)
+NodeClosureOutputItems(bpy_prop_collection)
+NodeCombineBundleItem(bpy_struct)
+NodeCombineBundleItems(bpy_prop_collection)
+NodeCombineListItems(bpy_prop_collection)
+NodeCompositorFileOutputItem(bpy_struct)
+NodeCompositorFileOutputItems(bpy_prop_collection)
+NodeEnumItem(bpy_struct)
+NodeEvaluateClosureInputItem(bpy_struct)
+NodeEvaluateClosureInputItems(bpy_prop_collection)
+NodeEvaluateClosureOutputItem(bpy_struct)
+NodeEvaluateClosureOutputItems(bpy_prop_collection)
+NodeFunctionFormatStringItem(bpy_struct)
+NodeFunctionFormatStringItems(bpy_prop_collection)
+NodeGeometryBakeItem(bpy_struct)
+NodeGeometryBakeItems(bpy_prop_collection)
+NodeGeometryCaptureAttributeItem(bpy_struct)
+NodeGeometryCaptureAttributeItems(bpy_prop_collection)
+NodeGeometryForeachGeometryElementGenerationItems(bpy_prop_collection)
+NodeGeometryForeachGeometryElementInputItems(bpy_prop_collection)
+NodeGeometryForeachGeometryElementMainItems(bpy_prop_collection)
+NodeGeometryRasterizePointsItem(bpy_struct)
+NodeGeometryRasterizePointsItems(bpy_prop_collection)
+NodeGeometryRepeatOutputItems(bpy_prop_collection)
+NodeGeometrySimulationOutputItems(bpy_prop_collection)
+NodeGeometryViewerItem(bpy_struct)
+NodeGeometryViewerItems(bpy_prop_collection)
+NodeIndexSwitchItems(bpy_prop_collection)
+NodeInputs(bpy_prop_collection)
+NodeInternalLink(bpy_struct)
+NodeInternalSocketTemplate(bpy_struct)
+NodeLink(bpy_struct)
+NodeLinks(bpy_prop_collection)
+NodeMenuSwitchItems(bpy_prop_collection)
+NodeOutputs(bpy_prop_collection)
+NodePanelState(bpy_struct)
+NodeRaycastSampleAttributeItem(bpy_struct)
+NodeRaycastSampleAttributeItems(bpy_prop_collection)
+NodeSeparateBundleItem(bpy_struct)
+NodeSeparateBundleItems(bpy_prop_collection)
+NodeSocket(bpy_struct)
+NodeSocketStandard(NodeSocket)
+NodeSocketBool(NodeSocketStandard)
+NodeSocketBundle(NodeSocketStandard)
+NodeSocketClosure(NodeSocketStandard)
+NodeSocketCollection(NodeSocketStandard)
+NodeSocketColor(NodeSocketStandard)
+NodeSocketFloat(NodeSocketStandard)
+NodeSocketFloatAngle(NodeSocketStandard)
+NodeSocketFloatColorTemperature(NodeSocketStandard)
+NodeSocketFloatDistance(NodeSocketStandard)
+NodeSocketFloatFactor(NodeSocketStandard)
+NodeSocketFloatFrequency(NodeSocketStandard)
+NodeSocketFloatMass(NodeSocketStandard)
+NodeSocketFloatPercentage(NodeSocketStandard)
+NodeSocketFloatPixel(NodeSocketStandard)
+NodeSocketFloatTime(NodeSocketStandard)
+NodeSocketFloatTimeAbsolute(NodeSocketStandard)
+NodeSocketFloatUnsigned(NodeSocketStandard)
+NodeSocketFloatWavelength(NodeSocketStandard)
+NodeSocketFont(NodeSocketStandard)
+NodeSocketGeometry(NodeSocketStandard)
+NodeSocketImage(NodeSocketStandard)
+NodeSocketInt(NodeSocketStandard)
+NodeSocketIntFactor(NodeSocketStandard)
+NodeSocketIntPercentage(NodeSocketStandard)
+NodeSocketIntPixel(NodeSocketStandard)
+NodeSocketIntUnsigned(NodeSocketStandard)
+NodeSocketIntVector2D(NodeSocketStandard)
+NodeSocketIntVector3D(NodeSocketStandard)
+NodeSocketIntVectorFactor2D(NodeSocketStandard)
+NodeSocketIntVectorFactor3D(NodeSocketStandard)
+NodeSocketIntVectorPercentage2D(NodeSocketStandard)
+NodeSocketIntVectorPercentage3D(NodeSocketStandard)
+NodeSocketIntVectorPixel2D(NodeSocketStandard)
+NodeSocketIntVectorPixel3D(NodeSocketStandard)
+NodeSocketIntVectorUnsigned2D(NodeSocketStandard)
+NodeSocketIntVectorUnsigned3D(NodeSocketStandard)
+NodeSocketMask(NodeSocketStandard)
+NodeSocketMaterial(NodeSocketStandard)
+NodeSocketMatrix(NodeSocketStandard)
+NodeSocketMenu(NodeSocketStandard)
+NodeSocketObject(NodeSocketStandard)
+NodeSocketRotation(NodeSocketStandard)
+NodeSocketScene(NodeSocketStandard)
+NodeSocketShader(NodeSocketStandard)
+NodeSocketSound(NodeSocketStandard)
+NodeSocketString(NodeSocketStandard)
+NodeSocketStringFilePath(NodeSocketStandard)
+NodeSocketText(NodeSocketStandard)
+NodeSocketTexture(NodeSocketStandard)
+NodeSocketVector(NodeSocketStandard)
+NodeSocketVector2D(NodeSocketStandard)
+NodeSocketVector4D(NodeSocketStandard)
+NodeSocketVectorAcceleration(NodeSocketStandard)
+NodeSocketVectorAcceleration2D(NodeSocketStandard)
+NodeSocketVectorAcceleration4D(NodeSocketStandard)
+NodeSocketVectorDirection(NodeSocketStandard)
+NodeSocketVectorDirection2D(NodeSocketStandard)
+NodeSocketVectorDirection4D(NodeSocketStandard)
+NodeSocketVectorEuler(NodeSocketStandard)
+NodeSocketVectorEuler2D(NodeSocketStandard)
+NodeSocketVectorEuler4D(NodeSocketStandard)
+NodeSocketVectorFactor(NodeSocketStandard)
+NodeSocketVectorFactor2D(NodeSocketStandard)
+NodeSocketVectorFactor4D(NodeSocketStandard)
+NodeSocketVectorPercentage(NodeSocketStandard)
+NodeSocketVectorPercentage2D(NodeSocketStandard)
+NodeSocketVectorPercentage4D(NodeSocketStandard)
+NodeSocketVectorPixel(NodeSocketStandard)
+NodeSocketVectorPixel2D(NodeSocketStandard)
+NodeSocketVectorPixel4D(NodeSocketStandard)
+NodeSocketVectorTranslation(NodeSocketStandard)
+NodeSocketVectorTranslation2D(NodeSocketStandard)
+NodeSocketVectorTranslation4D(NodeSocketStandard)
+NodeSocketVectorVelocity(NodeSocketStandard)
+NodeSocketVectorVelocity2D(NodeSocketStandard)
+NodeSocketVectorVelocity4D(NodeSocketStandard)
+NodeSocketVectorXYZ(NodeSocketStandard)
+NodeSocketVectorXYZ2D(NodeSocketStandard)
+NodeSocketVectorXYZ4D(NodeSocketStandard)
+NodeSocketVirtual(NodeSocketStandard)
+NodeTreeInterface(bpy_struct)
+NodeTreeInterfaceItem(bpy_struct)
+NodeTreeInterfacePanel(NodeTreeInterfaceItem)
+NodeTreeInterfaceSocket(NodeTreeInterfaceItem)
+NodeTreeInterfaceSocketBool(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketBundle(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketClosure(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketCollection(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketColor(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloat(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatAngle(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatColorTemperature(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatDistance(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatFactor(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatFrequency(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatMass(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatPercentage(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatPixel(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatTime(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatTimeAbsolute(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatUnsigned(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFloatWavelength(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketFont(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketGeometry(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketImage(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketInt(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntFactor(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntPercentage(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntPixel(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntUnsigned(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVector2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVector3D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorFactor2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorFactor3D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorPercentage2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorPercentage3D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorPixel2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorPixel3D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorUnsigned2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketIntVectorUnsigned3D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketMask(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketMaterial(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketMatrix(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketMenu(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketObject(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketRotation(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketScene(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketShader(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketSound(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketString(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketStringFilePath(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketText(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketTexture(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVector(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVector2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVector4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorAcceleration(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorAcceleration2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorAcceleration4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorDirection(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorDirection2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorDirection4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorEuler(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorEuler2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorEuler4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorFactor(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorFactor2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorFactor4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorPercentage(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorPercentage2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorPercentage4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorPixel(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorPixel2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorPixel4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorTranslation(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorTranslation2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorTranslation4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorVelocity(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorVelocity2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorVelocity4D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorXYZ(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorXYZ2D(NodeTreeInterfaceSocket)
+NodeTreeInterfaceSocketVectorXYZ4D(NodeTreeInterfaceSocket)
+NodeTreePath(bpy_struct)
+Nodes(bpy_prop_collection)
+NodesModifierBake(bpy_struct)
+NodesModifierBakeDataBlocks(bpy_prop_collection)
+NodesModifierBakes(bpy_prop_collection)
+NodesModifierDataBlock(bpy_struct)
+NodesModifierProperties(bpy_struct)
+NodesModifierPropertiesEmpty(bpy_struct)
+NodesModifierWarning(bpy_struct)
+ObjectBase(bpy_struct)
+ObjectConstraints(bpy_prop_collection)
+ObjectDisplay(bpy_struct)
+ObjectLightLinking(bpy_struct)
+ObjectLineArt(bpy_struct)
+ObjectModifiers(bpy_prop_collection)
+ObjectShaderFx(bpy_prop_collection)
+Operator(bpy_struct)
+OperatorMacro(bpy_struct)
+OperatorOptions(bpy_struct)
+OperatorProperties(bpy_struct)
+PackedFile(bpy_struct)
+Paint(bpy_struct)
+CurvesSculpt(Paint)
+GpPaint(Paint)
+GpSculptPaint(Paint)
+GpVertexPaint(Paint)
+GpWeightPaint(Paint)
+ImagePaint(Paint)
+Sculpt(Paint)
+VertexPaint(Paint)
+PaintModeSettings(bpy_struct)
+PaletteColor(bpy_struct)
+PaletteColors(bpy_prop_collection)
+Panel(bpy_struct)
+Particle(bpy_struct)
+ParticleBrush(bpy_struct)
+ParticleDupliWeight(bpy_struct)
+ParticleEdit(bpy_struct)
+ParticleHairKey(bpy_struct)
+ParticleKey(bpy_struct)
+ParticleSettingsTextureSlots(bpy_prop_collection)
+ParticleSystem(bpy_struct)
+ParticleSystems(bpy_prop_collection)
+ParticleTarget(bpy_struct)
+PathCompare(bpy_struct)
+PathCompareCollection(bpy_prop_collection)
+Point(bpy_struct)
+PointCache(bpy_struct)
+PointCacheItem(bpy_struct)
+PointCaches(bpy_prop_collection)
+Pose(bpy_struct)
+PoseBone(bpy_struct)
+PoseBoneConstraints(bpy_prop_collection)
+Preferences(bpy_struct)
+PreferencesApps(bpy_struct)
+PreferencesAssetLibraries(bpy_struct)
+PreferencesEdit(bpy_struct)
+PreferencesExperimental(bpy_struct)
+PreferencesExtensions(bpy_struct)
+PreferencesFilePaths(bpy_struct)
+PreferencesInput(bpy_struct)
+PreferencesKeymap(bpy_struct)
+PreferencesSystem(bpy_struct)
+PreferencesView(bpy_struct)
+PrimitiveBoolean(bpy_struct)
+PrimitiveFloat(bpy_struct)
+PrimitiveInt(bpy_struct)
+PrimitiveString(bpy_struct)
+ProjectAssetLibraryCollection(bpy_prop_collection)
+ProjectVariable(bpy_struct)
+ProjectVariableFloat(ProjectVariable)
+ProjectVariableInteger(ProjectVariable)
+ProjectVariableString(ProjectVariable)
+ProjectVariables(bpy_prop_collection)
+Property(bpy_struct)
+BoolProperty(Property)
+CollectionProperty(Property)
+EnumProperty(Property)
+FloatProperty(Property)
+IntProperty(Property)
+PointerProperty(Property)
+StringProperty(Property)
+PropertyGroup(bpy_struct)
+OperatorFileListElement(PropertyGroup)
+OperatorMousePath(PropertyGroup)
+OperatorStrokeElement(PropertyGroup)
+SelectedUvElement(PropertyGroup)
+PropertyGroupItem(bpy_struct)
+QuaternionAttributeValue(bpy_struct)
+RaytraceEEVEE(bpy_struct)
+ReadOnlyInteger(bpy_struct)
+Region(bpy_struct)
+RegionView3D(bpy_struct)
+RenderEngine(bpy_struct)
+HydraRenderEngine(RenderEngine)
+RenderLayer(bpy_struct)
+RenderPass(bpy_struct)
+RenderPasses(bpy_prop_collection)
+RenderResult(bpy_struct)
+RenderSettings(bpy_struct)
+RenderSlot(bpy_struct)
+RenderSlots(bpy_prop_collection)
+RenderView(bpy_struct)
+RenderViews(bpy_prop_collection)
+RepeatItem(bpy_struct)
+Report(bpy_struct)
+RetimingKey(bpy_struct)
+RetimingKeys(bpy_prop_collection)
+RigidBodyConstraint(bpy_struct)
+RigidBodyObject(bpy_struct)
+RigidBodyWorld(bpy_struct)
+SPHFluidSettings(bpy_struct)
+SceneCompositorEffect(bpy_struct)
+SceneCompositorEffectProperties(bpy_struct)
+SceneCompositorEffectPropertiesEmpty(bpy_struct)
+SceneCompositorEffects(bpy_prop_collection)
+SceneDisplay(bpy_struct)
+SceneEEVEE(bpy_struct)
+SceneGpencil(bpy_struct)
+SceneHydra(bpy_struct)
+SceneObjects(bpy_prop_collection)
+SceneRenderView(bpy_struct)
+Scopes(bpy_struct)
+ScriptDirectory(bpy_struct)
+ScriptDirectoryCollection(bpy_prop_collection)
+SequenceEditor(bpy_struct)
+SequenceTimelineChannel(bpy_struct)
+SequencerCacheOverlay(bpy_struct)
+SequencerCompositorEffectProperties(bpy_struct)
+SequencerCompositorEffectPropertiesEmpty(bpy_struct)
+SequencerCompositorModifierProperties(bpy_struct)
+SequencerCompositorModifierPropertiesEmpty(bpy_struct)
+SequencerPreviewOverlay(bpy_struct)
+SequencerTimelineOverlay(bpy_struct)
+SequencerToolSettings(bpy_struct)
+ShaderFx(bpy_struct)
+ShaderFxBlur(ShaderFx)
+ShaderFxColorize(ShaderFx)
+ShaderFxFlip(ShaderFx)
+ShaderFxGlow(ShaderFx)
+ShaderFxPixel(ShaderFx)
+ShaderFxRim(ShaderFx)
+ShaderFxShadow(ShaderFx)
+ShaderFxSwirl(ShaderFx)
+ShaderFxWave(ShaderFx)
+ShapeKey(bpy_struct)
+ShapeKeyBezierPoint(bpy_struct)
+ShapeKeyCurvePoint(bpy_struct)
+ShapeKeyPoint(bpy_struct)
+Short2AttributeValue(bpy_struct)
+SimulationStateItem(bpy_struct)
+SoftBodySettings(bpy_struct)
+Space(bpy_struct)
+SpaceClipEditor(Space)
+SpaceConsole(Space)
+SpaceDopeSheetEditor(Space)
+SpaceFileBrowser(Space)
+SpaceGraphEditor(Space)
+SpaceImageEditor(Space)
+SpaceInfo(Space)
+SpaceNLA(Space)
+SpaceNodeEditor(Space)
+SpaceOutliner(Space)
+SpacePreferences(Space)
+SpaceProject(Space)
+SpaceProperties(Space)
+SpaceSequenceEditor(Space)
+SpaceSpreadsheet(Space)
+SpaceTextEditor(Space)
+SpaceView3D(Space)
+SpaceClipOverlay(bpy_struct)
+SpaceDopeSheetOverlay(bpy_struct)
+SpaceImageOverlay(bpy_struct)
+SpaceNodeEditorPath(bpy_prop_collection)
+SpaceNodeOverlay(bpy_struct)
+SpaceUVEditor(bpy_struct)
+Spline(bpy_struct)
+SplineBezierPoints(bpy_prop_collection)
+SplinePoint(bpy_struct)
+SplinePoints(bpy_prop_collection)
+SpreadsheetColumn(bpy_struct)
+SpreadsheetColumnID(bpy_struct)
+SpreadsheetRowFilter(bpy_struct)
+SpreadsheetTable(bpy_struct)
+SpreadsheetTableID(bpy_struct)
+SpreadsheetTableIDGeometry(SpreadsheetTableID)
+SpreadsheetTables(bpy_prop_collection)
+Stereo3dDisplay(bpy_struct)
+Stereo3dFormat(bpy_struct)
+StringAttributeValue(bpy_struct)
+Strip(bpy_struct)
+EffectStrip(Strip)
+AddStrip(EffectStrip)
+AdjustmentStrip(EffectStrip)
+AlphaOverStrip(EffectStrip)
+AlphaUnderStrip(EffectStrip)
+ColorMixStrip(EffectStrip)
+ColorStrip(EffectStrip)
+CompositorStrip(EffectStrip)
+CrossStrip(EffectStrip)
+GammaCrossStrip(EffectStrip)
+GaussianBlurStrip(EffectStrip)
+GlowStrip(EffectStrip)
+MulticamStrip(EffectStrip)
+MultiplyStrip(EffectStrip)
+SpeedControlStrip(EffectStrip)
+SubtractStrip(EffectStrip)
+TextStrip(EffectStrip)
+WipeStrip(EffectStrip)
+ImageStrip(Strip)
+MaskStrip(Strip)
+MetaStrip(Strip)
+MovieClipStrip(Strip)
+MovieStrip(Strip)
+SceneStrip(Strip)
+SoundStrip(Strip)
+StripColorBalanceData(bpy_struct)
+StripColorBalance(StripColorBalanceData)
+StripCrop(bpy_struct)
+StripElement(bpy_struct)
+StripElements(bpy_prop_collection)
+StripModifier(bpy_struct)
+BrightContrastModifier(StripModifier)
+ColorBalanceModifier(StripModifier)
+CurvesModifier(StripModifier)
+EchoModifier(StripModifier)
+HueCorrectModifier(StripModifier)
+MaskStripModifier(StripModifier)
+PitchModifier(StripModifier)
+SequencerCompositorModifierData(StripModifier)
+SequencerTonemapModifierData(StripModifier)
+SoundEqualizerModifier(StripModifier)
+WhiteBalanceModifier(StripModifier)
+StripModifiers(bpy_prop_collection)
+StripProxy(bpy_struct)
+StripTransform(bpy_struct)
+StripsMeta(bpy_prop_collection)
+StripsTopLevel(bpy_prop_collection)
+Struct(bpy_struct)
+StudioLight(bpy_struct)
+StudioLights(bpy_prop_collection)
+TexMapping(bpy_struct)
+TexPaintSlot(bpy_struct)
+TextBox(bpy_struct)
+TextCharacterFormat(bpy_struct)
+TextLine(bpy_struct)
+TextboxState(bpy_struct)
+TextureSlot(bpy_struct)
+BrushTextureSlot(TextureSlot)
+LineStyleTextureSlot(TextureSlot)
+ParticleSettingsTextureSlot(TextureSlot)
+Theme(bpy_struct)
+ThemeBoneColorSet(bpy_struct)
+ThemeClipEditor(bpy_struct)
+ThemeCollectionColor(bpy_struct)
+ThemeCommon(bpy_struct)
+ThemeCommonAnim(bpy_struct)
+ThemeCommonCurves(bpy_struct)
+ThemeConsole(bpy_struct)
+ThemeDopeSheet(bpy_struct)
+ThemeFileBrowser(bpy_struct)
+ThemeFontStyle(bpy_struct)
+ThemeGradientColors(bpy_struct)
+ThemeGraphEditor(bpy_struct)
+ThemeImageEditor(bpy_struct)
+ThemeInfo(bpy_struct)
+ThemeNLAEditor(bpy_struct)
+ThemeNodeEditor(bpy_struct)
+ThemeOutliner(bpy_struct)
+ThemePreferences(bpy_struct)
+ThemeProperties(bpy_struct)
+ThemeRegions(bpy_struct)
+ThemeRegionsAssetShelf(bpy_struct)
+ThemeRegionsChannels(bpy_struct)
+ThemeRegionsScrubbing(bpy_struct)
+ThemeRegionsSidebars(bpy_struct)
+ThemeSequenceEditor(bpy_struct)
+ThemeSpaceGeneric(bpy_struct)
+ThemeSpaceGradient(bpy_struct)
+ThemeSpreadsheet(bpy_struct)
+ThemeStatusBar(bpy_struct)
+ThemeStripColor(bpy_struct)
+ThemeStyle(bpy_struct)
+ThemeTextEditor(bpy_struct)
+ThemeTopBar(bpy_struct)
+ThemeUserInterface(bpy_struct)
+ThemeView3D(bpy_struct)
+ThemeWidgetColors(bpy_struct)
+ThemeWidgetStateColors(bpy_struct)
+TimelineMarker(bpy_struct)
+TimelineMarkers(bpy_prop_collection)
+Timer(bpy_struct)
+ToolSettings(bpy_struct)
+TransformOrientation(bpy_struct)
+TransformOrientationSlot(bpy_struct)
+UDIMTile(bpy_struct)
+UDIMTiles(bpy_prop_collection)
+UILayout(bpy_struct)
+UIList(bpy_struct)
+ASSETBROWSER_UL_metadata_tags(UIList)
+CLIP_UL_tracking_objects(UIList)
+CURVES_UL_attributes(UIList)
+DATA_UL_bone_collections(UIList)
+FILEBROWSER_UL_dir(UIList)
+GPENCIL_UL_annotation_layer(UIList)
+GPENCIL_UL_matslots(UIList)
+GREASE_PENCIL_UL_attributes(UIList)
+GREASE_PENCIL_UL_masks(UIList)
+IMAGE_UL_render_slots(UIList)
+IMAGE_UL_udim_tiles(UIList)
+MASK_UL_layers(UIList)
+MATERIAL_UL_matslots(UIList)
+MESH_UL_attributes(UIList)
+MESH_UL_color_attributes(UIList)
+MESH_UL_color_attributes_selector(UIList)
+MESH_UL_uvmaps(UIList)
+MESH_UL_vgroups(UIList)
+PARTICLE_UL_particle_systems(UIList)
+PHYSICS_UL_dynapaint_surfaces(UIList)
+POINTCLOUD_UL_attributes(UIList)
+POSE_UL_selection_set(UIList)
+PROJECT_UL_variables(UIList)
+RENDER_UL_renderviews(UIList)
+SCENE_UL_gltf2_filter_action(UIList)
+SCENE_UL_keying_set_paths(UIList)
+TEXTURE_UL_texpaintslots(UIList)
+TEXTURE_UL_texslots(UIList)
+UI_UL_list(UIList)
+USERPREF_UL_extension_repos(UIList)
+VIEWLAYER_UL_aov(UIList)
+VIEWLAYER_UL_linesets(UIList)
+VOLUME_UL_grids(UIList)
+WORKSPACE_UL_addons_items(UIList)
+UIPieMenu(bpy_struct)
+UIPopover(bpy_struct)
+UIPopupMenu(bpy_struct)
+USDHook(bpy_struct)
+UVLoopLayers(bpy_prop_collection)
+UVProjector(bpy_struct)
+UndoStack(bpy_struct)
+UndoStep(bpy_struct)
+UnifiedPaintSettings(bpy_struct)
+UnitSettings(bpy_struct)
+UnknownType(bpy_struct)
+UserAssetLibrary(bpy_struct)
+PreferencesAssetLibrary(UserAssetLibrary)
+ProjectAssetLibrary(UserAssetLibrary)
+UserExtensionRepo(bpy_struct)
+UserExtensionRepoCollection(bpy_prop_collection)
+UserSolidLight(bpy_struct)
+UvSculpt(bpy_struct)
+VertexGroup(bpy_struct)
+VertexGroupElement(bpy_struct)
+VertexGroups(bpy_prop_collection)
+View2D(bpy_struct)
+View3DCursor(bpy_struct)
+View3DOverlay(bpy_struct)
+View3DShading(bpy_struct)
+ViewLayer(bpy_struct)
+ViewLayerEEVEE(bpy_struct)
+ViewLayers(bpy_prop_collection)
+ViewerPath(bpy_struct)
+ViewerPathElem(bpy_struct)
+EvaluateClosureNodeViewerPathElem(ViewerPathElem)
+ForeachGeometryElementZoneViewerPathElem(ViewerPathElem)
+GroupNodeViewerPathElem(ViewerPathElem)
+IDViewerPathElem(ViewerPathElem)
+ModifierViewerPathElem(ViewerPathElem)
+RepeatZoneViewerPathElem(ViewerPathElem)
+SimulationZoneViewerPathElem(ViewerPathElem)
+ViewerNodeViewerPathElem(ViewerPathElem)
+VolumeDisplay(bpy_struct)
+VolumeGrid(bpy_struct)
+VolumeGrids(bpy_prop_collection)
+VolumeRender(bpy_struct)
+WalkNavigation(bpy_struct)
+Window(bpy_struct)
+Windows(bpy_prop_collection)
+WorkSpaceTool(bpy_struct)
+WorldLighting(bpy_struct)
+WorldMistSettings(bpy_struct)
+XrActionMap(bpy_struct)
+XrActionMapBinding(bpy_struct)
+XrActionMapBindings(bpy_prop_collection)
+XrActionMapItem(bpy_struct)
+XrActionMapItems(bpy_prop_collection)
+XrActionMaps(bpy_prop_collection)
+XrComponentPath(bpy_struct)
+XrComponentPaths(bpy_prop_collection)
+XrEventData(bpy_struct)
+XrNavigation(bpy_struct)
+XrSessionSettings(bpy_struct)
+XrSessionState(bpy_struct)
+XrUserPath(bpy_struct)
+XrUserPaths(bpy_prop_collection)
+XrViewfinderState(bpy_struct)
+wmOwnerID(bpy_struct)
+wmOwnerIDs(bpy_prop_collection)
+wmTools(bpy_prop_collection)
+bpy_prop
+bpy_prop_array
+bpy_prop_collection_idprop
+bpy_prop_collection
+BlendDataPathMeta
+ContextTempOverride
+GeometrySet
+InlineShaderNodes
+Shared Enum Types
+Id Type Items
+Object Mode Items
+Workspace Object Mode Items
+Object Empty Drawtype Items
+Object Gpencil Type Items
+Metaelem Type Items
+Color Space Convert Default Items
+Color Space Interop Id Default Items
+Proportional Falloff Items
+Proportional Falloff Curve Only Items
+Snap Source Items
+Snap Element Items
+Snap Animation Element Items
+Curve Fit Method Items
+Mesh Select Mode Items
+Mesh Select Mode Uv Items
+Mesh Delimit Mode Items
+Mesh Walk Delimit Edge Loop Items
+Mesh Walk Delimit Edge Ring Items
+Mesh Walk Delimit Face Loop Items
+Space Graph Mode Items
+Space File Browse Mode Items
+Space Sequencer View Type Items
+Space Type Items
+Space Image Mode Items
+Space Image Mode All Items
+Space Action Mode Items
+Fileselect Params Sort Items
+Asset Access Items
+Region Type Items
+Region Panel Category Items
+Object Modifier Type Items
+Constraint Type Items
+Boidrule Type Items
+Strip Modifier Type Items
+Strip Video Modifier Type Items
+Strip Sound Modifier Type Items
+Strip Scale Method Items
+Strip Overlap Mode Items
+Object Shaderfx Type Items
+Modifier Triangulate Quad Method Items
+Modifier Triangulate Ngon Method Items
+Modifier Shrinkwrap Mode Items
+Shrinkwrap Type Items
+Shrinkwrap Face Cull Items
+Node Warning Type Items
+Image Type All Items
+Image Color Mode Items
+Image Color Depth Items
+Image Generated Type Items
+Normal Space Items
+Normal Swizzle Items
+Bake Save Mode Items
+Bake Margin Type Items
+Bake Target Items
+Views Format Items
+Views Format Multilayer Items
+Views Format Multiview Items
+Stereo3D Display Items
+Stereo3D Anaglyph Type Items
+Stereo3D Interlace Type Items
+Exr Codec Items
+Color Sets Items
+Beztriple Keyframe Type Items
+Beztriple Interpolation Mode Items
+Beztriple Interpolation Easing Items
+Fcurve Auto Smoothing Items
+Keyframe Handle Type Items
+Driver Target Rotation Mode Items
+Keyingset Path Grouping Items
+Keying Flag Items
+Keying Flag Api Items
+Fmodifier Type Items
+Motionpath Bake Location Items
+Motionpath Display Type Items
+Motionpath Range Items
+Event Value Items
+Event Direction Items
+Event Type Items
+Event Type Mask Items
+Operator Type Flag Items
+Operator Return Items
+Operator Property Tag Items
+Shared Automasking Flag Items
+Brush Sculpt Brush Type Items
+Brush Vertex Brush Type Items
+Brush Weight Brush Type Items
+Brush Gpencil Types Items
+Brush Gpencil Vertex Types Items
+Brush Gpencil Sculpt Types Items
+Brush Gpencil Weight Types Items
+Brush Curves Sculpt Brush Type Items
+Brush Image Brush Type Items
+Brush Curve Preset Items
+Grease Pencil Selectmode Items
+Stroke Depth Order Items
+Axis Xy Items
+Axis Xyz Items
+Axis Flag Xyz Items
+Symmetrize Direction Items
+Texture Type Items
+Light Type Items
+Lightprobes Type Items
+Unpack Method Items
+Object Type Items
+Object Rotation Mode Items
+Object Type Curve Items
+Rigidbody Object Type Items
+Rigidbody Object Shape Items
+Rigidbody Constraint Type Items
+Object Axis Items
+Object Axis Flip Items
+Bake Pass Type Items
+Bake Pass Filter Type Items
+Keymap Propvalue Items
+Operator Context Items
+Wm Report Items
+Wm Job Type Items
+Property Type Items
+Property Subtype Items
+Property Subtype String Items
+Property Subtype Number Items
+Property Subtype Number Array Items
+Property Unit Items
+Property Flag Items
+Property Flag Enum Items
+Property Override Flag Items
+Property Override Flag Collection Items
+Property String Search Flag Items
+Shading Type Items
+Navigation Mode Items
+Node Socket In Out Items
+Node Socket Type Items
+Node Tree Interface Item Type Items
+Node Socket Structure Type Items
+Node Math Items
+Mapping Type Items
+Node Vec Math Items
+Node Boolean Math Items
+Node Compare Operation Items
+Node Integer Math Items
+Node Float To Int Items
+Node Map Range Items
+Node Clamp Items
+Node Compositor Extension Items
+Node Compositor Interpolation Items
+Ramp Blend Items
+Prop Dynamicpaint Type Items
+Clip Editor Mode Items
+Icon Items
+Uilist Layout Type Items
+Linestyle Color Modifier Type Items
+Linestyle Alpha Modifier Type Items
+Linestyle Thickness Modifier Type Items
+Linestyle Geometry Modifier Type Items
+Window Cursor Items
+Dt Method Vertex Items
+Dt Method Edge Items
+Dt Method Loop Items
+Dt Method Poly Items
+Dt Mix Mode Items
+Dt Layers Select Src Items
+Dt Layers Select Dst Items
+Context Mode Items
+Preference Section Items
+Attribute Type Items
+Attrtype Items
+Attr Storage Type Items
+Color Attribute Type Items
+Attribute Type With Auto Items
+Attribute Domain Items
+Attribute Domain Edge Face Items
+Attribute Domain Only Mesh Items
+Attribute Domain Only Mesh No Edge Items
+Attribute Domain Only Mesh No Corner Items
+Attribute Domain Point Face Curve Items
+Attribute Domain Point Edge Face Curve Items
+Attribute Curves Domain Items
+Color Attribute Domain Items
+Attribute Domain Without Corner Items
+Attribute Domain With Auto Items
+Geometry Component Type Items
+Node Combsep Color Items
+Node Socket Data Type Items
+Node Grease Pencil Stroke Type Items
+Node Grease Pencil Merge Mode Items
+Node Geometry Curve Handle Side Items
+Node Geometry Mesh Circle Fill Type Items
+Volume Grid Data Type Items
+Collection Color Items
+Strip Color Items
+Subdivision Uv Smooth Items
+Subdivision Boundary Smooth Items
+Transform Orientation Items
+Velocity Unit Items
+Curves Type Items
+Curves Handle Type Items
+Curve Normal Mode Items
+Geometry Nodes Gizmo Color Items
+Geometry Nodes Linear Gizmo Draw Style Items
+Asset Import Method Items
+Pointcloud Type Items
+Project Variable Type Items
+Project Variable String Subtype Items
+Particle Edit Hair Brush Items
+Particle Edit Disconnected Hair Brush Items
+Keyframe Paste Offset Items
+Keyframe Paste Offset Value Items
+Keyframe Paste Merge Items
+Transform Pivot Full Items
+Transform Mode Type Items
+Nla Mode Extend Items
+Nla Mode Blend Items
+Keyblock Type Items
+Asset Library Type Items
+File Path Foreach Flag Items
+Types with Custom Property Support
+Utilities (bpy.utils)
+bpy.utils submodule (bpy.utils.previews)
+bpy.utils submodule (bpy.utils.units)
+Path Utilities (bpy.path)
+Application Data (bpy.app)
+Application Handlers (bpy.app.handlers)
+Application Translations (bpy.app.translations)
+Application Icons (bpy.app.icons)
+Application Timers (bpy.app.timers)
+Property Definitions (bpy.props)
+Standalone Modules
+Audio System (aud)
+Additional Math Functions (bl_math)
+Font Drawing (blf)
+Font Drawing Types (blf.types)
+BMesh Module (bmesh)
+BMesh Operators (bmesh.ops)
+BMesh Types (bmesh.types)
+BMesh Utilities (bmesh.utils)
+BMesh Geometry Utilities (bmesh.geometry)
+Extra Utilities (bpy_extras)
+bpy_extras submodule (bpy_extras.anim_utils)
+bpy_extras submodule (bpy_extras.asset_utils)
+bpy_extras submodule (bpy_extras.object_utils)
+bpy_extras submodule (bpy_extras.io_utils)
+bpy_extras submodule (bpy_extras.image_utils)
+bpy_extras submodule (bpy_extras.keyconfig_utils)
+bpy_extras submodule (bpy_extras.mesh_utils)
+bpy_extras submodule (bpy_extras.node_utils)
+bpy_extras submodule (bpy_extras.view3d_utils)
+bpy_extras submodule (bpy_extras.id_map_utils)
+Freestyle Module (freestyle)
+Freestyle Types (freestyle.types)
+Freestyle Predicates (freestyle.predicates)
+Freestyle Functions (freestyle.functions)
+Freestyle Chaining Iterators (freestyle.chainingiterators)
+Freestyle Shaders (freestyle.shaders)
+Freestyle Utilities (freestyle.utils)
+freestyle.utils submodule (freestyle.utils.ContextFunctions)
+GPU Module (gpu)
+GPU Types (gpu.types)
+GPU Matrix Utilities (gpu.matrix)
+GPU Select Utilities (gpu.select)
+GPU Shader Utilities (gpu.shader)
+GPU State Utilities (gpu.state)
+GPU Texture Utilities (gpu.texture)
+GPU Platform Utilities (gpu.platform)
+GPU Capabilities Utilities (gpu.capabilities)
+GPU Compute Utilities (gpu.compute)
+GPU Utilities (gpu_extras)
+gpu_extras submodule (gpu_extras.batch)
+gpu_extras submodule (gpu_extras.presets)
+ID Properties Module (idprop)
+ID Property Access (idprop.types)
+Image Buffer (imbuf)
+Image Buffer Types (imbuf.types)
+Math Types & Utilities (mathutils)
+Geometry Utilities (mathutils.geometry)
+BVHTree Utilities (mathutils.bvhtree)
+KDTree Utilities (mathutils.kdtree)
+Interpolation Utilities (mathutils.interpolate)
+Noise Utilities (mathutils.noise)
+5.3
+Versions
+Loading...
+Note
+You are not using the most up to date version of the documentation.
+is the newest version.
+Back to top
+BMesh Operators (bmesh.ops)¶
+This module gives access to low level bmesh operations.
+Most operators take input and return output, they can be chained together
+to perform useful operations.
+Operator Example¶
+This script shows how operators can be used to model a link of a chain.
+# This script uses bmesh operators to make 2 links of a chain.
+import bpy
+import bmesh
+import math
+import mathutils
+# Make a new BMesh
+bm = bmesh.new()
+# Add a circle XXX, should return all geometry created, not just verts.
+bmesh.ops.create_circle(
+bm,
+cap_ends=False,
+radius=0.2,
+segments=8)
+# Spin and deal with geometry on side 'a'
+edges_start_a = bm.edges[:]
+geom_start_a = bm.verts[:] + edges_start_a
+ret = bmesh.ops.spin(
+bm,
+geom=geom_start_a,
+angle=math.radians(180.0),
+steps=8,
+axis=(1.0, 0.0, 0.0),
+cent=(0.0, 1.0, 0.0))
+edges_end_a = [ele for ele in ret["geom_last"]
+if isinstance(ele, bmesh.types.BMEdge)]
+del ret
+# Extrude and create geometry on side 'b'
+ret = bmesh.ops.extrude_edge_only(
+bm,
+edges=edges_start_a)
+geom_extrude_mid = ret["geom"]
+del ret
+# Collect the edges to spin XXX, 'extrude_edge_only' could return this.
+verts_extrude_b = [ele for ele in geom_extrude_mid
+if isinstance(ele, bmesh.types.BMVert)]
+edges_extrude_b = [ele for ele in geom_extrude_mid
+if isinstance(ele, bmesh.types.BMEdge) and ele.is_boundary]
+bmesh.ops.translate(
+bm,
+verts=verts_extrude_b,
+vec=(0.0, 0.0, 1.0))
+# Create the circle on side 'b'
+ret = bmesh.ops.spin(
+bm,
+geom=verts_extrude_b + edges_extrude_b,
+angle=-math.radians(180.0),
+steps=8,
+axis=(1.0, 0.0, 0.0),
+cent=(0.0, 1.0, 1.0))
+edges_end_b = [ele for ele in ret["geom_last"]
+if isinstance(ele, bmesh.types.BMEdge)]
+del ret
+# Bridge the resulting edge loops of both spins 'a & b'
+bmesh.ops.bridge_loops(
+bm,
+edges=edges_end_a + edges_end_b)
+# Now we have made a links of the chain, make a copy and rotate it
+# (so this looks something like a chain)
+ret = bmesh.ops.duplicate(
+bm,
+geom=bm.verts[:] + bm.edges[:] + bm.faces[:])
+geom_dupe = ret["geom"]
+verts_dupe = [ele for ele in geom_dupe if isinstance(ele, bmesh.types.BMVert)]
+del ret
+# position the new link
+bmesh.ops.translate(
+bm,
+verts=verts_dupe,
+vec=(0.0, 0.0, 2.0))
+bmesh.ops.rotate(
+bm,
+verts=verts_dupe,
+cent=(0.0, 1.0, 0.0),
+matrix=mathutils.Matrix.Rotation(math.radians(90.0), 3, 'Z'))
+# Done with creating the mesh, simply link it into the scene so we can see it
+# Finish up, write the bmesh into a new mesh
+me = bpy.data.meshes.new("Mesh")
+bm.to_mesh(me)
+bm.free()
+# Add the mesh to the scene
+obj = bpy.data.objects.new("Object", me)
+bpy.context.collection.objects.link(obj)
+# Select and make active
+bpy.context.view_layer.objects.active = obj
+obj.select_set(True)
+bmesh.ops.smooth_vert(bm, verts=[], factor=0, mirror_clip_x=False, mirror_clip_y=False, mirror_clip_z=False, clip_dist=0, use_axis_x=False, use_axis_y=False, use_axis_z=False)¶
+Vertex Smooth.
+Smooths vertices by using a basic vertex averaging scheme.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+factor (float) – Smoothing factor.
+mirror_clip_x (bool) – Set vertices close to the x axis before the operation to 0.
+mirror_clip_y (bool) – Set vertices close to the y axis before the operation to 0.
+mirror_clip_z (bool) – Set vertices close to the z axis before the operation to 0.
+clip_dist (float) – Clipping threshold for the above three slots.
+use_axis_x (bool) – Smooth vertices along X axis.
+use_axis_y (bool) – Smooth vertices along Y axis.
+use_axis_z (bool) – Smooth vertices along Z axis.
+bmesh.ops.smooth_laplacian_vert(bm, verts=[], lambda_factor=0, lambda_border=0, use_x=False, use_y=False, use_z=False, preserve_volume=False)¶
+Vertex Smooth Laplacian.
+Smooths vertices by using Laplacian smoothing proposed by
+Desbrun, et al. Implicit Fairing of Irregular Meshes using Diffusion and Curvature Flow.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+lambda_factor (float) – Lambda parameter.
+lambda_border (float) – Lambda param in border.
+use_x (bool) – Smooth object along X axis.
+use_y (bool) – Smooth object along Y axis.
+use_z (bool) – Smooth object along Z axis.
+preserve_volume (bool) – Apply volume preservation after smooth.
+bmesh.ops.recalc_face_normals(bm, faces=[])¶
+Right-Hand Faces.
+Computes an “outside” normal for the specified input faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+bmesh.ops.relax_edge_loops(bm, geom=[], interpolation='CUBIC', iterations=0, even_spacing=False)¶
+Relax Edge Loops.
+Relax the loop, so it is smoother.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMEdge]) – Input geometry.
+interpolation (Literal['CUBIC', 'LINEAR']) – Method used for interpolation.
+iterations (int) – Number of relaxation passes.
+even_spacing (bool) – Distribute vertices at constant distances along the loop.
+bmesh.ops.planar_faces(bm, faces=[], iterations=0, factor=0)¶
+Planar Faces.
+Iteratively flatten faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input geometry.
+iterations (int) – Number of times to flatten faces (for when connected faces are used)
+factor (float) – Influence for making planar each iteration
+Returns:
+geom:
+Output slot, computed boundary geometry.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.region_extend(bm, geom=[], use_contract=False, use_faces=False, use_face_step=False)¶
+Region Extend.
+Used to implement the select more/less tools.
+Puts geometry surrounding regions of geometry in geom into geom.out.
+If use_faces is 0 then geom.out spits out verts and edges,
+otherwise it spits out faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+use_contract (bool) – Find boundary inside the regions, not outside.
+use_faces (bool) – Extend from faces instead of edges.
+use_face_step (bool) – Step over connected faces.
+Returns:
+geom:
+Output slot, computed boundary geometry.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.rotate_edges(bm, edges=[], use_ccw=False)¶
+Edge Rotate.
+Rotates edges topologically. Also known as “spin edge” to some people.
+Simple example: [/] becomes [|] then [\].
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+use_ccw (bool) – Rotate edge counter-clockwise if true, otherwise clockwise.
+Returns:
+edges:
+Newly spun edges.
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.reverse_faces(bm, faces=[], flip_multires=False)¶
+Reverse Faces.
+Reverses the winding (vertex order) of faces.
+This has the effect of flipping the normal.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+flip_multires (bool) – Maintain multi-res offset.
+bmesh.ops.flip_quad_tessellation(bm, faces=[])¶
+Flip Quad Tessellation
+Flip the tessellation direction of the selected quads.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+bmesh.ops.bisect_edges(bm, edges=[], cuts=0, edge_percents={})¶
+Edge Bisect.
+Splits input edges (but doesn’t do anything else).
+This creates a 2-valence vert.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+cuts (int) – Number of cuts.
+edge_percents (dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, float]) – Undocumented.
+Returns:
+geom_split:
+Newly created vertices and edges.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.mirror(bm, geom=[], matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), merge_dist=0, axis='X', mirror_u=False, mirror_v=False, mirror_udim=False, use_shapekey=False)¶
+Mirror.
+Mirrors geometry along an axis. The resulting geometry is welded on using
+merge_dist. Pairs of original/mirrored vertices are welded using the merge_dist
+parameter (which defines the minimum distance for welding to happen).
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+matrix (mathutils.Matrix) – Matrix defining the mirror transformation.
+merge_dist (float) – Maximum distance for merging. does no merging if 0.
+axis (Literal['X', 'Y', 'Z']) – The axis to use.
+mirror_u (bool) – Mirror UVs across the u axis.
+mirror_v (bool) – Mirror UVs across the v axis.
+mirror_udim (bool) – Mirror UVs in each tile.
+use_shapekey (bool) – Transform shape keys too.
+Returns:
+geom:
+Output geometry, mirrored.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.find_doubles(bm, verts=[], keep_verts=[], use_connected=False, dist=0)¶
+Find Doubles.
+Takes input verts and finds vertices they should weld to.
+Outputs a mapping slot suitable for use with the weld verts BMOP.
+If keep_verts is used, vertices outside that set can only be merged
+with vertices in that set.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+keep_verts (list[bmesh.types.BMVert]) – List of verts to keep.
+use_connected (bool) – Limit the search for doubles by connected geometry.
+dist (float) – Maximum distance.
+Returns:
+targetmap:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.remove_doubles(bm, verts=[], use_connected=False, dist=0)¶
+Remove Doubles.
+Finds groups of vertices closer than dist and merges them together,
+using the weld verts BMOP.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input verts.
+use_connected (bool) – Limit the search for doubles by connected geometry.
+dist (float) – Maximum distance.
+bmesh.ops.circularize(bm, geom=[], factor=0, custom_radius=0, angle=0, fit_method=0, flatten=0, regular=False, lock_x=False, lock_y=False, lock_z=False, mirror_x=False, mirror_y=False, mirror_z=False)¶
+Circularize.
+Shape selected geometry into a circle.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+factor (float) – Influence factor: spans from 0.0 to 1.0.
+custom_radius (float) – Custom radius.
+angle (float) – Rotation angle.
+fit_method (int) – Method to fit the circle.
+flatten (float) – Flatten factor: 0.0 projects onto the mesh, 1.0 flattens on the optimal plane.
+regular (bool) – Distributes vertices at constant distances, otherwise preserves original spacing.
+lock_x (bool) – Lock X-axis editing.
+lock_y (bool) – Lock Y-axis editing.
+lock_z (bool) – Lock Z-axis editing.
+mirror_x (bool) – Use X axis of the mirror modifier.
+mirror_y (bool) – Use Y axis of the mirror modifier.
+mirror_z (bool) – Use Z axis of the mirror modifier.
+bmesh.ops.flatten(bm, geom=[], factor=0, method=0, view_normal=(0.0, 0.0, 0.0), lock_x=False, lock_y=False, lock_z=False)¶
+Flatten.
+Flatten vertices on a best-fitting plane.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+factor (float) – Influence factor: spans from 0.0 to 1.0.
+method (int) – Plane on which vertices are flattened.
+view_normal (Sequence[float]) – View direction in object local space.
+lock_x (bool) – Lock X axis editing.
+lock_y (bool) – Lock Y axis editing.
+lock_z (bool) – Lock Z axis editing.
+bmesh.ops.collapse(bm, edges=[], uvs=False)¶
+Collapse Connected.
+Collapses connected vertices
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+uvs (bool) – Also collapse UVs and such.
+bmesh.ops.pointmerge_facedata(bm, verts=[], vert_target=None)¶
+Face-Data Point Merge.
+Merge uv/vcols at a specific vertex.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+vert_target (bmesh.types.BMVert | None) – Target vertex to merge into.
+bmesh.ops.average_vert_facedata(bm, verts=[])¶
+Average Vertices Face-vert Data.
+Merge uv/vcols associated with the input vertices at
+the bounding box center.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+bmesh.ops.pointmerge(bm, verts=[], merge_co=(0.0, 0.0, 0.0), vert_target=None)¶
+Point Merge.
+Merge verts together at a point.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices (all verts will be merged into the first).
+merge_co (Sequence[float]) – Position to merge at.
+vert_target (bmesh.types.BMVert | None) – Optional target vertex to merge into. Does not override merge_co.
+Set this to preserve the custom data of the target vertex.
+bmesh.ops.collapse_uvs(bm, edges=[])¶
+Collapse Connected UVs.
+Collapses connected UV vertices.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+bmesh.ops.weld_verts(bm, targetmap={}, use_centroid=False, average_vert_data=False)¶
+Weld Verts.
+Welds verts together (kind-of like remove doubles, merge, etc, all of which
+use or will use this BMOP). You pass in mappings from vertices to the vertices
+they weld with.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+targetmap (dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Maps welded vertices to verts they should weld to.
+use_centroid (bool) – Merge vertices to their centroid position,
+otherwise use the position of the target vertex.
+average_vert_data (bool) – Whether to average custom data of merged vertices.
+bmesh.ops.create_vert(bm, co=(0.0, 0.0, 0.0))¶
+Make Vertex.
+Creates a single vertex; this BMOP was necessary
+for click-create-vertex.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+co (Sequence[float]) – The coordinate of the new vert.
+Returns:
+vert:
+The new vert.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.curve_edge_loops_between_selected(bm, geom=[], factor=0, clamp_elevation='NONE', extend_loop=False, regular=False, lock_x=False, lock_y=False, lock_z=False, interpolation='CUBIC')¶
+Curve Edge Loops Between Selected.
+Fits the unselected edge loops to a curve defined by the selected vertices.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+factor (float) – Influence factor: spans from 0.0 to 1.0.
+clamp_elevation (Literal['NONE', 'RAISE', 'LOWER']) – Restrictions on how the vertices can be moved.
+extend_loop (bool) – Limits the tool to work within the boundaries of the selected vertices if false.
+regular (bool) – Distribute vertices at constant distances along the curve.
+lock_x (bool) – Lock X axis editing.
+lock_y (bool) – Lock Y axis editing.
+lock_z (bool) – Lock Z axis editing.
+interpolation (Literal['CUBIC', 'LINEAR']) – Method used for interpolation.
+bmesh.ops.join_triangles(bm, faces=[], cmp_seam=False, cmp_sharp=False, cmp_uvs=False, cmp_vcols=False, cmp_materials=False, angle_face_threshold=0, angle_shape_threshold=0, topology_influence=0, deselect_joined=False, merge_limit=0, neighbor_debug=0)¶
+Join Triangles.
+Tries to intelligently join triangles according
+to angle threshold and delimiters.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input geometry.
+cmp_seam (bool) – Compare seam
+cmp_sharp (bool) – Compare sharp
+cmp_uvs (bool) – Compare UVs
+cmp_vcols (bool) – Compare VCols.
+cmp_materials (bool) – Compare materials.
+angle_face_threshold (float) – Undocumented.
+angle_shape_threshold (float) – Undocumented.
+topology_influence (float) – Undocumented.
+deselect_joined (bool) – Undocumented.
+merge_limit (int) – Undocumented.
+neighbor_debug (int) – Undocumented.
+Returns:
+faces:
+Joined faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.contextual_create(bm, geom=[], mat_nr=0, use_smooth=False)¶
+Contextual Create.
+This is basically F-key, it creates
+new faces from vertices, makes stuff from edge nets,
+makes wire edges, etc. It also dissolves faces.
+Three verts become a triangle, four become a quad. Two
+become a wire edge.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+mat_nr (int) – Material to use.
+use_smooth (bool) – Set smooth shading on newly created faces.
+Returns:
+faces:
+Newly-made face(s).
+type list[bmesh.types.BMFace]
+edges:
+Newly-made edge(s).
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.bridge_loops(bm, edges=[], use_pairs=False, use_cyclic=False, use_merge=False, merge_factor=0, twist_offset=0)¶
+Bridge edge loops with faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+use_pairs (bool) – Undocumented.
+use_cyclic (bool) – Undocumented.
+use_merge (bool) – Merge rather than creating faces.
+merge_factor (float) – Merge factor.
+twist_offset (int) – Twist offset for closed loops.
+Returns:
+faces:
+New faces.
+type list[bmesh.types.BMFace]
+edges:
+New edges.
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.grid_fill(bm, edges=[], mat_nr=0, use_smooth=False, use_interp_simple=False)¶
+Grid Fill.
+Create faces defined by 2 disconnected edge loops (which share edges).
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+mat_nr (int) – Material to use.
+use_smooth (bool) – Smooth state to use.
+use_interp_simple (bool) – Use simple interpolation.
+Returns:
+faces:
+New faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.holes_fill(bm, edges=[], sides=0)¶
+Fill Holes.
+Fill boundary edges with faces, copying surrounding custom-data.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+sides (int) – Maximum number of sides for holes to fill, zero fills all holes.
+Returns:
+faces:
+New faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.face_attribute_fill(bm, faces=[], use_normals=False, use_data=False)¶
+Face Attribute Fill.
+Fill in faces with data from adjacent faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+use_normals (bool) – Copy face winding.
+use_data (bool) – Copy face data.
+Returns:
+faces_fail:
+Faces that could not be handled.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.edgeloop_fill(bm, edges=[], mat_nr=0, use_smooth=False)¶
+Edge Loop Fill.
+Create faces defined by one or more non overlapping edge loops.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+mat_nr (int) – Material to use.
+use_smooth (bool) – Smooth state to use.
+Returns:
+faces:
+New faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.edgenet_fill(bm, edges=[], mat_nr=0, use_smooth=False, sides=0)¶
+Edge Net Fill.
+Create faces defined by enclosed edges.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+mat_nr (int) – Material to use.
+use_smooth (bool) – Smooth state to use.
+sides (int) – Maximum number of sides for created faces (currently ignored).
+Returns:
+faces:
+New faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.edgenet_prepare(bm, edges=[])¶
+Edge-net Prepare.
+Identifies several useful edge loop cases and modifies them so
+they’ll become a face when edgenet_fill is called. The cases covered are:
+One single loop; an edge is added to connect the ends
+Two loops; two edges are added to connect the endpoints (based on the
+shortest distance between each endpoint).
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+Returns:
+edges:
+New edges.
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.rotate(bm, cent=(0.0, 0.0, 0.0), matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), verts=[], space=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), use_shapekey=False)¶
+Rotate.
+Rotate vertices around a center, using a 3x3 rotation matrix.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+cent (Sequence[float]) – Center of rotation.
+matrix (mathutils.Matrix) – Matrix defining rotation.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+space (mathutils.Matrix) – Matrix to define the space (typically object matrix).
+use_shapekey (bool) – Transform shape keys too.
+bmesh.ops.translate(bm, vec=(0.0, 0.0, 0.0), space=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), verts=[], use_shapekey=False)¶
+Translate.
+Translate vertices by an offset.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+vec (Sequence[float]) – Translation offset.
+space (mathutils.Matrix) – Matrix to define the space (typically object matrix).
+verts (list[bmesh.types.BMVert]) – Input vertices.
+use_shapekey (bool) – Transform shape keys too.
+bmesh.ops.scale(bm, vec=(0.0, 0.0, 0.0), space=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), verts=[], use_shapekey=False)¶
+Scale.
+Scales vertices by a factor.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+vec (Sequence[float]) – Scale factor.
+space (mathutils.Matrix) – Matrix to define the space (typically object matrix).
+verts (list[bmesh.types.BMVert]) – Input vertices.
+use_shapekey (bool) – Transform shape keys too.
+bmesh.ops.fit_edge_loops_to_annotation(bm, geom=[], factor=0, method='SPREAD', strokes=None, lock_x=False, lock_y=False, lock_z=False)¶
+Fit Edge Loops To Annotation.
+Stretches selected vertices to the active stroke.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMEdge]) – Input geometry.
+factor (float) – Influence factor: spans from 0.0 to 1.0.
+method (Literal['SPREAD', 'SPREAD_EVENLY', 'PROJECT']) – Method of distributing the vertices over the stroke.
+strokes (bpy.types.bpy_struct | None) – Array of annotation strokes to project onto (ignored if None).
+lock_x (bool) – Lock X axis editing.
+lock_y (bool) – Lock Y axis editing.
+lock_z (bool) – Lock Z axis editing.
+bmesh.ops.transform(bm, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), space=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), verts=[], use_shapekey=False)¶
+Transform.
+Transforms a set of vertices by a matrix. Multiplies
+the vertex coordinates with the matrix.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+matrix (mathutils.Matrix) – Transform matrix.
+space (mathutils.Matrix) – Matrix to define the space (typically object matrix).
+verts (list[bmesh.types.BMVert]) – Input vertices.
+use_shapekey (bool) – Transform shape keys too.
+bmesh.ops.object_load_bmesh(bm, scene, object)¶
+Object Load BMesh.
+Loads a bmesh into an object/mesh. This is a “private”
+BMOP.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+scene (bpy.types.Scene) – The scene.
+object (bpy.types.Object) – The object.
+bmesh.ops.bmesh_to_mesh(bm, mesh, object)¶
+BMesh to Mesh.
+Converts a bmesh to a Mesh. This is reserved for exiting edit-mode.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+mesh (bpy.types.Mesh) – The mesh to write into.
+object (bpy.types.Object) – The object.
+bmesh.ops.mesh_to_bmesh(bm, mesh, object, use_shapekey=False)¶
+Mesh to BMesh.
+Load the contents of a mesh into the bmesh. this BMOP is private, it’s
+reserved exclusively for entering edit-mode.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+mesh (bpy.types.Mesh) – The mesh to read from.
+object (bpy.types.Object) – The object.
+use_shapekey (bool) – Load active shapekey coordinates into verts.
+bmesh.ops.extrude_discrete_faces(bm, faces=[], use_normal_flip=False, use_select_history=False)¶
+Individual Face Extrude.
+Extrudes faces individually.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+use_normal_flip (bool) – Create faces with reversed direction.
+use_select_history (bool) – Preserve the selection history in the extruded geometry.
+Returns:
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.extrude_edge_only(bm, edges=[], use_normal_flip=False, use_select_history=False)¶
+Extrude Only Edges.
+Extrudes Edges into faces, note that this is very simple, there’s no fancy
+winged extrusion.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+use_normal_flip (bool) – Create faces with reversed direction.
+use_select_history (bool) – Preserve the selection history in the extruded geometry.
+Returns:
+geom:
+Output geometry.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.extrude_vert_indiv(bm, verts=[], use_select_history=False)¶
+Individual Vertex Extrude.
+Extrudes individual vertices, creating new vertices connected by wire edges.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+use_select_history (bool) – Preserve the selection history in the extruded geometry.
+Returns:
+edges:
+Output wire edges.
+type list[bmesh.types.BMEdge]
+verts:
+Output vertices.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.connect_verts(bm, verts=[], faces_exclude=[], check_degenerate=False)¶
+Connect Verts.
+Split faces by adding edges that connect verts.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+faces_exclude (list[bmesh.types.BMFace]) – Input faces to explicitly exclude from connecting.
+check_degenerate (bool) – Prevent splits with overlaps & intersections.
+Returns:
+edges:
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.connect_verts_concave(bm, faces=[])¶
+Connect Verts to form Convex Faces.
+Splits concave faces into convex faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+Returns:
+edges:
+type list[bmesh.types.BMEdge]
+faces:
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.connect_verts_nonplanar(bm, angle_limit=0, faces=[])¶
+Connect Verts Across non Planar Faces.
+Split faces by connecting edges along non planar faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+angle_limit (float) – Maximum angle of non-planarity before splitting (radians).
+faces (list[bmesh.types.BMFace]) – Input faces.
+Returns:
+edges:
+type list[bmesh.types.BMEdge]
+faces:
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.connect_vert_pair(bm, verts=[], verts_exclude=[], faces_exclude=[])¶
+Connect Vert Pair.
+Connect a pair of vertices by splitting faces along the shortest path between them.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+verts_exclude (list[bmesh.types.BMVert]) – Input vertices to explicitly exclude from connecting.
+faces_exclude (list[bmesh.types.BMFace]) – Input faces to explicitly exclude from connecting.
+Returns:
+edges:
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.extrude_face_region(bm, geom=[], edges_exclude=set(), use_keep_orig=False, use_normal_flip=False, use_normal_from_adjacent=False, use_dissolve_ortho_edges=False, use_select_history=False, skip_input_flip=False)¶
+Extrude Faces.
+Extrude operator (does not transform)
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Edges and faces.
+edges_exclude (set[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input edges to explicitly exclude from extrusion.
+use_keep_orig (bool) – Keep original geometry (requires geom to include edges).
+use_normal_flip (bool) – Create faces with reversed direction.
+use_normal_from_adjacent (bool) – Use winding from surrounding faces instead of this region.
+use_dissolve_ortho_edges (bool) – Dissolve edges whose faces form a flat surface.
+use_select_history (bool) – Preserve the selection history in the extruded geometry.
+skip_input_flip (bool) – Skip flipping of input faces to preserve original orientation.
+Returns:
+geom:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.dissolve_verts(bm, verts=[], use_face_split=False, use_boundary_tear=False)¶
+Dissolve Verts.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+use_face_split (bool) – Split off face corners to maintain surrounding geometry.
+use_boundary_tear (bool) – Split off face corners instead of merging faces.
+bmesh.ops.dissolve_edges(bm, edges=[], use_verts=False, use_face_split=False, angle_threshold=0, use_preserve_quads=False)¶
+Dissolve Edges.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+use_verts (bool) – Dissolve verts left between only 2 edges.
+use_face_split (bool) – Split off face corners to maintain surrounding geometry.
+angle_threshold (float) – Do not dissolve verts between 2 edges when their angle exceeds this threshold.
+Disabled by default.
+use_preserve_quads (bool) – When dissolving the edge between 2 triangles, don’t dissolve the verts.
+Returns:
+region:
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.dissolve_faces(bm, faces=[], use_verts=False)¶
+Dissolve Faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+use_verts (bool) – Dissolve verts left between only 2 edges.
+Returns:
+region:
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.dissolve_limit(bm, angle_limit=0, use_dissolve_boundaries=False, verts=[], edges=[], delimit=set())¶
+Limited Dissolve.
+Dissolve planar faces and co-linear edges.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+angle_limit (float) – Maximum angle (radians) between face normals for dissolving.
+use_dissolve_boundaries (bool) – Dissolve all vertices in between face boundaries.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+delimit (set[Literal['NORMAL', 'MATERIAL', 'SEAM', 'SHARP', 'UV']]) – Delimit dissolve operation.
+Returns:
+region:
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.dissolve_degenerate(bm, dist=0, edges=[])¶
+Degenerate Dissolve.
+Dissolve edges with no length, faces with no area.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+dist (float) – Maximum distance to consider degenerate.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+bmesh.ops.triangulate(bm, faces=[], quad_method='BEAUTY', ngon_method='BEAUTY')¶
+Triangulate.
+Triangulate faces, splitting quads and n-gons into triangles.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+quad_method (Literal['BEAUTY', 'FIXED', 'ALTERNATE', 'SHORT_EDGE', 'LONG_EDGE']) – Method for splitting the quads into triangles.
+ngon_method (Literal['BEAUTY', 'EAR_CLIP']) – Method for splitting the polygons into triangles.
+Returns:
+edges:
+type list[bmesh.types.BMEdge]
+faces:
+type list[bmesh.types.BMFace]
+face_map:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+face_map_double:
+Duplicate faces.
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.unsubdivide(bm, verts=[], iterations=0)¶
+Un-Subdivide.
+Reduce detail in geometry containing grids.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+verts (list[bmesh.types.BMVert]) – Input vertices.
+iterations (int) – Number of times to unsubdivide.
+bmesh.ops.subdivide_edges(bm, edges=[], smooth=0, smooth_falloff='SMOOTH', fractal=0, along_normal=0, cuts=0, seed=0, custom_patterns={}, edge_percents={}, quad_corner_type='STRAIGHT_CUT', use_grid_fill=False, use_single_edge=False, use_only_quads=False, use_sphere=False, use_smooth_even=False)¶
+Subdivide Edges.
+Advanced operator for subdividing edges
+with options for face patterns, smoothing and randomization.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+smooth (float) – Smoothness factor.
+smooth_falloff (Literal['SMOOTH', 'SPHERE', 'ROOT', 'SHARP', 'LINEAR', 'INVERSE_SQUARE']) – Smooth falloff type.
+fractal (float) – Fractal randomness factor.
+along_normal (float) – Factor (0 to 1) controlling how much fractal displacement is restricted to the normal.
+cuts (int) – Number of cuts.
+seed (int) – Seed for the random number generator.
+custom_patterns (dict) – Internal use only, not accessible from Python.
+edge_percents (dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, float]) – Mapping of edges to a float (0 to 1) controlling the cut position along each edge.
+quad_corner_type (Literal['STRAIGHT_CUT', 'INNER_VERT', 'PATH', 'FAN']) – Quad corner type.
+use_grid_fill (bool) – Fill in fully-selected faces with a grid.
+use_single_edge (bool) – Tessellate the case of one edge selected in a quad or triangle.
+use_only_quads (bool) – Only subdivide quads (for loop-cut).
+use_sphere (bool) – Project new vertices onto a sphere (used for spherical primitives).
+use_smooth_even (bool) – Maintain even offset when smoothing.
+Returns:
+geom_inner:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+geom_split:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+geom:
+Contains all output geometry.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.subdivide_edgering(bm, edges=[], interp_mode='LINEAR', smooth=0, cuts=0, profile_shape='SMOOTH', profile_shape_factor=0)¶
+Subdivide Edge-Ring.
+Take an edge-ring, and subdivide with interpolation options.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+interp_mode (Literal['LINEAR', 'PATH', 'SURFACE']) – Interpolation method.
+smooth (float) – Smoothness factor.
+cuts (int) – Number of cuts.
+profile_shape (Literal['SMOOTH', 'SPHERE', 'ROOT', 'SHARP', 'LINEAR', 'INVERSE_SQUARE']) – Profile shape type.
+profile_shape_factor (float) – How much intermediary new edges are shrunk/expanded.
+Returns:
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.bisect_plane(bm, geom=[], dist=0, plane_co=(0.0, 0.0, 0.0), plane_no=(0.0, 0.0, 0.0), use_snap_center=False, clear_outer=False, clear_inner=False)¶
+Bisect Plane.
+Bisects the mesh by a plane (cut the mesh in half).
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+dist (float) – Minimum distance when testing if a vert is exactly on the plane.
+plane_co (Sequence[float]) – Point on the plane.
+plane_no (Sequence[float]) – Normal of the plane.
+use_snap_center (bool) – Snap axis aligned verts to the center.
+clear_outer (bool) – When enabled, remove all geometry on the positive side of the plane.
+clear_inner (bool) – When enabled, remove all geometry on the negative side of the plane.
+Returns:
+geom_cut:
+Output geometry aligned with the plane (new and existing).
+type list[bmesh.types.BMVert | bmesh.types.BMEdge]
+geom:
+Input and output geometry (result of cut).
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.delete(bm, geom=[], context='VERTS')¶
+Delete Geometry.
+Utility operator to delete geometry.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+context (Literal['VERTS', 'EDGES', 'FACES_ONLY', 'EDGES_FACES', 'FACES', 'FACES_KEEP_BOUNDARY', 'TAGGED_ONLY']) – Geometry types to delete.
+bmesh.ops.duplicate(bm, geom=[], dest=None, use_select_history=False, use_edge_flip_from_face=False)¶
+Duplicate Geometry.
+Utility operator to duplicate geometry,
+optionally into a destination mesh.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+dest (bmesh.types.BMesh | None) – Destination bmesh, if None will use current one.
+use_select_history (bool) – Preserve the selection history in the duplicated geometry.
+use_edge_flip_from_face (bool) – Copy edge flip state from connected faces.
+Returns:
+geom_orig:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+geom:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+vert_map:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+edge_map:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+face_map:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+boundary_map:
+Boundary edges from the split geometry that maps edges from the original geometry
+to the destination edges.
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+isovert_map:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.split(bm, geom=[], dest=None, use_only_faces=False)¶
+Split Off Geometry.
+Disconnect geometry from adjacent edges and faces,
+optionally into a destination mesh.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+dest (bmesh.types.BMesh | None) – Destination bmesh, if None will use current one.
+use_only_faces (bool) – When enabled, don’t duplicate loose verts/edges.
+Returns:
+geom:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+boundary_map:
+Boundary edges from the split geometry that maps edges from the original geometry
+to the destination edges.
+When the source edges have been deleted, the destination edge will be used
+for both the key and the value.
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+isovert_map:
+type dict[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace, bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.spin(bm, geom=[], cent=(0.0, 0.0, 0.0), axis=(0.0, 0.0, 0.0), dvec=(0.0, 0.0, 0.0), angle=0, space=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), steps=0, use_merge=False, use_normal_flip=False, use_duplicate=False)¶
+Spin.
+Extrude or duplicate geometry a number of times,
+rotating and possibly translating after each step
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+cent (Sequence[float]) – Rotation center.
+axis (Sequence[float]) – Rotation axis.
+dvec (Sequence[float]) – Translation delta per step.
+angle (float) – Total rotation angle (radians).
+space (mathutils.Matrix) – Matrix to define the space (typically object matrix).
+steps (int) – Number of steps.
+use_merge (bool) – Merge first/last when the angle is a full revolution.
+use_normal_flip (bool) – Create faces with reversed direction.
+use_duplicate (bool) – Duplicate the geometry, otherwise extrude.
+Returns:
+geom_last:
+Result of last step.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.rotate_uvs(bm, faces=[], use_ccw=False)¶
+UV Rotation.
+Cycle the loop UVs
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+use_ccw (bool) – Rotate counter-clockwise if true, otherwise clockwise.
+bmesh.ops.reverse_uvs(bm, faces=[])¶
+UV Reverse.
+Reverse the UVs
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+bmesh.ops.rotate_colors(bm, faces=[], use_ccw=False, color_index=0)¶
+Color Rotation.
+Cycle the loop colors
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+use_ccw (bool) – Rotate counter-clockwise if true, otherwise clockwise.
+color_index (int) – Index into color attribute list.
+bmesh.ops.reverse_colors(bm, faces=[], color_index=0)¶
+Color Reverse
+Reverse the loop colors.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+color_index (int) – Index into color attribute list.
+bmesh.ops.split_edges(bm, edges=[], verts=[], use_verts=False)¶
+Edge Split.
+Disconnects faces along input edges.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+verts (list[bmesh.types.BMVert]) – Optional tag verts, use to have greater control of splits.
+use_verts (bool) – Use verts for splitting, else just find verts to split from edges.
+Returns:
+edges:
+The input edges and the new edges created by splitting them.
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.create_grid(bm, x_segments=0, y_segments=0, size=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create Grid.
+Creates a grid with a variable number of subdivisions
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+x_segments (int) – Number of x segments.
+y_segments (int) – Number of y segments.
+size (float) – Size of the grid.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_quadsphere(bm, segments=0, method='EVEN_AREA', radius=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create Quad Sphere.
+Creates a sphere from a subdivided cube, made up entirely of quads.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+segments (int) – Number of quads along each edge of the cube the sphere is made from.
+method (Literal['EVEN_AREA', 'EVEN_ANGLE']) – Mapping from the cube onto the sphere.
+radius (float) – Radius.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_uvsphere(bm, u_segments=0, v_segments=0, radius=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create UV Sphere.
+Creates a UV sphere with a variable number of subdivisions.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+u_segments (int) – Number of u segments.
+v_segments (int) – Number of v segments.
+radius (float) – Radius.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_icosphere(bm, subdivisions=0, radius=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create Ico-Sphere.
+Creates an ico-sphere with a variable number of subdivisions.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+subdivisions (int) – How many times to recursively subdivide the sphere.
+radius (float) – Radius.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_monkey(bm, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create Suzanne.
+Creates a monkey (standard blender primitive).
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_cone(bm, cap_ends=False, cap_tris=False, segments=0, radius1=0, radius2=0, depth=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create Cone.
+Creates a cone with variable radius at both ends
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+cap_ends (bool) – Whether or not to fill in the ends with faces.
+cap_tris (bool) – Fill ends with triangles instead of ngons.
+segments (int) – Number of vertices in the base circle.
+radius1 (float) – Radius of one end.
+radius2 (float) – Radius of the opposite end.
+depth (float) – Distance between ends.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_circle(bm, cap_ends=False, cap_tris=False, segments=0, radius=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Creates a Circle.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+cap_ends (bool) – Whether or not to fill in the circle with a face.
+cap_tris (bool) – Fill the circle with triangles instead of an n-gon.
+segments (int) – Number of vertices in the circle.
+radius (float) – Radius of the circle.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.create_cube(bm, size=0, matrix=((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)), calc_uvs=False)¶
+Create Cube
+Creates a cube.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+size (float) – Size of the cube.
+matrix (mathutils.Matrix) – Matrix to multiply the new geometry with.
+calc_uvs (bool) – Calculate default UVs.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.bevel(bm, geom=[], offset=0, offset_type='OFFSET', profile_type='SUPERELLIPSE', segments=0, profile=0, affect='VERTICES', clamp_overlap=False, material=0, loop_slide=False, mark_seam=False, mark_sharp=False, harden_normals=False, face_strength_mode='NONE', miter_outer='SHARP', miter_inner='SHARP', spread=0, custom_profile=None, vmesh_method='ADJ')¶
+Bevel.
+Bevels edges and vertices
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input edges and vertices.
+offset (float) – Amount to offset beveled edge.
+offset_type (Literal['OFFSET', 'WIDTH', 'DEPTH', 'PERCENT', 'ABSOLUTE']) – How to measure the offset.
+profile_type (Literal['SUPERELLIPSE', 'CUSTOM']) – The profile type to use for bevel.
+segments (int) – Number of segments in bevel.
+profile (float) – Profile shape, 0->1 (.5=>round).
+affect (Literal['VERTICES', 'EDGES']) – Whether to bevel vertices or edges.
+clamp_overlap (bool) – Do not allow beveled edges/vertices to overlap each other.
+material (int) – Material for bevel faces, -1 means get from adjacent faces.
+loop_slide (bool) – Prefer to slide along edges to having even widths.
+mark_seam (bool) – Extend edge data to allow seams to run across bevels.
+mark_sharp (bool) – Extend edge data to allow sharp edges to run across bevels.
+harden_normals (bool) – Harden normals.
+face_strength_mode (Literal['NONE', 'NEW', 'AFFECTED', 'ALL']) – Whether to set face strength, and which faces to set if so.
+miter_outer (Literal['SHARP', 'PATCH', 'ARC']) – Outer miter kind.
+miter_inner (Literal['SHARP', 'PATCH', 'ARC']) – Inner miter kind.
+spread (float) – Amount to spread the miter.
+custom_profile (bpy.types.bpy_struct | None) – CurveProfile, if None ignored
+vmesh_method (Literal['ADJ', 'CUTOFF']) – The method to use to create meshes at intersections.
+Returns:
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+edges:
+Output edges.
+type list[bmesh.types.BMEdge]
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+Return type:
+dict[str, Any]
+bmesh.ops.beautify_fill(bm, faces=[], edges=[], use_restrict_tag=False, method='AREA')¶
+Beautify Fill.
+Rotate edges to create more evenly spaced triangles.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+edges (list[bmesh.types.BMEdge]) – Edges that can be flipped.
+use_restrict_tag (bool) – Restrict edge rotation to mixed tagged vertices.
+method (Literal['AREA', 'ANGLE']) – Method to define what is beautiful.
+Returns:
+geom:
+New flipped faces and edges.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.triangle_fill(bm, use_beauty=False, use_dissolve=False, edges=[], normal=(0.0, 0.0, 0.0))¶
+Triangle Fill.
+Fill edges with triangles
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+use_beauty (bool) – Use best triangulation division.
+use_dissolve (bool) – Dissolve resulting faces.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+normal (Sequence[float]) – Optionally pass the fill normal to use.
+Returns:
+geom:
+New faces and edges.
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.solidify(bm, geom=[], thickness=0)¶
+Solidify.
+Turns a mesh into a shell with thickness
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+thickness (float) – Thickness of the solidified shell.
+Returns:
+geom:
+Output geometry (new shell faces, edges, and vertices).
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.inset_individual(bm, faces=[], thickness=0, depth=0, use_even_offset=False, use_interpolate=False, use_relative_offset=False)¶
+Face Inset (Individual).
+Insets individual faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+thickness (float) – Inset distance from the boundary.
+depth (float) – Distance to raise or lower the inset face along its normal.
+use_even_offset (bool) – Scale the offset to give more even thickness.
+use_interpolate (bool) – Blend face data across the inset.
+use_relative_offset (bool) – Scale the offset by surrounding geometry.
+Returns:
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.inset_region(bm, faces=[], faces_exclude=[], use_boundary=False, use_even_offset=False, use_interpolate=False, use_relative_offset=False, use_edge_rail=False, thickness=0, depth=0, use_outset=False)¶
+Face Inset (Regions).
+Inset or outset face regions.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+faces_exclude (list[bmesh.types.BMFace]) – Input faces to explicitly exclude from inset.
+use_boundary (bool) – Inset face boundaries.
+use_even_offset (bool) – Scale the offset to give more even thickness.
+use_interpolate (bool) – Blend face data across the inset.
+use_relative_offset (bool) – Scale the offset by surrounding geometry.
+use_edge_rail (bool) – Inset the region along existing edges.
+thickness (float) – Inset distance from the boundary.
+depth (float) – Distance to raise or lower the inset face along its normal.
+use_outset (bool) – Outset rather than inset.
+Returns:
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.offset_edgeloops(bm, edges=[], use_cap_endpoint=False)¶
+Edge-loop Offset.
+Creates edge loops based on simple edge-outset method.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+edges (list[bmesh.types.BMEdge]) – Input edges.
+use_cap_endpoint (bool) – Extend loop around end-points.
+Returns:
+edges:
+Output edges.
+type list[bmesh.types.BMEdge]
+Return type:
+dict[str, Any]
+bmesh.ops.wireframe(bm, faces=[], thickness=0, offset=0, use_replace=False, use_boundary=False, use_even_offset=False, use_crease=False, crease_weight=0, use_relative_offset=False, material_offset=0)¶
+Wire Frame.
+Makes a wire-frame copy of faces.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+thickness (float) – Wire thickness.
+offset (float) – Offset the thickness from the center.
+use_replace (bool) – Remove original geometry.
+use_boundary (bool) – Inset face boundaries.
+use_even_offset (bool) – Scale the offset to give more even thickness.
+use_crease (bool) – Crease hub edges for improved subdivision surface.
+crease_weight (float) – The mean crease weight for resulting edges.
+use_relative_offset (bool) – Scale the offset by surrounding geometry.
+material_offset (int) – Offset material index of generated faces.
+Returns:
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.poke(bm, faces=[], offset=0, center_mode='MEAN_WEIGHTED', use_relative_offset=False)¶
+Pokes a face.
+Splits a face into a triangle fan.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+faces (list[bmesh.types.BMFace]) – Input faces.
+offset (float) – Center vertex offset along normal.
+center_mode (Literal['MEAN_WEIGHTED', 'MEAN', 'BOUNDS']) – Calculation mode for center vertex.
+use_relative_offset (bool) – Apply offset.
+Returns:
+verts:
+Output verts.
+type list[bmesh.types.BMVert]
+faces:
+Output faces.
+type list[bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.convex_hull(bm, input=[], use_existing_faces=False)¶
+Convex Hull
+Builds a convex hull from the vertices in input.
+If use_existing_faces is true, the hull will not output triangles
+that are covered by a pre-existing face.
+All hull vertices, faces, and edges are added to geom.out. Any
+input elements that end up inside the hull (i.e. are not used by an
+output face) are added to the geom_interior.out slot. The
+geom_unused.out slot will contain all interior geometry that is
+completely unused. Lastly, geom_holes.out contains edges and faces
+that were in the input and are part of the hull.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+input (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+use_existing_faces (bool) – Skip hull triangles that are covered by a pre-existing face.
+Returns:
+geom:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+geom_interior:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+geom_unused:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+geom_holes:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+bmesh.ops.space_edge_loops_evenly(bm, geom=[], interpolation='CUBIC', factor=0, lock_x=False, lock_y=False, lock_z=False)¶
+Space Evenly.
+Space the vertices in a regular distribution on the loop.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+geom (list[bmesh.types.BMEdge]) – Input geometry.
+interpolation (Literal['CUBIC', 'LINEAR']) – Method used for interpolation.
+factor (float) – Influence factor: spans from 0.0 to 1.0.
+lock_x (bool) – Lock X-axis editing.
+lock_y (bool) – Lock Y-axis editing.
+lock_z (bool) – Lock Z-axis editing.
+bmesh.ops.symmetrize(bm, input=[], direction='-X', dist=0, use_shapekey=False)¶
+Symmetrize.
+Makes the mesh elements in the input slot symmetrical. Unlike
+normal mirroring, it only copies in one direction, as specified by
+the direction slot. The edges and faces that cross the plane of
+symmetry are split as needed to enforce symmetry.
+All new vertices, edges, and faces are added to the geom.out slot.
+Parameters:
+bm (bmesh.types.BMesh) – The bmesh to operate on.
+input (list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]) – Input geometry.
+direction (Literal['-X', '-Y', '-Z', 'X', 'Y', 'Z']) – Axis to use.
+dist (float) – Minimum distance.
+use_shapekey (bool) – Transform shape keys too.
+Returns:
+geom:
+type list[bmesh.types.BMVert | bmesh.types.BMEdge | bmesh.types.BMFace]
+Return type:
+dict[str, Any]
+Next
+BMesh Types (bmesh.types)
+Previous
+BMesh Module (bmesh)
+Copyright © Blender Authors
+Made with
+Furo
+Report issue
+on this page
+On this page
+BMesh Operators (bmesh.ops)
+Operator Example
+smooth_vert()
+smooth_laplacian_vert()
+recalc_face_normals()
+relax_edge_loops()
+planar_faces()
+region_extend()
+rotate_edges()
+reverse_faces()
+flip_quad_tessellation()
+bisect_edges()
+mirror()
+find_doubles()
+remove_doubles()
+circularize()
+flatten()
+collapse()
+pointmerge_facedata()
+average_vert_facedata()
+pointmerge()
+collapse_uvs()
+weld_verts()
+create_vert()
+curve_edge_loops_between_selected()
+join_triangles()
+contextual_create()
+bridge_loops()
+grid_fill()
+holes_fill()
+face_attribute_fill()
+edgeloop_fill()
+edgenet_fill()
+edgenet_prepare()
+rotate()
+translate()
+scale()
+fit_edge_loops_to_annotation()
+transform()
+object_load_bmesh()
+bmesh_to_mesh()
+mesh_to_bmesh()
+extrude_discrete_faces()
+extrude_edge_only()
+extrude_vert_indiv()
+connect_verts()
+connect_verts_concave()
+connect_verts_nonplanar()
+connect_vert_pair()
+extrude_face_region()
+dissolve_verts()
+dissolve_edges()
+dissolve_faces()
+dissolve_limit()
+dissolve_degenerate()
+triangulate()
+unsubdivide()
+subdivide_edges()
+subdivide_edgering()
+bisect_plane()
+delete()
+duplicate()
+split()
+spin()
+rotate_uvs()
+reverse_uvs()
+rotate_colors()
+reverse_colors()
+split_edges()
+create_grid()
+create_quadsphere()
+create_uvsphere()
+create_icosphere()
+create_monkey()
+create_cone()
+create_circle()
+create_cube()
+bevel()
+beautify_fill()
+triangle_fill()
+solidify()
+inset_individual()
+inset_region()
+offset_edgeloops()
+wireframe()
+poke()
+convex_hull()
+space_edge_loops_evenly()
+symmetrize()

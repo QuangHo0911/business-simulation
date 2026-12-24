@@ -1,0 +1,1041 @@
+Source-URL: https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/schema/ifcsharedbldgelements/lexical/ifcwall.htm
+Fetched: 2026-12-24T10:33:20+00:00
+
+﻿
+IfcWall
+Natural language names
+Wand
+Wall
+Mur
+Change log
+Item
+SPF
+XML
+Change
+Description
+4.0.0.0
+IfcWall
+OwnerHistory
+MODIFIED
+Instantiation changed to OPTIONAL.
+PredefinedType
+ADDED
+Semantic definitions at the entity
+Entity definition
+The wall represents a vertical construction that bounds or subdivides spaces. Wall are usually vertical, or nearly vertical, planar elements, often designed to bear structural loads. A wall is however not required to be load bearing.
+NOTE Definition according to ISO 6707-1: vertical construction usually in masonry or in concrete which bounds or subdivides a construction works and fulfils a load bearing or retaining function.
+NOTE There is a representation of walls for structural analysis provided by a proper subtype of IfcStructuralMember being part of the IfcStructuralAnalysisModel.
+NOTE An arbitrary planar element to which this semantic information is not applicable (is not predominantly vertical), shall be modeled as IfcPlate.
+There are two main representations for for wall occurrences:
+IfcWall with IfcMaterialLayerSetUsage is used for all occurrences of walls, that have a non-changing thickness along the wall path and where the thickness parameter can be fully described by a material layer set. These walls are always represented geometrically by an 'Axis' and a 'SweptSolid' shape representation (or by a 'Clipping' geometry based on 'SweptSolid'), if a 3D geometric representation is assigned.
+NOTE The entity IfcWallStandardCase has been deprecated, IfcWall with IfcMaterialLayerSetUsage is used instead.
+IfcWall without IfcMaterialLayerSetUsage is used for all other occurrences of wall, particularly for walls with changing thickness along the wall path (e.g. polygonal walls), or walls with a non-rectangular cross sections (e.g. L-shaped retaining walls), and walls having an extrusion axis that is unequal to the global Z axis of the project (i.e. non-vertical walls), or walls having only 'Brep', or 'SurfaceModel' geometry, or if a more parametric representation is not intended.
+NOTE The entity IfcWallbElementedCase has been deprecated, IfcWall> with IfcRelAggregates is used to describe occurrences of wall which are aggregated from subordinate elements, such as wall panels.
+HISTORY New entity in IFC1.0
+Attribute definitions
+#
+Attribute
+Type
+Cardinality
+Description
+G
+9
+PredefinedType
+IfcWallTypeEnum
+?
+Predefined generic type for a wall that is specified in an enumeration. There may be a property set given specifically for the predefined types.
+NOTE The PredefinedType shall only be used, if no IfcWallType is assigned, providing its own IfcWallType.PredefinedType.
+IFC4 CHANGE The attribute has been added at the end of the entity definition.
+X
+Formal Propositions
+Rule
+Description
+CorrectPredefinedType
+Either the PredefinedType attribute is unset (e.g. because an IfcWallType is associated), or the inherited attribute ObjectType shall be provided, if the PredefinedType is set to USERDEFINED.
+CorrectTypeAssigned
+Either there is no wall type object associated, i.e. the IsTypedBy inverse relationship is not provided, or the associated type object has to be of type IfcWallType.
+Inherited definitions from supertypes
+Entity inheritance
+Attribute inheritance
+#
+Attribute
+Type
+Cardinality
+Description
+G
+IfcRoot
+1
+GlobalId
+IfcGloballyUniqueId
+Assignment of a globally unique identifier within the entire software world.
+X
+2
+OwnerHistory
+IfcOwnerHistory
+?
+Assignment of the information about the current ownership of that object, including owning actor, application, local identification and information captured about the recent changes of the object,
+NOTE only the last modification in stored - either as addition, deletion or modification.
+IFC4 CHANGE The attribute has been changed to be OPTIONAL.
+X
+3
+Name
+IfcLabel
+?
+Optional name for use by the participating software systems or users. For some subtypes of IfcRoot the insertion of the Name attribute may be required. This would be enforced by a where rule.
+X
+4
+Description
+IfcText
+?
+Optional description, provided for exchanging informative comments.
+X
+IfcObjectDefinition
+HasAssignments
+IfcRelAssigns
+@RelatedObjects
+S[0:?]
+Reference to the relationship objects, that assign (by an association relationship) other subtypes of IfcObject to this object instance. Examples are the association to products, processes, controls, resources or groups.
+X
+Nests
+IfcRelNests
+@RelatedObjects
+S[0:1]
+References to the decomposition relationship being a nesting. It determines that this object definition is a part within an ordered whole/part decomposition relationship. An object occurrence or type can only be part of a single decomposition (to allow hierarchical strutures only).
+IFC4 CHANGE The inverse attribute datatype has been added and separated from Decomposes defined at IfcObjectDefinition.
+X
+IsNestedBy
+IfcRelNests
+@RelatingObject
+S[0:?]
+References to the decomposition relationship being a nesting. It determines that this object definition is the whole within an ordered whole/part decomposition relationship. An object or object type can be nested by several other objects (occurrences or types).
+IFC4 CHANGE The inverse attribute datatype has been added and separated from IsDecomposedBy defined at IfcObjectDefinition.
+X
+HasContext
+IfcRelDeclares
+@RelatedDefinitions
+S[0:1]
+References to the context providing context information such as project unit or representation context. It should only be asserted for the uppermost non-spatial object.
+IFC4 CHANGE The inverse attribute datatype has been added.
+X
+IsDecomposedBy
+IfcRelAggregates
+@RelatingObject
+S[0:?]
+References to the decomposition relationship being an aggregation. It determines that this object definition is whole within an unordered whole/part decomposition relationship. An object definitions can be aggregated by several other objects (occurrences or parts).
+IFC4 CHANGE The inverse attribute datatype has been changed from the supertype IfcRelDecomposes to subtype IfcRelAggregates.
+X
+Decomposes
+IfcRelAggregates
+@RelatedObjects
+S[0:1]
+References to the decomposition relationship being an aggregation. It determines that this object definition is a part within an unordered whole/part decomposition relationship. An object definitions can only be part of a single decomposition (to allow hierarchical strutures only).
+IFC4 CHANGE The inverse attribute datatype has been changed from the supertype IfcRelDecomposes to subtype IfcRelAggregates.
+X
+HasAssociations
+IfcRelAssociates
+@RelatedObjects
+S[0:?]
+Reference to the relationship objects, that associates external references or other resource definitions to the object.. Examples are the association to library, documentation or classification.
+X
+IfcObject
+5
+ObjectType
+IfcLabel
+?
+The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to USERDEFINED.
+X
+IsDeclaredBy
+IfcRelDefinesByObject
+@RelatedObjects
+S[0:1]
+Link to the relationship object pointing to the declaring object that provides the object definitions for this object occurrence. The declaring object has to be part of an object type decomposition. The associated IfcObject, or its subtypes, contains the specific information (as part of a type, or style, definition), that is common to all reflected instances of the declaring IfcObject, or its subtypes.
+IFC4 CHANGE New inverse relationship, change made with upward compatibility for file based exchange.
+X
+Declares
+IfcRelDefinesByObject
+@RelatingObject
+S[0:?]
+Link to the relationship object pointing to the reflected object(s) that receives the object definitions. The reflected object has to be part of an object occurrence decomposition. The associated IfcObject, or its subtypes, provides the specific information (as part of a type, or style, definition), that is common to all reflected instances of the declaring IfcObject, or its subtypes.
+IFC4 CHANGE New inverse relationship, change made with upward compatibility for file based exchange.
+X
+IsTypedBy
+IfcRelDefinesByType
+@RelatedObjects
+S[0:1]
+Set of relationships to the object type that provides the type definitions for this object occurrence. The then associated IfcTypeObject, or its subtypes, contains the specific information (or type, or style), that is common to all instances of IfcObject, or its subtypes, referring to the same type.
+IFC4 CHANGE New inverse relationship, the link to IfcRelDefinesByType had previously be included in the inverse relationship IfcRelDefines. Change made with upward compatibility for file based exchange.
+X
+IsDefinedBy
+IfcRelDefinesByProperties
+@RelatedObjects
+S[0:?]
+Set of relationships to property set definitions attached to this object. Those statically or dynamically defined properties contain alphanumeric information content that further defines the object.
+IFC4 CHANGE The data type has been changed from IfcRelDefines to IfcRelDefinesByProperties with upward compatibility for file based exchange.
+X
+IfcProduct
+6
+ObjectPlacement
+IfcObjectPlacement
+?
+Placement of the product in space, the placement can either be absolute (relative to the world coordinate system), relative (relative to the object placement of another product), or constraint (e.g. relative to grid axes). It is determined by the various subtypes of IfcObjectPlacement, which includes the axis placement information to determine the transformation for the object coordinate system.
+X
+7
+Representation
+IfcProductRepresentation
+?
+Reference to the representations of the product, being either a representation (IfcProductRepresentation) or as a special case a shape representations (IfcProductDefinitionShape). The product definition shape provides for multiple geometric representations of the shape property of the object within the same object coordinate system, defined by the object placement.
+X
+ReferencedBy
+IfcRelAssignsToProduct
+@RelatingProduct
+S[0:?]
+Reference to the IfcRelAssignsToProduct relationship, by which other products, processes, controls, resources or actors (as subtypes of IfcObjectDefinition) can be related to this product.
+X
+IfcElement
+8
+Tag
+IfcIdentifier
+?
+The tag (or label) identifier at the particular instance of a product, e.g. the serial number, or the position number. It is the identifier at the occurrence level.
+X
+FillsVoids
+IfcRelFillsElement
+@RelatedBuildingElement
+S[0:1]
+Reference to the IfcRelFillsElement Relationship that puts the element as a filling into the opening created within another element.
+X
+ConnectedTo
+IfcRelConnectsElements
+@RelatingElement
+S[0:?]
+Reference to the element connection relationship. The relationship then refers to the other element to which this element is connected to.
+X
+IsInterferedByElements
+IfcRelInterferesElements
+@RelatedElement
+S[0:?]
+Reference to the interference relationship to indicate the element that is interfered. The relationship, if provided, indicates that this element has an interference with one or many other elements.
+NOTE There is no indication of precedence between IsInterferedByElements and InterferesElements.
+IFC4 CHANGE New inverse relationship.
+X
+InterferesElements
+IfcRelInterferesElements
+@RelatingElement
+S[0:?]
+Reference to the interference relationship to indicate the element that interferes. The relationship, if provided, indicates that this element has an interference with one or many other elements.
+NOTE There is no indication of precedence between IsInterferedByElements and InterferesElements.
+IFC4 CHANGE New inverse relationship.
+X
+HasProjections
+IfcRelProjectsElement
+@RelatingElement
+S[0:?]
+Projection relationship that adds a feature (using a Boolean union) to the IfcBuildingElement.
+X
+ReferencedInStructures
+IfcRelReferencedInSpatialStructure
+@RelatedElements
+S[0:?]
+Reference relationship to the spatial structure element, to which the element is additionally associated. This relationship may not be hierarchical, an element may be referenced by zero, one or many spatial structure elements.
+IFC2x3 CHANGE The inverse attribute has been added with upward compatibility for file based exchange.
+X
+HasOpenings
+IfcRelVoidsElement
+@RelatingBuildingElement
+S[0:?]
+Reference to the IfcRelVoidsElement relationship that creates an opening in an element. An element can incorporate zero-to-many openings. For each opening, that voids the element, a new relationship IfcRelVoidsElement is generated.
+X
+IsConnectionRealization
+IfcRelConnectsWithRealizingElements
+@RealizingElements
+S[0:?]
+Reference to the connection relationship with realizing element. The relationship, if provided, assigns this element as the realizing element to the connection, which provides the physical manifestation of the connection relationship.
+X
+ProvidesBoundaries
+IfcRelSpaceBoundary
+@RelatedBuildingElement
+S[0:?]
+Reference to space boundaries by virtue of the objectified relationship IfcRelSpaceBoundary. It defines the concept of an element bounding spaces.
+X
+ConnectedFrom
+IfcRelConnectsElements
+@RelatedElement
+S[0:?]
+Reference to the element connection relationship. The relationship then refers to the other element that is connected to this element.
+X
+ContainedInStructure
+IfcRelContainedInSpatialStructure
+@RelatedElements
+S[0:1]
+Containment relationship to the spatial structure element, to which the element is primarily associated. This containment relationship has to be hierachical, i.e. an element may only be assigned directly to zero or one spatial structure.
+X
+HasCoverings
+IfcRelCoversBldgElements
+@RelatingBuildingElement
+S[0:?]
+Reference to IfcCovering by virtue of the objectified relationship IfcRelCoversBldgElement. It defines the concept of an element having coverings associated.
+X
+IfcBuildingElement
+IfcWall
+9
+PredefinedType
+IfcWallTypeEnum
+?
+Predefined generic type for a wall that is specified in an enumeration. There may be a property set given specifically for the predefined types.
+NOTE The PredefinedType shall only be used, if no IfcWallType is assigned, providing its own IfcWallType.PredefinedType.
+IFC4 CHANGE The attribute has been added at the end of the entity definition.
+X
+Definitions applying to General Usage
+Instance diagram
+Concept usage
+Object Typing
+The Object Typing concept template applies to this entity as shown in Table 175.
+HasType
+RelatingType
+IfcWallType
+Table 175 — IfcWall Object Typing
+Property Sets for Objects
+The Property Sets for Objects concept template applies to this entity as shown in Table 176.
+PsetName
+Properties
+Pset_WallCommon
+Template
+PropertyName
+Value
+Reference
+Single Value
+Reference
+IfcIdentifier
+Single Value
+AcousticRating
+IfcLabel
+Single Value
+FireRating
+IfcLabel
+Single Value
+Combustible
+IfcBoolean
+Single Value
+SurfaceSpreadOfFlame
+IfcLabel
+Single Value
+ThermalTransmittance
+IfcThermalTransmittanceMeasure
+Single Value
+IsExternal
+IfcBoolean
+Single Value
+ExtendToStructure
+IfcBoolean
+Single Value
+LoadBearing
+IfcBoolean
+Single Value
+Compartmentation
+IfcBoolean
+Enumerated Value
+Status
+IfcLabel
+Pset_ConcreteElementGeneral
+Template
+PropertyName
+Value
+Single Value
+ConstructionMethod
+IfcLabel
+Single Value
+StructuralClass
+IfcLabel
+Single Value
+StrengthClass
+IfcLabel
+Single Value
+ExposureClass
+IfcLabel
+Single Value
+ReinforcementVolumeRatio
+IfcMassDensityMeasure
+Single Value
+ReinforcementAreaRatio
+IfcAreaDensityMeasure
+Single Value
+DimensionalAccuracyClass
+IfcLabel
+Single Value
+ConstructionToleranceClass
+IfcLabel
+Single Value
+ConcreteCover
+IfcPositiveLengthMeasure
+Single Value
+ConcreteCoverAtMainBars
+IfcPositiveLengthMeasure
+Single Value
+ConcreteCoverAtLinks
+IfcPositiveLengthMeasure
+Single Value
+ReinforcementStrengthClass
+IfcLabel
+Pset_PrecastConcreteElementFabrication
+Template
+PropertyName
+Value
+Single Value
+TypeDesignator
+IfcLabel
+Single Value
+ProductionLotId
+IfcIdentifier
+Single Value
+SerialNumber
+IfcIdentifier
+Single Value
+PieceMark
+IfcLabel
+Single Value
+AsBuiltLocationNumber
+IfcLabel
+Single Value
+ActualProductionDate
+IfcDateTime
+Single Value
+ActualErectionDate
+IfcDateTime
+Pset_PrecastConcreteElementGeneral
+Template
+PropertyName
+Value
+Single Value
+TypeDesignator
+IfcLabel
+Single Value
+CornerChamfer
+IfcPositiveLengthMeasure
+Single Value
+ManufacturingToleranceClass
+IfcLabel
+Single Value
+FormStrippingStrength
+IfcPressureMeasure
+Single Value
+LiftingStrength
+IfcPressureMeasure
+Single Value
+ReleaseStrength
+IfcPressureMeasure
+Single Value
+MinimumAllowableSupportLength
+IfcPositiveLengthMeasure
+Single Value
+InitialTension
+IfcPressureMeasure
+Single Value
+TendonRelaxation
+IfcPositiveRatioMeasure
+Single Value
+TransportationStrength
+IfcPressureMeasure
+Single Value
+SupportDuringTransportDescription
+IfcText
+Single Value
+HollowCorePlugging
+IfcLabel
+Single Value
+CamberAtMidspan
+IfcRatioMeasure
+Single Value
+BatterAtStart
+IfcPlaneAngleMeasure
+Single Value
+BatterAtEnd
+IfcPlaneAngleMeasure
+Single Value
+Twisting
+IfcPlaneAngleMeasure
+Single Value
+Shortening
+IfcRatioMeasure
+Single Value
+PieceMark
+IfcLabel
+Single Value
+DesignLocationNumber
+IfcLabel
+Pset_ReinforcementBarPitchOfWall
+Template
+PropertyName
+Value
+Reference
+Single Value
+Description
+IfcText
+Single Value
+Reference
+IfcLabel
+Single Value
+VerticalBarPitch
+IfcPositiveLengthMeasure
+Single Value
+HorizontalBarPitch
+IfcPositiveLengthMeasure
+Single Value
+SpacingBarPitch
+IfcPositiveLengthMeasure
+Enumerated Value
+BarAllocationType
+IfcLabel
+Pset_EnvironmentalImpactIndicators
+Template
+PropertyName
+Value
+Reference
+Single Value
+Reference
+IfcIdentifier
+Single Value
+FunctionalUnitReference
+IfcLabel
+Single Value
+Unit
+IfcText
+Single Value
+ExpectedServiceLife
+IfcTimeMeasure
+Single Value
+TotalPrimaryEnergyConsumptionPerUnit
+IfcEnergyMeasure
+Single Value
+WaterConsumptionPerUnit
+IfcVolumeMeasure
+Single Value
+HazardousWastePerUnit
+IfcMassMeasure
+Single Value
+NonHazardousWastePerUnit
+IfcMassMeasure
+Single Value
+ClimateChangePerUnit
+IfcMassMeasure
+Single Value
+AtmosphericAcidificationPerUnit
+IfcMassMeasure
+Single Value
+RenewableEnergyConsumptionPerUnit
+IfcEnergyMeasure
+Single Value
+NonRenewableEnergyConsumptionPerUnit
+IfcEnergyMeasure
+Single Value
+ResourceDepletionPerUnit
+IfcMassMeasure
+Single Value
+InertWastePerUnit
+IfcMassMeasure
+Single Value
+RadioactiveWastePerUnit
+IfcMassMeasure
+Single Value
+StratosphericOzoneLayerDestructionPerUnit
+IfcMassMeasure
+Single Value
+PhotochemicalOzoneFormationPerUnit
+IfcMassMeasure
+Single Value
+EutrophicationPerUnit
+IfcMassMeasure
+Enumerated Value
+LifeCyclePhase
+IfcLabel
+Pset_EnvironmentalImpactValues
+Template
+PropertyName
+Value
+Single Value
+TotalPrimaryEnergyConsumption
+IfcEnergyMeasure
+Single Value
+WaterConsumption
+IfcVolumeMeasure
+Single Value
+HazardousWaste
+IfcMassMeasure
+Single Value
+NonHazardousWaste
+IfcMassMeasure
+Single Value
+ClimateChange
+IfcMassMeasure
+Single Value
+AtmosphericAcidification
+IfcMassMeasure
+Single Value
+RenewableEnergyConsumption
+IfcEnergyMeasure
+Single Value
+NonRenewableEnergyConsumption
+IfcEnergyMeasure
+Single Value
+ResourceDepletion
+IfcMassMeasure
+Single Value
+InertWaste
+IfcMassMeasure
+Single Value
+RadioactiveWaste
+IfcMassMeasure
+Single Value
+StratosphericOzoneLayerDestruction
+IfcMassMeasure
+Single Value
+PhotochemicalOzoneFormation
+IfcMassMeasure
+Single Value
+Eutrophication
+IfcMassMeasure
+Single Value
+LeadInTime
+IfcDuration
+Single Value
+Duration
+IfcDuration
+Single Value
+LeadOutTime
+Pset_Condition
+Template
+PropertyName
+Value
+Single Value
+AssessmentDate
+IfcDate
+Single Value
+AssessmentCondition
+IfcLabel
+Single Value
+AssessmentDescription
+IfcText
+Pset_ManufacturerOccurrence
+Template
+PropertyName
+Value
+Reference
+Single Value
+AcquisitionDate
+IfcDate
+Single Value
+BarCode
+IfcIdentifier
+Single Value
+SerialNumber
+IfcIdentifier
+Single Value
+BatchReference
+IfcIdentifier
+Enumerated Value
+AssemblyPlace
+IfcLabel
+Pset_ManufacturerTypeInformation
+Template
+PropertyName
+Value
+Reference
+Single Value
+GlobalTradeItemNumber
+IfcIdentifier
+Single Value
+ArticleNumber
+IfcIdentifier
+Single Value
+ModelReference
+IfcLabel
+Single Value
+ModelLabel
+IfcLabel
+Single Value
+Manufacturer
+IfcLabel
+Single Value
+ProductionYear
+IfcLabel
+Enumerated Value
+AssemblyPlace
+IfcLabel
+Pset_ServiceLife
+Template
+PropertyName
+Value
+Single Value
+MeanTimeBetweenFailure
+IfcDuration
+Bounded Value
+ServiceLifeDuration
+IfcDuration
+Pset_Warranty
+Template
+PropertyName
+Value
+Single Value
+WarrantyIdentifier
+IfcIdentifier
+Single Value
+WarrantyStartDate
+IfcDate
+Single Value
+WarrantyEndDate
+IfcDate
+Single Value
+IsExtendedWarranty
+IfcBoolean
+Single Value
+WarrantyPeriod
+IfcTimeMeasure
+Single Value
+WarrantyContent
+IfcText
+Single Value
+Exclusions
+IfcText
+Table 176 — IfcWall Property Sets for Objects
+Quantity Sets
+The Quantity Sets concept template applies to this entity as shown in Table 177.
+QsetName
+Quantities
+Qto_WallBaseQuantities
+Table 177 — IfcWall Quantity Sets
+Material Layer Set
+The Material Layer Set concept applies to this entity.
+The material information of the IfcWall is defined by
+IfcMaterialLayerSet, or as fallback by IfcMaterial, and it is attached either directly or at the IfcWallType. In this case, the material information does not allow to construct a shape by applying the layer definition to the axis representation, to enable this parametric definition, the IfcMaterialLayerSetUsage has to be used instead.
+Material Layer Set Usage
+The Material Layer Set Usage concept applies to this entity.
+The material of IfcWall can be defined by
+IfcMaterialLayerSetUsage and attached by
+IfcRelAssociatesMaterial.RelatingMaterial. It is
+accessible by the inverse HasAssociations relationship.
+Multi-layer walls can be represented by refering to several
+IfcMaterialLayer's within the IfcMaterialLayerSet
+that is referenced from the
+IfcMaterialLayerSetUsage.
+When assigning an
+IfcMaterialLayerSetUsage to IfcWall it shall imply that the
+IfcWallType should have a unique
+IfcMaterialLayerSet, that is referenced by IfcMaterialLayerSetUsage assigned to all
+occurrences of this IfcWallType.
+EXAMPLE Figure 277 illustrates assignment of IfcMaterialLayerSetUsage and IfcMaterialLayerSet to the wall type and the wall occurrence.
+Figure 277 — Wall Standard Object Typing
+Figure 278 illustrates material layer usage, where the following conventions shall be met:
+The reference coordinate system is the local coordinate system established by the ObjectPlacement of the IfcWallStandardCase.
+The reference axis is the axis defined by the IfcShapeRepresentation with RepresentationType='Axis' as one of the
+Representation.Representations of the IfcWallStandardCase.
+The IfcMaterialLayerSetUsage.OffsetFromReferenceLine is given as a distance from this axis.
+The IfcMaterialLayerSetUsage.OffsetFromReferenceLine is the distance parallel to the reference axis and always within the base
+(XY) plane of the reference coordinate system. A positve value of IfcMaterialLayerSetUsage.OffsetFromReferenceLine would
+then point into the positive y-axis of the reference coordinate system.
+The IfcMaterialLayerSetUsage.DirectionSense defines how the IfcMaterialLayer's are assigned to the reference axis. POSITIVE means in direction to the positive y-axis of the reference coordinate system.
+The Thickness of each IfcMaterialLayer is provided starting from the OffsetFromReferenceLine and in the direction given by DirectionSense. It is applied without any gap or overlap between two consecutive layers. The TotalThickness of the IfcMaterialLayerSet is the sum of all layer thicknesses.
+The IfcMaterialLayerSetUsage.LayerSetDirection is always AXIS2.
+Figure 278 — Wall material layers
+Path Connectivity
+The Path Connectivity concept template applies to this entity as shown in Table 178.
+Table 178 — IfcWall Path Connectivity
+Spatial Containment
+The Spatial Containment concept template applies to this entity as shown in Table 179.
+RelatingStructure
+Description
+IfcBuildingStorey
+Default spatial container
+IfcBuilding
+Spatial container for the element if it cannot be assigned to a building storey
+IfcSite
+Spatial container for the element in case that it is placed on site (outside of building)
+Table 179 — IfcWall Spatial Containment
+The IfcWall, as any subtype of IfcBuildingElement,
+may participate alternatively in one of the two different containment relationships:
+the Spatial Containment (defined here), or
+the Element Composition.
+Axis 2D Geometry
+The Axis 2D Geometry concept template applies to this entity as shown in Table 180.
+Identifier
+Type
+Items
+Description
+Axis
+Curve2D
+IfcBoundedCurve
+The wall axis of the wall.
+Table 180 — IfcWall Axis 2D Geometry
+The wall axis is represented by a two-dimensional open curve
+within a particular shape representation. The 'Axis' shape representation is only used to locate the
+material layer set along the axis, if the IfcMaterialLayerSetUsgae is applied to the IfcWall. In this case, the wall axis is used to
+apply the material layer set usage parameter to the wall geometry.
+Axis
+IfcPolyline having two Points, or
+IfcTrimmedCurve with BasisCurve of Type
+IfcLine for the 'SweptSolid' provided as
+IfcExtrudedAreaSolid. The axis curve lies on the x/y plane and is parallel to the x-axis of
+the object coordinate system.
+IfcTrimmedCurve with BasisCurve of Type
+IfcCircle for 'SweptSolid' provided as
+IfcExtrudedAreaSolid. The axis curve lies on the x/y plane
+of the object coordinate system, the tangent at the start is along
+the positive x-axis.
+EXAMPLE Figure 279 illustrates an axis representation for a straight wall. In case of a straight wall, the set of items shall
+include a single geometric representation item of type IfcPolyline or IfcTrimmedCurve with the BasisCurve being an IfcLine. The IfcPolyline or IfcTrimmedCurve shall be parallel (here in a special case co-linear) to the x-axis
+of the object coordinate system. The direction shall be identical to the direction of the x-axis.
+Figure 279 — Wall axis straight
+EXAMPLE Figure 280 illustrates an axis representation for a curved wall. In case of a curved wall, the set of items shall include
+a single geometric representation item of type IfcTrimmedCurve. The curve shall have a BasisCurve of type IfcCircle. The tangent of the IfcTrimmedCurve shall be parallel at start to the x-axis of the object coordinate system. The direction shall be identical to the direction of the x-axis.
+Figure 280 — Wall axis curved
+Surface Geometry
+The Surface Geometry concept applies to this entity.
+NOTE The 'Surface' can be used to define a
+surfacic model of the building (e.g. for analytical purposes, or
+for reduced Level of Detail representation).
+Body SweptSolid Geometry
+The Body SweptSolid Geometry concept applies to this entity.
+The following additional constraints apply to the 'SweptSolid'
+representation:
+Solid: IfcExtrudedAreaSolid is required,
+Profile: IfcArbitraryClosedProfileDef is
+required.
+Extrusion: All extrusion directions shall be
+supported.
+The following additional constraints apply to the 'SweptSolid'
+representation, when an IfcMaterialLayerSetUsage is assigned to the IfcSlab:
+Solid: IfcExtrudedAreaSolid is required,
+Profile: IfcArbitraryClosedProfileDef and
+IfcRectangleProfileDef shall be supported.
+Extrusion: The profile shall be extruded vertically,
+i.e., in the direction of the z-axis of the co-ordinate system of
+the referred spatial structure element. It might be further
+constraint to be in the direction of the global z-axis in
+implementers agreements. The extrusion axis shall be perpendicular
+to the swept profile, i.e. pointing into the direction of the
+z-axis of the Position of the IfcExtrudedAreaSolid.
+The profile of a wall is described in the ground view and extruded vertically. The profile (also identical with the foot print of the wall) is defined by the IfcArbitraryClosedProfileDef (excluding its subtypes). The profile is given with all wall connections already resolved.
+Figure 281 illustrates a body representation for a straight wall. In case of a straight wall, the two sides of the profile shall be parallel to the wall axis, that is, the wall has a single unchanged thickness.
+Figure 282 illustrates a body representation for a curved wall. In case of a curved wall, the two sides of the profile shall be parallel (with defined offset) to the wall axis, that is, the wall has a single unchanged thickness.
+Figure 281 — Wall body extrusion straight
+Figure 282 — Wall body extrusion curved
+Body Clipping Geometry
+The Body Clipping Geometry concept applies to this entity.
+The following additional constraints apply to the 'SweptSolid'
+representation, when an IfcMaterialLayerSetUsage is assigned to the IfcSlab:
+Solid: see standard geometric representation
+Profile: see standard geometric representation
+Extrusion: see standard geometric representation
+Boolean result: The IfcBooleanClippingResult
+shall be supported, allowing for Boolean differences between the
+swept solid (here IfcExtrudedAreaSolid) and one or several
+IfcHalfSpaceSolid (or subtypes).
+Figure 283 illustrates a clipping for a straight wall using an IfcPolygonalBoundedHalfSpace as SecondOperand in
+the IfcBooleanClippingResult.
+Figure 284 illustrates a clipping for a curved wall using an IfcHalfSpaceSolid as SecondOperand in the
+IfcBooleanClippingResult.
+Figure 283 — Wall body clipping straight
+Figure 284 — Wall body clipping curved
+mvdXML Specification
+<?xml version="1.0"?>
+<ConceptRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="492da205-54fd-429c-a458-2d7e655f9cbb" name="IfcWall" status="sample" applicableRootEntity="IfcWall">
+<Concepts>
+<Concept uuid="89ca039a-b7aa-418a-95b6-7b18ba7bef0e" name="Object Typing" status="sample" override="false">
+<Template ref="35a2e10e-20df-40f4-ab2f-dacf0a6744f4" />
+<TemplateRules operator="and">
+<TemplateRule Parameters="RelatingType[Type]='IfcWallType'" />
+</TemplateRules>
+</Concept>
+<Concept uuid="fb3c2aee-44b2-4b98-858f-cb1ae450a5ae" name="Property Sets for Objects" status="sample" override="false">
+<Template ref="f74255a6-0c0e-4f31-84ad-24981db62461" />
+<TemplateRules operator="and">
+<TemplateRule Parameters="PsetName[Value]='Pset_WallCommon'" />
+<TemplateRule Parameters="PsetName[Value]='Pset_ConcreteElementGeneral'" />
+<TemplateRule Parameters="PsetName[Value]='Pset_PrecastConcreteElementFabrication'" />
+<TemplateRule Parameters="PsetName[Value]='Pset_PrecastConcreteElementGeneral'" />
+<TemplateRule Parameters="PsetName[Value]='Pset_ReinforcementBarPitchOfWall'" />
+</TemplateRules>
+</Concept>
+<Concept uuid="c0ad16d6-626a-4af8-9603-387e7e3425b5" name="Quantity Sets" status="sample" override="false">
+<Template ref="6652398e-6579-4460-8cb4-26295acfacc7" />
+<TemplateRules operator="and">
+<TemplateRule Parameters="QsetName[Value]='Qto_WallBaseQuantities'" />
+</TemplateRules>
+</Concept>
+<Concept uuid="567e559f-88ef-4ba5-b8cb-daf06961dc4e" name="Material Layer Set" status="sample" override="false">
+<Template ref="dfb5b3a9-50e3-46e2-8518-1f03e7cfd886" />
+</Concept>
+<Concept uuid="4ccfc363-c343-4e26-83fb-696273d99e92" name="Material Layer Set Usage" status="sample" override="false">
+<Template ref="6d5fb86f-3f2d-49fb-9528-077855ddcc47" />
+</Concept>
+<Concept uuid="76f909b8-6759-471a-a0d3-e19eb4064f67" name="Path Connectivity" status="sample" override="false">
+<Template ref="50170395-87c6-492e-a6fc-9f5f840b114f" />
+<TemplateRules operator="and">
+<TemplateRule Description="Walls with equal or lower priority are connected at RelatedElement." Parameters="" />
+</TemplateRules>
+</Concept>
+<Concept uuid="8a09b250-51ad-4d26-8021-6d72f51480b7" name="Spatial Containment" status="sample" override="false">
+<Template ref="d9a3f822-0014-4bc2-8d94-9d9067759045" />
+<TemplateRules operator="and">
+<TemplateRule Description="Default spatial container" Parameters="RelatingStructure[Type]='IfcBuildingStorey'" />
+<TemplateRule Description="Spatial container for the element if it cannot be assigned to a building storey" Parameters="RelatingStructure[Type]='IfcBuilding'" />
+<TemplateRule Description="Spatial container for the element in case that it is placed on site (outside of building)" Parameters="RelatingStructure[Type]='IfcSite'" />
+</TemplateRules>
+</Concept>
+<Concept uuid="b7876df1-c6b6-429b-b766-16388660cf2f" name="Axis 2D Geometry" status="sample" override="false">
+<Template ref="782444e8-d681-475a-9034-a9e7f53c6d65" />
+<TemplateRules operator="and">
+<TemplateRule Description="The wall axis of the wall." Parameters="Identifier[Value]='Axis' AND Type[Value]='Curve2D' AND Items[Type]='IfcBoundedCurve'" />
+</TemplateRules>
+</Concept>
+<Concept uuid="bfefbc2a-92ab-4a62-a2e4-c3bab5e5767f" name="Surface Geometry" status="sample" override="false">
+<Template ref="2e99de70-fb73-478f-9bca-4fedfdeb4ea5" />
+</Concept>
+<Concept uuid="c0394013-f38b-499b-9849-73ae4fc4ff9d" name="Body SweptSolid Geometry" status="sample" override="false">
+<Template ref="cb7c18fa-cf83-4db1-be1b-c013ba4ed672" />
+</Concept>
+<Concept uuid="6b47340c-c8d7-4173-a550-ad63955f4858" name="Body Clipping Geometry" status="sample" override="false">
+<Template ref="2cdbc2f5-9b0c-43ea-9d2a-9d72d0147e00" />
+</Concept>
+</Concepts>
+</ConceptRoot>
+Concept inheritance
+#
+Concept
+Template
+Model View
+IfcRoot
+Identity
+Software Identity
+General Usage
+Revision Control
+Revision Control
+General Usage
+IfcObjectDefinition
+Classification Association
+Classification
+General Usage
+IfcObject
+Object User Identity
+Object User Identity
+General Usage
+Object Predefined Type
+Object Predefined Type
+General Usage
+Property Sets with Override
+Property Sets with Override
+General Usage
+IfcProduct
+Product Placement
+Product Placement
+General Usage
+Product Geometric Representation
+Product Geometric Representation
+General Usage
+IfcElement
+Product Local Placement
+Product Local Placement
+General Usage
+CoG Geometry
+CoG Geometry
+General Usage
+Box Geometry
+Box Geometry
+General Usage
+FootPrint Geometry
+FootPrint Geometry
+General Usage
+Body SurfaceOrSolidModel Geometry
+Body SurfaceOrSolidModel Geometry
+General Usage
+Body SurfaceModel Geometry
+Body SurfaceModel Geometry
+General Usage
+Body Tessellation Geometry
+Body Tessellation Geometry
+General Usage
+Body Brep Geometry
+Body Brep Geometry
+General Usage
+Body AdvancedBrep Geometry
+Body AdvancedBrep Geometry
+General Usage
+Body CSG Geometry
+Body CSG Geometry
+General Usage
+Mapped Geometry
+Mapped Geometry
+General Usage
+Element Voiding
+Element Voiding
+General Usage
+Element Projecting
+Element Projecting
+General Usage
+IfcBuildingElement
+Product Assignment
+Product Assignment
+General Usage
+Surface 3D Geometry
+Surface 3D Geometry
+General Usage
+IfcWall
+Object Typing
+Object Typing
+General Usage
+Property Sets for Objects
+Property Sets for Objects
+General Usage
+Quantity Sets
+Quantity Sets
+General Usage
+Material Layer Set
+Material Layer Set
+General Usage
+Material Layer Set Usage
+Material Layer Set Usage
+General Usage
+Path Connectivity
+Path Connectivity
+General Usage
+Spatial Containment
+Spatial Containment
+General Usage
+Axis 2D Geometry
+Axis 2D Geometry
+General Usage
+Surface Geometry
+Surface Geometry
+General Usage
+Body SweptSolid Geometry
+Body SweptSolid Geometry
+General Usage
+Body Clipping Geometry
+Body Clipping Geometry
+General Usage
+Examples
+Wall standard case
+Wall elemented case
+Wall with opening and window
+Formal representations
+XML Specification
+<xs:element name="IfcWall" type="ifc:IfcWall" substitutionGroup="ifc:IfcBuildingElement" nillable="true"/>
+<xs:complexType name="IfcWall">
+<xs:complexContent>
+<xs:extension base="ifc:IfcBuildingElement">
+<xs:attribute name="PredefinedType" type="ifc:IfcWallTypeEnum" use="optional"/>
+</xs:extension>
+</xs:complexContent>
+</xs:complexType>
+EXPRESS Specification
+ENTITY IfcWall
+SUPERTYPE OF(ONEOF(IfcWallElementedCase, IfcWallStandardCase))
+SUBTYPE OF (IfcBuildingElement);
+PredefinedType : OPTIONAL IfcWallTypeEnum;
+WHERE
+CorrectPredefinedType : NOT(EXISTS(PredefinedType)) OR
+(PredefinedType <> IfcWallTypeEnum.USERDEFINED) OR
+((PredefinedType = IfcWallTypeEnum.USERDEFINED) AND EXISTS (SELF\IfcObject.ObjectType));
+CorrectTypeAssigned : (SIZEOF(IsTypedBy) = 0) OR
+('IFCSHAREDBLDGELEMENTS.IfcWallType' IN TYPEOF(SELF\IfcObject.IsTypedBy[1].RelatingType));
+END_ENTITY;
+EXPRESS-G diagram
+Link to this page

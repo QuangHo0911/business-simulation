@@ -22,6 +22,7 @@ import {
   Users,
   Wifi,
 } from 'lucide-react';
+import { BuildingViewer3D } from './components/BuildingViewer3D';
 import {
   CafeScene3D,
   type CameraAngle,
@@ -49,6 +50,7 @@ import type {
 } from './types/simulation';
 
 export function App() {
+  const [workspaceMode, setWorkspaceMode] = useState<'simulation' | 'building3d'>('simulation');
   const [config, setConfig] = useState<SpaceConfig>(DEFAULT_CONFIG);
   const [timeMode, setTimeMode] = useState<TimeMode>('peak');
   const [scenario, setScenario] = useState<RecoveryScenario>('normal');
@@ -189,7 +191,8 @@ export function App() {
           </div>
         </div>
 
-        {/* Borderless Typographic KPI Strip */}
+        {/* Borderless Typographic KPI Strip (CafeTwin simulation mode only) */}
+        {workspaceMode === 'simulation' && (
         <div className="hidden items-center gap-5 xl:flex">
           <div className="flex flex-col">
             <span className="text-[10px] font-medium text-zinc-500">
@@ -222,50 +225,83 @@ export function App() {
             </span>
           </div>
         </div>
+        )}
 
-        {/* Right Controls: Time Mode Segmented Control + Right Drawer Toggle */}
+        {/* Right Controls: Workspace Mode Switcher + Time Mode + Right Drawer Toggle */}
         <div className="flex items-center gap-2">
           <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100 p-0.5">
             <button
               type="button"
-              onClick={() => handleTimeModeChange('offpeak')}
+              onClick={() => setWorkspaceMode('simulation')}
               className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
-                timeMode === 'offpeak'
+                workspaceMode === 'simulation'
                   ? 'bg-zinc-950 text-white'
                   : 'text-zinc-600 hover:text-zinc-950'
               }`}
             >
-              Giờ thường
+              CafeTwin 3D
             </button>
             <button
               type="button"
-              onClick={() => handleTimeModeChange('peak')}
+              onClick={() => setWorkspaceMode('building3d')}
               className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
-                timeMode === 'peak'
+                workspaceMode === 'building3d'
                   ? 'bg-[#b83f0a] text-white'
                   : 'text-zinc-600 hover:text-zinc-950'
               }`}
             >
-              Giờ cao điểm
+              Khảo sát Nhà 3D
             </button>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setRightOpen((v) => !v)}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-zinc-200 bg-white text-zinc-700 hover:border-zinc-900"
-            title={rightOpen ? 'Ẩn bảng phân tích' : 'Mở bảng phân tích'}
-          >
-            {rightOpen ? (
-              <PanelRightClose className="h-4 w-4" />
-            ) : (
-              <PanelRightOpen className="h-4 w-4" />
-            )}
-          </button>
+          {workspaceMode === 'simulation' && (
+            <>
+              <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100 p-0.5">
+                <button
+                  type="button"
+                  onClick={() => handleTimeModeChange('offpeak')}
+                  className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
+                    timeMode === 'offpeak'
+                      ? 'bg-zinc-950 text-white'
+                      : 'text-zinc-600 hover:text-zinc-950'
+                  }`}
+                >
+                  Giờ thường
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleTimeModeChange('peak')}
+                  className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${
+                    timeMode === 'peak'
+                      ? 'bg-[#b83f0a] text-white'
+                      : 'text-zinc-600 hover:text-zinc-950'
+                  }`}
+                >
+                  Giờ cao điểm
+                </button>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setRightOpen((v) => !v)}
+                className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-zinc-200 bg-white text-zinc-700 hover:border-zinc-900"
+                title={rightOpen ? 'Ẩn bảng phân tích' : 'Mở bảng phân tích'}
+              >
+                {rightOpen ? (
+                  <PanelRightClose className="h-4 w-4" />
+                ) : (
+                  <PanelRightOpen className="h-4 w-4" />
+                )}
+              </button>
+            </>
+          )}
         </div>
       </header>
 
       {/* Main 3-Column Studio Workspace */}
+      {workspaceMode === 'building3d' ? (
+        <BuildingViewer3D />
+      ) : (
       <div className="flex min-h-0 flex-1 overflow-hidden">
         {/* Left Input Panel */}
         {leftOpen && (
@@ -640,6 +676,7 @@ export function App() {
           </div>
         )}
       </div>
+      )}
     </div>
   );
 }

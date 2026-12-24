@@ -1,0 +1,84 @@
+# ontology.proposal.yaml
+# Status: APPROVED by owner on 2026-12-24 via ask_question (A1-A4) before pack build.
+# Pack root: /Users/apple/business-simulation/knowledge/floorplan-to-3d/
+# Copied to ontology.yaml after approval (Rule R1).
+version: "1"
+
+interfaces:
+  sourced-document:
+    properties: [title, description, when, source_attribution]
+    sections: ["## Purpose", "## When to Use / When NOT", "## Core Knowledge Content", "## Failure Modes (Mandatory)"]
+    rules: [anchors-match-cited-claims]
+  evidence-claim:
+    properties: [title, statement, claim_type, confidence, atom_ids, evidence]
+    sections: ["## Statement", "## Evidence"]
+  frozen-source:
+    properties: [title, url, kind, publisher, captures]
+    sections: ["## Capture"]
+
+object_types:
+  concept:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  guide:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  comparison:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  decision-record:
+    implements: [sourced-document]
+    properties:
+      - {name: domain, type: string}
+  claim:
+    implements: [evidence-claim]
+    folder: claims
+    properties:
+      - {name: claim_type, type: enum, values: [FACT, FAILURE_MODE, BENCHMARK, CONTRADICTION, INFERENCE]}
+      - {name: confidence, type: enum, values: [HIGH, MEDIUM, LOW]}
+      - {name: resolution, type: string}
+  source:
+    implements: [frozen-source]
+    folder: sources
+    properties:
+      - {name: kind, type: enum, values: [official, academic, vendor, practitioner, community, first-party]}
+  entity:
+    folder: entities
+  framework:
+    folder: entities
+    properties:
+      - name: stage
+        type: enum
+        values:
+          - vectorization
+          - calibration-optimization
+          - multimodal-vlm
+          - height-and-photo
+          - bim-3d-kernel
+          - benchmark-dataset
+
+link_types:
+  - {link_type: cites, from: sourced-document, to: claim, cardinality: many-to-many}
+  - {link_type: supported-by, from: claim, to: source, cardinality: many-to-many}
+  - {link_type: contradicts, from: claim, to: claim, cardinality: many-to-many}
+  - {link_type: compares, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: depends-on, from: sourced-document, to: sourced-document, cardinality: many-to-many}
+  - {link_type: about, from: [sourced-document, claim], to: [entity, framework], cardinality: many-to-many}
+
+extra_keys: []
+
+# Rationale & Cost:
+# 1. `framework` entity type (folder: entities):
+#    - Why: Multiple modules (fundamentals, comparison, calibration guide, height guide, benchmarks,
+#      decision-record) share and link to the same frameworks/datasets (Raster-to-Vector, CubiCasa5k,
+#      Floor-SP, RoomFormer, Raster2Seq, FloorplanVLM, WAFFLE, ResPlan, FloorPlanCAD, Plan2Scene,
+#      Single View Metrology, IfcOpenShell). First-class `framework` entities prevent duplicated prose
+#      and support `about` links from both documents and claims.
+#    - Cost: Every `framework` entity must supply a valid `stage` value; `about.to` expands to `[entity, framework]`.
+# 2. `stage` enum property (6 values):
+#    - Why: Lets owners filter frameworks cleanly by pipeline stage via `query --object-type framework --where stage=...`.
+#    - Cost: Requires one enum value per framework object.
+# 3. Starter `entity` retained for standards/case studies (e.g., `49-pho-duc-chinh`, `ifc4`).

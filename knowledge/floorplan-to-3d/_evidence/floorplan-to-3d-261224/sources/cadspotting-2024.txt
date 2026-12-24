@@ -1,0 +1,133 @@
+Source-URL: https://arxiv.org/abs/2412.07377
+Fetched: 2026-12-24T10:32:23+00:00
+
+Skip to main content
+Search
+Submit
+Donate
+Log in
+Search arXiv
+Press Enter to search · Advanced search
+Computer Science > Computer Vision and Pattern Recognition
+arXiv:2412.07377 (cs)
+[Submitted on 10 Dec 2024 (v1), last revised 7 Aug 2026 (this version, v5)]
+Title:CADSpotting: Robust Panoptic Symbol Spotting on Large-Scale CAD Drawings
+Authors:Fuyi Yang, Jiazuo Mu, Yanshun Zhang, Mingqian Zhang, Junxiong Zhang, Yongjian Luo, Lan Xu, Jingyi Yu, Yujiao Shi, Yingliang Zhang
+View a PDF of the paper titled CADSpotting: Robust Panoptic Symbol Spotting on Large-Scale CAD Drawings, by Fuyi Yang and 8 other authors
+View PDF
+HTML (experimental)
+Abstract:We introduce CADSpotting, an effective method for panoptic symbol spotting in large-scale architectural CAD drawings. Existing approaches often struggle with symbol diversity, scale variations, and overlapping elements in CAD designs, and typically rely on additional features (e.g., primitive types or graphical layers) to improve performance. CADSpotting overcomes these challenges by representing primitives through densely sampled points with only coordinate attributes, using a unified 3D point cloud model for robust feature learning. To enable accurate segmentation in large drawings, we further propose a novel Sliding Window Aggregation (SWA) technique that combines weighted voting and Non-Maximum Suppression (NMS). Moreover, we introduce LS-CAD, a new large-scale dataset comprising 45 finely annotated floorplans, each covering approximately 1,000 $m^2$, significantly larger than prior benchmarks. LS-CAD will be publicly released to support future research. Experiments on FloorPlanCAD and LS-CAD demonstrate that CADSpotting significantly outperforms existing methods. We also showcase its practical value by enabling automated parametric 3D interior reconstruction directly from raw CAD inputs.
+Comments:
+16pages, 14 figures, Project web-page: this https URL
+Subjects:
+Computer Vision and Pattern Recognition (cs.CV)
+Cite as:
+arXiv:2412.07377 [cs.CV]
+(or
+arXiv:2412.07377v5 [cs.CV] for this version)
+https://doi.org/10.48550/arXiv.2412.07377
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Fuyi Yang [view email]
+[v1]
+Tue, 10 Dec 2024 10:22:17 UTC (6,699 KB)
+[v2]
+Wed, 11 Dec 2024 03:27:12 UTC (6,699 KB)
+[v3]
+Thu, 13 Mar 2025 07:41:50 UTC (30,117 KB)
+[v4]
+Fri, 19 Sep 2025 02:31:36 UTC (18,230 KB)
+[v5]
+Fri, 7 Aug 2026 07:52:00 UTC (18,230 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled CADSpotting: Robust Panoptic Symbol Spotting on Large-Scale CAD Drawings, by Fuyi Yang and 8 other authors
+View PDF
+HTML (experimental)
+TeX Source
+view license
+Additional Features
+Audio Summary
+Current browse context:
+cs.CV
+< prev
+|
+next >
+new
+|
+recent
+| 2024-12
+Change to browse by:
+cs
+References & Citations
+SciX
+Google Scholar
+Semantic Scholar
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer (What is the Explorer?)
+Connected Papers Toggle
+Connected Papers (What is Connected Papers?)
+Litmaps Toggle
+Litmaps (What is Litmaps?)
+scite.ai Toggle
+scite Smart Citations (What are Smart Citations?)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv (What is alphaXiv?)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+DagsHub Toggle
+DagsHub (What is DagsHub?)
+GotitPub Toggle
+Gotit.pub (What is GotitPub?)
+Huggingface Toggle
+Hugging Face (What is Huggingface?)
+ScienceCast Toggle
+ScienceCast (What is ScienceCast?)
+Demos
+Demos
+Replicate Toggle
+Replicate (What is Replicate?)
+Spaces Toggle
+Hugging Face Spaces (What is Spaces?)
+Spaces Toggle
+TXYZ.AI (What is TXYZ.AI?)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower (What are Influence Flowers?)
+Core recommender toggle
+CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+Which authors of this paper are endorsers? |
+Disable MathJax (What is MathJax?)
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)

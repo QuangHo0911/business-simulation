@@ -1,0 +1,36 @@
+{
+  "run_id": "floorplan-to-3d-261224",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 35,
+  "budget_total": 80,
+  "remaining_budget_calls": 45,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "raster-to-vector-ip-recovery",
+    "raster2seq-polygon-seq",
+    "floorplan-vlm-json-sft-grpo",
+    "dimension-aware-ocr-calibration",
+    "single-view-metrology-height",
+    "ifcopenshell-bim-export"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.2631578947368421,
+  "researcher_runtime": "antigravity-gemini-helium",
+  "resolutions": [
+    {
+      "atom": "a34",
+      "reason": "Scope distinction: task-specialized FloorplanVLM (SFT+GRPO on 2M plans) differs from general-purpose VLMs evaluated on AECV-Bench (0.40-0.55 symbol counting). Guarded deterministic/human-in-the-loop checks remain mandatory."
+    },
+    {
+      "atom": "a37",
+      "reason": "Legal drawing precedence: 1996 sô hồng dimensions (68.72 m² main block + ~1.35 m rear) govern 3D geometry; 2026 listing (4m x 20m) is recorded as discrepancy pending field survey."
+    }
+  ],
+  "version_applicability": "not_applicable",
+  "version_reason": "Concept and research-comparison pack covering 15+ multi-year frameworks and standards rather than pinning one software library version.",
+  "execution_applicability": "not_applicable",
+  "execution_reason": "Owner selected pure knowledge pack (A4) with no runnable reconstruction code; verification rests on frozen primary publications and local dossier evidence.",
+  "consecutive_low_delta_rounds": 0
+}

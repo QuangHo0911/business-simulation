@@ -1,0 +1,82 @@
+Source-URL: https://ec-3.org/publication/ec32026_212/
+Fetched: 2026-12-24T10:34:30+00:00
+
+Skip to content
+About
+Data Sensing & Analysis Committee​
+Modelling & Standards Committee
+Human-Data Interaction Committee
+Education Committee
+Awards Committee
+Publications
+Computing in Construction
+White Papers
+Paper and Presentation Types
+Review and Publication Process
+Publications Organising Team
+Conferences
+2027 EC³ Conference
+2026 EC³ Conference
+2025 EC³ Conference
+Summer School
+2027 EC³ Summer School
+2025 EC³ Summer School
+Awards
+Scherer Award
+Thorpe Medal
+Smith Prize
+EC³ Best Paper Award
+News & Events
+About
+Data Sensing & Analysis Committee​
+Modelling & Standards Committee
+Human-Data Interaction Committee
+Education Committee
+Awards Committee
+Publications
+Computing in Construction
+White Papers
+Paper and Presentation Types
+Review and Publication Process
+Publications Organising Team
+Conferences
+2027 EC³ Conference
+2026 EC³ Conference
+2025 EC³ Conference
+Summer School
+2027 EC³ Summer School
+2025 EC³ Summer School
+Awards
+Scherer Award
+Thorpe Medal
+Smith Prize
+EC³ Best Paper Award
+News & Events
+Contact
+Automated Dimension-Aware 2D-To-BIM Reconstruction Through Cross-Modal Text-Geometry Alignment
+Xing Liang1, Tomohiro Fukuda1, Nobuyoshi Yabuki2,3
+1 The University of Osaka, Osaka, Japan
+2 The University of Osaka, Suita, Osaka, Japan (Professor Emeritus)
+3 Tokyo City University, Tokyo, Japan
+DOI: 10.35490/EC3.2026.212
+Abstract: Digitising existing buildings supports energy-efficient retrofitting and lifecycle analysis, yet many are documented only by legacy drawings with dimensions embedded as textual annotations. Existing methods often rely on heuristic global scaling over metric fidelity. This paper presents a vision-based framework integrating optical character recognition (OCR), OCR-guided denoising, semantic segmentation, and grid-based alignment. The primary contribution is a cross-modal text–geometry alignment strategy that reconstructs a metric reference grid from annotations and links it to building geometry. A second contribution is an Industry Foundation Classes-based evaluation framework. Results demonstrate reliable recovery of absolute dimensions for dimension-aware BIM reconstruction.
+Keywords: 2D-to-BIM reconstruction, Cross-modal alignment, Dimension-aware modelling, IFC-based evaluation, Legacy building digitisation
+Download paper
+Your browser does not support iframes.
+Click here to view the PDF
+Presentation video
+Address:
+European Council for Computing in Construction
+Repelstraat 19
+9100 Sint-Niklaas
+BELGIUM
+Contact:
+info@ec-3.org
+Linkedin
+Youtube
+X-twitter
+2027 EC³ Conference
+© 2026 EC3. All rights reserved. Website by Aletso
+Privacy Policy Terms of Service Cookies Settings
+Successfully submitted
+Your submission has been received. We will review your details and contact you soon.
