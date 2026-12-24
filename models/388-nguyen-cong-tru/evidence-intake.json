@@ -1,0 +1,210 @@
+{
+  "spec_version": "1.0-draft",
+  "slug": "388-nguyen-cong-tru",
+  "status": "PAUSED_AT_GATE_3_AWAITING_APPROVAL",
+  "generated_at": "2026-12-24",
+  "address": "388 Nguyễn Công Trứ, Phường Cầu Ông Lãnh, Quận 1, TP.HCM",
+  "administrative_note": "Lưu ý: thuộc Phường Cầu Ông Lãnh (cũ), KHÔNG thuộc Phường Nguyễn Thái Bình (cũ) như yêu cầu ban đầu.",
+  "coordinates_from_source": {
+    "lat": 10.7656024,
+    "lng": 106.697654,
+    "source": "Google Maps Place ID 0x31752f56381b9feb:0x5941ad7d8490b16c (Chun Hyang / Xuân Hương Barbershop — 388 Nguyễn Công Trứ)",
+    "note_kimquang_mismatch": "Tọa độ nhúng trên kimquanggroup.vn (10.765608, 106.695465) lệch ~240 m về phía Tây so với pin Google Maps thật (10.7656024, 106.697654)."
+  },
+  "sources_verified_http_200": [
+    {
+      "portal": "manhdiaoc.vn",
+      "url": "https://manhdiaoc.vn/cho-thue-toa-nha/cho-thue-nha-mat-tien-388-nguyen-cong-tru.html",
+      "price": "120 triệu/tháng",
+      "dim_claimed": "4m x 18m",
+      "structure_claimed": "Hầm, Trệt, Lửng, 6 lầu",
+      "photos_date": "2026-12-14",
+      "note": "4 ảnh mới nhất (2 mặt tiền/sảnh/bán hầm + 2 nội thất tầng lầu). Lưu ý: tiêu đề SEO có chữ 'Xem VIDEO' nhưng trong HTML trang không nhúng video của 388 (chỉ có link kênh YouTube chung @manhdiaocban). Không nhắc 'thang máy'."
+    },
+    {
+      "portal": "bdsrichland.com",
+      "url": "https://bdsrichland.com/bat-dong-san/cho-thue-toa-nha-388-nguyen-cong-tru-quan-1-gia-thue-150-trieuthang-5134.html",
+      "price": "150 triệu/tháng",
+      "dim_claimed": "4m x 17m",
+      "structure_claimed": "Hầm, trệt, lửng, 6 lầu, sàn suốt",
+      "elevator_mentioned": false
+    },
+    {
+      "portal": "kimquanggroup.vn",
+      "url": "https://kimquanggroup.vn/cho-thue-toa-nha-388-nguyen-cong-tru-bds1250.htm",
+      "price": "110 triệu/tháng",
+      "dim_claimed": "4m x 17m",
+      "structure_claimed": "1 Hầm - 1 Trệt - 1 Lửng - 6 Lầu (1 Hầm - 8 Tầng), 1 thang máy",
+      "elevator_mentioned": true,
+      "elevator_quote": "Kết cấu: 1 Hầm - 8 Tầng | Thang máy: 1 Thang máy",
+      "ceiling_height_m": 2.7,
+      "typical_floor_area_m2": 50,
+      "total_area_m2": 400
+    },
+    {
+      "portal": "vlook.vn",
+      "url": "https://vlook.vn/van-phong-cho-thue/toa-nha-388-nct-nguyen-cong-tru-quan-1/",
+      "updated": "2026-12-17",
+      "price": "9.5 USD/m² (PQL 0$)",
+      "structure_claimed": "1 Hầm – 1 Trệt – 7 Tầng – 1 Thang máy",
+      "rentable_m2": "68 – 136 – 204 – 340 – 500 m²",
+      "elevator_mentioned": true,
+      "elevator_quote": "1 Hầm – 1 Trệt – 7 Tầng – 1 Thang máy",
+      "orientation": "Đông / Đông Nam"
+    },
+    {
+      "portal": "5real.vn / 5office.vn",
+      "url": "https://5real.vn/van-phong-cho-thue-toa-nha-388-nct-nguyen-cong-tru-quan-1",
+      "structure_claimed": "1 Hầm – 1 Trệt – 7 Tầng, 1 thang máy + 1 thang bộ, 1 WC riêng/tầng",
+      "elevator_mentioned": true,
+      "elevator_quote": "1 thang máy + 1 thang bộ; 1 WC riêng biệt mỗi tầng; Độ cao trần: 2.6m (5office.vn)",
+      "ceiling_height_m": 2.6,
+      "total_area_m2": "~500 m² (~68 m²/sàn)"
+    },
+    {
+      "portal": "meoffice.vn",
+      "url": "https://meoffice.vn/van-phong-cho-thue/toa-nha-388-nct-388-nguyen-cong-tru-quan-1/",
+      "structure_claimed": "1 Hầm – 8 Tầng nổi – 1 Thang máy, 2 WC nam nữ/tầng",
+      "elevator_mentioned": true,
+      "elevator_quote": "Kết cấu: 1 Hầm – 8 Tầng nổi – 1 Thang máy",
+      "total_area_m2": "544 m² (68 m²/sàn)",
+      "orientation": "Đông / Đông Nam / Nam"
+    }
+  ],
+  "related_unconfirmed_chothuenha": {
+    "url": "https://chothuenha.com.vn/cho-thue-nha-mat-tien-nguyen-cong-tru-quan-1-spa-vpct-77950",
+    "note": "Trùng giá 110 triệu (giống kimquanggroup.vn), trùng 4x17m và 1 hầm + 8 tầng; ghi thêm 'Thang máy đặt cuối nhà'. Tuy nhiên ghi sai số nhà '88' và 'P. Nguyễn Thái Bình', tin đã hết hạn, chưa xác nhận chắc chắn 100% cùng tòa — chỉ dùng làm giả thuyết gắn nhãn estimated_assumption nếu user duyệt."
+  },
+  "parcel_source": {
+    "portal": "thongtinquyhoach.hochiminhcity.gov.vn",
+    "screenshot_path": null,
+    "sheet_no": null,
+    "parcel_no": null,
+    "polygon_m": null,
+    "dimension_discrepancy": "4x17m (bdsrichland, kimquang, vlook 68m²/sàn) vs 4x18m (manhdiaoc) — cần ảnh ranh thửa quy hoạch để khóa 17 m hay 18 m.",
+    "status": "missing"
+  },
+  "evidence_checklist": {
+    "1_balcony_window_rhythm": {
+      "status": "found",
+      "exterior_photos": [
+        "evidence/kimquang_00_25001682331925.jpg",
+        "evidence/meoffice_02_meoffice.vn-01.jpg",
+        "evidence/meoffice_04_meoffice.vn-02.jpg",
+        "evidence/5real_00_-01-1641532692.jpg",
+        "evidence/5real_01_-02-1641532692.jpg",
+        "evidence/manhdiaoc_35021.png",
+        "evidence/bdsrichland_00_d8f33-9776.jpg"
+      ],
+      "interior_photos": [
+        "evidence/manhdiaoc_35043.png",
+        "evidence/manhdiaoc_35054.png"
+      ],
+      "visual_facade_count": "Bán hầm (phải) + Trệt nâng (trái ~10 bậc) + Lửng lùi + 5 lầu ô hốc bất đối xứng + Sân thượng lan can sắt đen.",
+      "asymmetric_bays_bottom_to_top": {
+        "L1": "Ban công rộng lệch trái (lan can sắt đen)",
+        "L2": "Ô hốc rộng lệch trái (không lan can) + Ban công hẹp lệch phải (lan can sắt đen)",
+        "L3": "Ban công rộng lệch phải (lan can sắt đen)",
+        "L4": "Ban công hẹp lệch trái (lan can sắt đen) + Ô ngang cao lệch phải (không lan can)",
+        "L5": "Ban công rộng lệch trái (lan can sắt đen)",
+        "ST": "Lan can sắt đen mép mái trước; cần kiểm tra có tầng 6 / tum lùi phía sau không."
+      },
+      "discrepancy": "Các tin ghi 'lửng + 6 lầu' (hoặc '7 tầng nổi'), còn ảnh mặt tiền thấy rõ Lửng + 5 lầu ô hốc + sân thượng (nghi có 1 tầng lùi sau hoặc tính Lửng vào tổng tầng nổi).",
+      "tag": "measured_scan_pixel"
+    },
+    "2_floor_heights_svm": {
+      "status": "found",
+      "photos": [
+        "evidence/kimquang_00_25001682331925.jpg",
+        "evidence/manhdiaoc_35032.png",
+        "evidence/manhdiaoc_35043.png"
+      ],
+      "reported_ceiling_height_m": 2.7,
+      "reference_objects": [
+        "Chiều ngang mặt tiền ~4.0 m",
+        "~10 bậc thang đá sảnh trái (~1.5–1.7 m nâng cốt)",
+        "Xe máy trong bán hầm (~1.05–1.15 m)",
+        "Điều hòa treo tường (~0.8 m rộng) & gạch nền 60×60 cm trong manhdiaoc_35043.png"
+      ],
+      "uncertainty_pct": 12,
+      "tag": "estimated_svm_facade"
+    },
+    "3_basement": {
+      "status": "found",
+      "kind": "semi_basement",
+      "photos": [
+        "evidence/manhdiaoc_35021.png",
+        "evidence/manhdiaoc_35032.png",
+        "evidence/5real_01_-02-1641532692.jpg"
+      ],
+      "notes": "Xác nhận rõ 100% là BÁN HẦM (dốc xe máy xuống ở 2/3 bên phải mặt tiền, trần hầm thấp ~2.0–2.2 m, ~10 bậc thang lên trệt bên trái).",
+      "z_base_est_m": -0.9,
+      "tag": "estimated_svm_facade"
+    },
+    "4_rear_yard_skylight": {
+      "status": "missing",
+      "satellite_photo": null,
+      "interior_photos": [],
+      "through_to_ground": null,
+      "notes": "Chưa có ảnh vệ tinh Google Maps; tuy nhiên BVE 00:57/01:00 cho thấy nguồn sáng tự nhiên trắng qua cửa kính khung nhôm cạnh lavabo — có thể là ô thông tầng/giếng trời sau hoặc ban công mặt tiền (cần kiểm chứng).",
+      "tag": null
+    },
+    "5_stair_elevator_wc_walls": {
+      "status": "found_partial_high",
+      "stair_zone": "rear (xác nhận bằng video C2Y 00:48 & 00:51 — ngay cạnh thang máy sau vách kính cuối sảnh trệt)",
+      "stair_side": "right_rear (sau cửa kính lùa 'KÉO QUA' cạnh biển 'TOILETS ←')",
+      "stair_style": "straight/u_shaped_with_white_stone_steps (thấy vế thang đá trắng đi lên sát tường bên phải cạnh hộp PCCC đỏ)",
+      "step_count_visible": "~10 bậc thang ngoài sảnh trái lên trệt + vế thang bộ đá trắng đi lên phía sau cụm thang máy",
+      "elevator_present": true,
+      "elevator_zone": "rear (XÁC NHẬN 100% bằng ảnh C2Y 00:51: cửa thang máy inox bạc, bảng LED đỏ + nút gọi tầng + hộp PCCC đỏ sát bên phải cạnh thang bộ!)",
+      "wc_per_floor": "Biển 'TOILETS ←' xác nhận vị trí WC ở cụm cuối tầng trệt (C2Y 00:48); trên tầng lầu có lavabo + buồng cửa kính mờ ngay cạnh cửa nhôm trắng (BVE 00:57/01:00). Tổng số WC/tầng còn lệch: 1 WC (5real/5office) vs 2 WC (meoffice).",
+      "partition_layout_by_floor": {
+        "ground_raised": "Sảnh lễ tân ~4 m ngang: quầy cong trái + ghế chờ 2 bên, cuối sảnh là vách kính lùa 'KÉO QUA' + biển 'TOILETS ←' dẫn vào cụm thang máy/thang bộ (C2Y 00:18, 00:42, 00:48; BVE 00:50)",
+        "mezzanine": "Phòng nhìn xuống sảnh thông tầng qua ô cửa kính bo góc trái (manhdiaoc_35032.png)",
+        "typical_upper": "Sàn trống suốt ngang ~4 m (sàn gỗ xương cá, cột âm tường, trần thạch cao có sprinkler PCCC), chia khoang dịch vụ bằng rèm vải; không có tường gạch chia phòng cố định (manhdiaoc_35043/35054, BVE 01:12)"
+      },
+      "photos": [
+        "evidence/manhdiaoc_35032.png",
+        "evidence/manhdiaoc_35043.png",
+        "evidence/manhdiaoc_35054.png",
+        "evidence/yt_frames/c2y_01_entrance_basement.png",
+        "evidence/yt_frames/c2y_02_lobby_counter.png",
+        "evidence/yt_frames/c2y_03_lobby_full_width.png",
+        "evidence/yt_frames/c2y_04_rear_stair_glass.png",
+        "evidence/yt_frames/c2y_05_elevator_exit_core.png",
+        "evidence/yt_frames/c2y_06_upper_door_to_front.png",
+        "evidence/yt_frames/bve_01_lobby_alt_angle.png",
+        "evidence/yt_frames/bve_02_wc_glass_sink.png",
+        "evidence/yt_frames/bve_03_upper_rear_door.png",
+        "evidence/yt_frames/bve_04_upper_full_floor.png"
+      ],
+      "missing_items": [
+        "Kích thước lọt lòng & số bậc chính xác 1 tầng cầu thang bộ",
+        "Xác nhận lầu 6 / tum lùi trên mái & giếng trời mái qua vệ tinh",
+        "Chốt 1 WC hay 2 WC/tầng"
+      ],
+      "tag": "measured_scan_pixel"
+    }
+  },
+  "discarded_wrong_building_photos": [
+    "5real_02_-01-1524477959.JPG (tòa QTSC 95 NCT — quảng cáo sidebar)",
+    "5real_03_-01-1530071071.jpg (tòa Wecons 128 NCT — quảng cáo sidebar)"
+  ],
+  "video_sources_walkthrough": [
+    "https://www.youtube.com/watch?v=C2Ygm0tDecU (Ho Chi Minh Barbershop Diaries, 2025-09-13)",
+    "https://www.youtube.com/watch?v=BVEOK1ENMKk (Cobi ASMR, Chun Hyang Barbershop)",
+    "https://www.youtube.com/watch?v=XpRLUnlC41A (HWG, 2024-04-08)",
+    "https://www.youtube.com/watch?v=7AB89teBvs4 (HWG)"
+  ],
+  "achievable_lod": "LoD2.5+ (khung 4×17 m, bán hầm + trệt + lửng + 5 lầu mặt tiền bất đối xứng + lầu 6 lùi sau; lõi THANG MÁY + THANG BỘ + WC cuối nhà ĐÃ XÁC NHẬN bằng video walkthrough!)",
+  "user_decisions_2026_12_24": {
+    "target_structure_locked": "1 bán hầm + 1 trệt (nâng ~10 bậc) + 1 lửng + 6 lầu (bám theo tin đăng 'hầm + trệt + lửng + 6 lầu'; lầu 6 sẽ dựng lùi sau hoặc gắn nhãn estimated_assumption vì ảnh mặt tiền chỉ lộ 5 lầu ô hốc + lan can sân thượng).",
+    "parcel_capture_status": "BLOCKED: sqhkt-qlqh.tphcm.gov.vn/api/tiles/bandoso/* đều FAIL khi mở headless trên thongtinquyhoach.hochiminhcity.gov.vn, đồng thời phép đổi VN-2000 cho (10.765608, 106.695465) rơi lệch về Cô Bắc × Chợ Cầu Muối -> chưa khóa được 17 m vs 18 m.",
+    "dimensions_locked_m": [
+      4.0,
+      17.0
+    ],
+    "labeled_area_m2": 68.0
+  },
+  "ready_to_build_3d_if_approved": true
+}

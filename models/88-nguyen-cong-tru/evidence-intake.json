@@ -1,0 +1,118 @@
+{
+  "spec_version": "1.0-draft",
+  "slug": "88-nguyen-cong-tru",
+  "status": "PAUSED_AT_GATE_3_BLOCKED_IDENTITY",
+  "generated_at": "2026-12-24",
+  "address_claimed": "88 Nguyễn Công Trứ, Phường Nguyễn Thái Bình (cũ), Quận 1, TP.HCM",
+  "primary_source": {
+    "portal": "chothuenha.com.vn",
+    "listing_id": "77950",
+    "url": "https://chothuenha.com.vn/cho-thue-nha-mat-tien-nguyen-cong-tru-quan-1-spa-vpct-77950",
+    "published_date": "2026-07-23",
+    "banner_status": "Tin đăng đã hết hạn (mâu thuẫn với ô Ngày hết hạn 03/02/2027 ở footer)",
+    "contact_note": "Mr. Đình / em Dương (0934******)",
+    "price_vnd_month": 110000000,
+    "dimensions_claimed_m": [4.0, 17.0],
+    "structure_claimed": "1 hầm + 8 tầng",
+    "elevator_claimed": "Có — đặt cuối nhà",
+    "image_urls_listed": [
+      "https://giga-images.s3.ap-southeast-1.amazonaws.com/assets/64e8bb3b25396ff00937a124/65138631af7d742192434c84.jpg",
+      "https://giga-images.s3.ap-southeast-1.amazonaws.com/assets/64e8bb3b25396ff00937a124/65138631af7d742192434c80.jpg",
+      "https://giga-images.s3.ap-southeast-1.amazonaws.com/assets/64e8bb3b25396ff00937a124/65138631af7d742192434c82.jpg",
+      "https://giga-images.s3.ap-southeast-1.amazonaws.com/assets/64e8bb3b25396ff00937a124/65138631af7d742192434c86.jpg"
+    ],
+    "image_fetch_result": "4/4 HTTP 403 Forbidden (không tải được ảnh nào)",
+    "map_embed_note": "Iframe chỉ ghim chung 'Đường Nguyễn Công Trứ, P. Nguyễn Thái Bình, Q.1' (không ghim số nhà). Tọa độ JSON-LD (10.7918417, 106.6682246) là địa chỉ công ty GIGAREAL, không phải tòa nhà."
+  },
+  "identity_conflict_check": {
+    "gate_1_result": "FAIL_IDENTITY_CONFLICT",
+    "finding_a_real_86_88": {
+      "entity": "Techcombank — PGD Pasteur",
+      "address": "86-88 Nguyễn Công Trứ, P. Nguyễn Thái Bình, Quận 1, TP.HCM",
+      "sources": [
+        "https://www.meoffice.vn/danh-sach-tong-hop-dia-chi-tru-so-phong-giao-dich-ngan-hang-techcombank"
+      ],
+      "impact": "Số 86-88 đang là phòng giao dịch ngân hàng hoạt động, không khớp dễ dàng với mô tả nhà 4x17 m đang cho thuê làm spa/VPCT."
+    },
+    "finding_b_possible_388_typo": {
+      "address": "388 Nguyễn Công Trứ, Phường Cầu Ông Lãnh, Quận 1, TP.HCM (ngoài P. Nguyễn Thái Bình cũ)",
+      "matches_spec": "4m x 17m; 1 hầm + trệt + lửng + 6 lầu (= 1 hầm + 8 tầng); 1 thang máy",
+      "sources": [
+        "https://bdsrichland.com/bat-dong-san/cho-thue-toa-nha-388-nguyen-cong-tru-quan-1-gia-thue-150-trieuthang-5134.html",
+        "https://kimquanggroup.vn/cho-thue-toa-nha-388-nguyen-cong-tru-bds1250.htm",
+        "https://vlook.vn/van-phong-cho-thue/toa-nha-388-nct-nguyen-cong-tru-quan-1/"
+      ],
+      "facade_photo_local_separate_ref": "mat-bang-cho-thue/phuong-ben-thanh/assets/nguyen-cong-tru/388-bdsrichlan-1e3a70.jpg",
+      "facade_sign_verified": "Bảng hiệu đen mặt tiền ghi 'PHƯỜNG CẦU ÔNG LÃNH, QUẬN 1'",
+      "warning": "KHÔNG tự ý gộp ảnh/thông số 388 vào hồ sơ 88 khi chưa gọi xác minh người đăng #77950."
+    }
+  },
+  "parcel_source": {
+    "portal": "thongtinquyhoach.hochiminhcity.gov.vn",
+    "screenshot_path": null,
+    "sheet_no": null,
+    "parcel_no": null,
+    "polygon_m": null,
+    "road_setback_note": null,
+    "status": "missing"
+  },
+  "evidence_checklist": {
+    "1_balcony_window_rhythm": {
+      "status": "missing",
+      "exterior_photos": [],
+      "interior_photos": [],
+      "notes": "0 ảnh mặt tiền / 0 ảnh nội thất truy cập được cho #77950 (4/4 ảnh S3 trả HTTP 403).",
+      "tag": null
+    },
+    "2_floor_heights_svm": {
+      "status": "missing",
+      "photos": [],
+      "reference_objects": [],
+      "uncertainty_pct": null,
+      "notes": "Không có ảnh mặt tiền để chạy svm_height_estimator.py; không có ảnh đứng sàn-trần bên trong.",
+      "tag": null
+    },
+    "3_basement": {
+      "status": "partial",
+      "kind": "full_basement_claimed_text_only",
+      "photos": [],
+      "z_base_est_m": null,
+      "notes": "Chỉ có chữ '1 hầm' trong mô tả tin #77950 (không ảnh dốc hầm, không ảnh trong hầm).",
+      "tag": "estimated_assumption"
+    },
+    "4_rear_yard_skylight": {
+      "status": "missing",
+      "satellite_photo": null,
+      "interior_photos": [],
+      "through_to_ground": null,
+      "notes": "Chưa khóa được đúng số nhà thực tế để chụp ảnh vệ tinh Google Maps; không có ảnh cuối nhà.",
+      "tag": null
+    },
+    "5_stair_elevator_wc_walls": {
+      "status": "partial",
+      "stair_zone": "unknown",
+      "stair_side": "unknown",
+      "stair_style": "unknown",
+      "step_count_visible": null,
+      "elevator_present": true,
+      "elevator_zone": "rear (theo chữ 'Thang máy đặt cuối nhà')",
+      "wc_per_floor": [],
+      "partition_layout_by_floor": {},
+      "photos": [],
+      "notes": "Chỉ có dữ liệu chữ 'Thang máy đặt cuối nhà'; không có thông tin vị trí cầu thang bộ, WC hay tường ngăn phòng.",
+      "tag": "estimated_assumption"
+    }
+  },
+  "ready_to_build_3d": false,
+  "blocking_reasons": [
+    "Mâu thuẫn danh tính số nhà (86-88 là Techcombank PGD Pasteur; thông số 4x17m 1 hầm 8 tầng khớp 388 NCT P. Cầu Ông Lãnh).",
+    "4/4 ảnh trên chothuenha.com.vn #77950 trả HTTP 403 Forbidden (không có ảnh mặt tiền lẫn ảnh nội thất).",
+    "Chưa có ảnh chụp ranh thửa từ thongtinquyhoach.hochiminhcity.gov.vn (số tờ / số thửa / đa giác nền).",
+    "Tin gốc có banner 'Tin đăng đã hết hạn'."
+  ],
+  "recommended_next_options": [
+    "A: Chuyển sang chạy spec với căn 388 Nguyễn Công Trứ (P. Cầu Ông Lãnh — đã có 11 ảnh trên bdsrichland.com/chothuematbangdep.com gồm ảnh mặt tiền + nội thất, vẫn chờ bạn chốt vì khác phường P. NTB cũ).",
+    "B: Gọi xác minh trực tiếp Mr. Đình / em Dương (#77950) số nhà thực tế & xin lại bộ ảnh + sơ đồ sổ hồng.",
+    "C: Chọn căn khác trong P. Nguyễn Thái Bình cũ đã có đủ ảnh gốc + số nhà xác thực (ví dụ 131 Ký Con, 106 Nguyễn Công Trứ, 10-12 Yersin, hoặc 28-30 Phó Đức Chính có sẵn 8 ảnh)."
+  ]
+}

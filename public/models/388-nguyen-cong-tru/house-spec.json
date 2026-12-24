@@ -1,0 +1,352 @@
+{
+  "project": "388 Nguyen Cong Tru, Cau Ong Lanh Ward, District 1, HCMC",
+  "source_basis": {
+    "intake_dossier": "/Users/apple/business-simulation/models/388-nguyen-cong-tru/evidence-intake.json",
+    "exterior_photos": "kimquang_00, meoffice_02, meoffice_04, manhdiaoc_35021/35032 (2026-12-14), bdsrichland_00, 5real_00/01",
+    "interior_photos": "manhdiaoc_35043/35054 (2026-12-14) + 10 HD frames from YouTube C2Ygm0tDecU & BVEOK1ENMKk (Chun Hyang Barbershop walkthroughs)",
+    "lod_level": "LoD2.5+"
+  },
+  "units": "meters",
+  "style_flags": {
+    "white_plaster_facade": true
+  },
+  "coordinate_convention": {
+    "blender_internal": "Right-handed Z-up: X = depth rear (0.00) -> front street (17.00, upper cantilever 17.65), Y = width left/south BTSC (0.00) -> right/north Thuy Son (4.00), Z = elevation relative to sidewalk (0.00)",
+    "gltf_export": "glTF 2.0 right-handed +Y up, meters (export_yup=true, export_apply=true)"
+  },
+  "global": {
+    "main_width_y": { "value": 4.00, "tag": "verified_plan", "note": "User locked 4x17 m (matches kimquang, bdsrichland, vlook 68 m2/floor)" },
+    "main_length_x": { "value": 17.00, "tag": "verified_plan", "note": "User locked 4x17 m" },
+    "labeled_area_m2": { "value": 68.00, "tag": "verified_plan" },
+    "ext_wall_thickness": { "value": 0.20, "tag": "estimated_assumption" },
+    "int_wall_thickness": { "value": 0.12, "tag": "estimated_assumption" },
+    "slab_thickness": { "value": 0.18, "tag": "estimated_assumption" },
+    "parapet_height": { "value": 0.45, "tag": "estimated_assumption" },
+    "railing_height": { "value": 0.95, "tag": "measured_scan_pixel", "note": "Black iron railings on L1-L5 & glass balustrade above semi-basement" },
+    "door_height": { "value": 2.15, "tag": "estimated_assumption" }
+  },
+  "elevator_shaft": {
+    "tag": "measured_scan_pixel",
+    "note": "Confirmed via C2Y 00:51 stainless steel elevator door right beside white-stone rear stair & red fire-box",
+    "x0": 2.50,
+    "x1": 4.30,
+    "y0": 0.22,
+    "y1": 1.85,
+    "z0": -0.80,
+    "z1": 25.00,
+    "door_y0": 0.55,
+    "door_y1": 1.50,
+    "door_levels_z": [-0.62, 1.78, 4.53, 7.28, 10.28, 13.28, 16.28, 19.28, 22.28]
+  },
+  "floors": [
+    {
+      "id": "floor_0_ban_ham",
+      "label": "Bán hầm (Semi-Basement)",
+      "floor_kind": "semi_basement",
+      "z_base": -0.80,
+      "gross_height": 2.40,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.00,
+      "front_openings": [
+        { "type": "ramp_opening", "y0": 1.38, "y1": 3.78, "z0": -0.62, "z1": 1.48, "glazing": false, "mullions": 0 }
+      ],
+      "basement_ramp": { "x0": 13.60, "x1": 17.00, "y0": 1.38, "y1": 3.78, "z0": -0.62, "z1": 0.00 },
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.10,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 14,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": []
+    },
+    {
+      "id": "floor_1_tret",
+      "label": "Tầng trệt nâng (Raised Ground Lobby)",
+      "floor_kind": "ground",
+      "z_base": 1.60,
+      "gross_height": 2.75,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.00,
+      "exterior_stair": {
+        "x0": 13.80,
+        "x1": 17.00,
+        "y0": 0.22,
+        "y1": 1.32,
+        "z0": 0.00,
+        "z1": 1.78,
+        "steps": 10,
+        "reverse": true,
+        "white_stone": true,
+        "tag": "measured_scan_pixel"
+      },
+      "front_openings": [
+        { "type": "lobby_entry", "y0": 0.22, "y1": 3.78, "z0": 1.78, "z1": 4.30, "glazing": false, "mullions": 0 }
+      ],
+      "railings": [
+        { "id": "f1_front_guard", "x0": 16.82, "x1": 16.88, "y0": 1.36, "y1": 3.76, "height": 0.95 }
+      ],
+      "partitions": [
+        { "id": "f1_glass_core", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.60, "material": "glass", "tag": "measured_scan_pixel" },
+        { "id": "f1_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 15,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "measured_scan_pixel"
+      },
+      "slab_cutouts": [
+        { "id": "f1_ramp_well", "x0": 13.60, "x1": 17.02, "y0": 1.38, "y1": 3.78 },
+        { "id": "f1_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f1_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_1b_lung",
+      "label": "Tầng lửng lùi (Mezzanine)",
+      "floor_kind": "mezzanine",
+      "z_base": 4.35,
+      "gross_height": 2.75,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 13.20,
+      "suppress_auto_parapet": true,
+      "front_signboard": {
+        "x0": 17.00,
+        "x1": 17.28,
+        "y0": 0.00,
+        "y1": 4.00,
+        "z0": 4.75,
+        "z1": 7.10
+      },
+      "front_openings": [
+        { "type": "mezz_window", "y0": 0.55, "y1": 3.45, "z0": 4.95, "z1": 6.85, "glazing": true, "mullions": 3 }
+      ],
+      "partitions": [
+        { "id": "fm_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "fm_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 15,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": [
+        { "id": "fm_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "fm_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_2_lau1",
+      "label": "Lầu 1 (Wide Balcony Left)",
+      "floor_kind": "upper",
+      "floor_finish": "herringbone",
+      "z_base": 7.10,
+      "gross_height": 3.00,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.65,
+      "front_openings": [
+        { "type": "loggia", "y0": 0.35, "y1": 2.55, "z0": 7.28, "z1": 9.45, "recess_depth": 1.15, "railing": true, "mullions": 3 }
+      ],
+      "partitions": [
+        { "id": "f2_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "f2_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 16,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": [
+        { "id": "f2_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f2_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_3_lau2",
+      "label": "Lầu 2 (Recess Left + Narrow Balcony Right)",
+      "floor_kind": "upper",
+      "floor_finish": "herringbone",
+      "z_base": 10.10,
+      "gross_height": 3.00,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.65,
+      "front_openings": [
+        { "type": "loggia", "y0": 0.35, "y1": 1.85, "z0": 11.15, "z1": 12.60, "recess_depth": 0.85, "railing": false, "mullions": 2 },
+        { "type": "loggia", "y0": 2.75, "y1": 3.65, "z0": 10.28, "z1": 12.50, "recess_depth": 1.00, "railing": true, "mullions": 1 }
+      ],
+      "partitions": [
+        { "id": "f3_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "f3_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 16,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": [
+        { "id": "f3_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f3_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_4_lau3",
+      "label": "Lầu 3 (Wide Balcony Right)",
+      "floor_kind": "upper",
+      "floor_finish": "herringbone",
+      "z_base": 13.10,
+      "gross_height": 3.00,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.65,
+      "front_openings": [
+        { "type": "loggia", "y0": 1.40, "y1": 3.65, "z0": 13.28, "z1": 15.50, "recess_depth": 1.15, "railing": true, "mullions": 3 }
+      ],
+      "partitions": [
+        { "id": "f4_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "f4_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 16,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": [
+        { "id": "f4_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f4_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_5_lau4",
+      "label": "Lầu 4 (Narrow Balcony Left + High Recess Right)",
+      "floor_kind": "upper",
+      "floor_finish": "herringbone",
+      "z_base": 16.10,
+      "gross_height": 3.00,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.65,
+      "front_openings": [
+        { "type": "loggia", "y0": 0.35, "y1": 1.25, "z0": 16.28, "z1": 18.50, "recess_depth": 1.00, "railing": true, "mullions": 1 },
+        { "type": "loggia", "y0": 2.15, "y1": 3.65, "z0": 17.20, "z1": 18.55, "recess_depth": 0.85, "railing": false, "mullions": 2 }
+      ],
+      "partitions": [
+        { "id": "f5_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "f5_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 16,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": [
+        { "id": "f5_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f5_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_6_lau5",
+      "label": "Lầu 5 (Wide Balcony Left)",
+      "floor_kind": "upper",
+      "floor_finish": "herringbone",
+      "z_base": 19.10,
+      "gross_height": 3.00,
+      "height_tag": "estimated_svm_facade",
+      "x_min": 0.00,
+      "x_max": 17.65,
+      "front_openings": [
+        { "type": "loggia", "y0": 0.35, "y1": 2.55, "z0": 19.28, "z1": 21.50, "recess_depth": 1.15, "railing": true, "mullions": 3 }
+      ],
+      "partitions": [
+        { "id": "f6_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "f6_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "stair_up": {
+        "style": "straight",
+        "x0": 0.45,
+        "x1": 4.25,
+        "y0": 2.25,
+        "y1": 3.75,
+        "steps": 16,
+        "reverse": false,
+        "white_stone": true,
+        "tag": "estimated_assumption"
+      },
+      "slab_cutouts": [
+        { "id": "f6_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f6_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    },
+    {
+      "id": "floor_7_lau6_st",
+      "label": "Lầu 6 lùi sau + Sân thượng trước (Setback per listing)",
+      "floor_kind": "upper",
+      "z_base": 22.10,
+      "gross_height": 2.90,
+      "height_tag": "estimated_assumption",
+      "x_min": 0.00,
+      "x_max": 12.20,
+      "terrace_railing": true,
+      "front_openings": [
+        { "type": "terrace_door", "y0": 0.45, "y1": 3.55, "z0": 22.28, "z1": 24.45, "glazing": true, "mullions": 3 }
+      ],
+      "partitions": [
+        { "id": "f7_core_wall", "axis": "y", "pos": 5.20, "y0": 0.20, "y1": 3.80, "door_y0": 2.25, "door_y1": 3.45, "tag": "estimated_assumption" },
+        { "id": "f7_wc_side", "axis": "x", "pos": 1.90, "x0": 0.20, "x1": 2.50, "door_x0": 1.25, "door_x1": 2.05, "tag": "estimated_assumption" }
+      ],
+      "slab_cutouts": [
+        { "id": "f7_elev_well", "x0": 2.55, "x1": 4.25, "y0": 0.28, "y1": 1.80 },
+        { "id": "f7_stair_well", "x0": 0.45, "x1": 4.30, "y0": 2.22, "y1": 3.78 }
+      ]
+    }
+  ],
+  "roof": {
+    "z_base": 25.00,
+    "x_min": 0.00,
+    "x_max": 12.20
+  }
+}

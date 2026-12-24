@@ -37,6 +37,14 @@ export const PRESET_MODELS: PresetModel[] = [
     auditUrl: `${BASE}models/49-pho-duc-chinh/audit.json`,
   },
   {
+    id: '388-nguyen-cong-tru',
+    label: '388 Nguyễn Công Trứ',
+    sublabel: '4,00 × 17,00 m · Bán hầm + trệt + lửng + 6 lầu (LoD2.5+)',
+    glbUrl: `${BASE}models/388-nguyen-cong-tru/388-nguyen-cong-tru.glb`,
+    specUrl: `${BASE}models/388-nguyen-cong-tru/house-spec.json`,
+    auditUrl: `${BASE}models/388-nguyen-cong-tru/audit.json`,
+  },
+  {
     id: 'demo-shophouse-2f',
     label: 'Nhà mẫu 2 tầng',
     sublabel: '5,00 × 12,00 m · Test pipeline chung',

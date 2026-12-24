@@ -97,6 +97,15 @@ def main():
     mat_sidewalk = make_mat("Context_Sidewalk", (0.81, 0.79, 0.75), roughness=0.88)
     mat_ghost = make_mat("Post1996_Ghost", (0.90, 0.45, 0.22), roughness=0.30, alpha=0.14)
     mat_void = make_mat("Accent_VoidEdge", (0.82, 0.35, 0.18), roughness=0.55)
+    mat_inox = make_mat("Elevator_Inox", (0.76, 0.78, 0.80), roughness=0.22, metallic=0.92)
+    mat_teal = make_mat("Sign_TealSoffit", (0.06, 0.42, 0.47), roughness=0.55)
+    mat_sign = make_mat("Sign_Charcoal", (0.20, 0.21, 0.23), roughness=0.52, metallic=0.25)
+    mat_white_stone = make_mat("Stair_WhiteStone", (0.89, 0.86, 0.80), roughness=0.35)
+    mat_wood_herr = make_mat("Floor_Herringbone", (0.58, 0.45, 0.32), roughness=0.48)
+    mat_facade_white = make_mat("Facade_WhitePlaster", (0.95, 0.95, 0.94), roughness=0.72)
+
+    is_white_facade = bool(spec.get("style_flags", {}).get("white_plaster_facade", False))
+    wall_ext_mat = mat_facade_white if is_white_facade else mat_ext
 
     def get_col(name):
         if name in bpy.data.collections:
@@ -184,6 +193,7 @@ def main():
                 add_box(f"{name}_s{i}", x0, x1, y0 + (y1 - y0) * u0, y0 + (y1 - y0) * u1, tz_bot, tz_top, col, mat_stair)
 
     floors = spec["floors"]
+    has_basement = any(fl.get("floor_kind") in ("basement", "semi_basement") for fl in floors)
     prev_front_extent = None
     for idx, f in enumerate(floors):
         fid = f["id"]
@@ -196,7 +206,8 @@ def main():
         bal_d = float(f.get("balcony_depth", 0.0))
         slab_x1 = x1 + bal_d
 
-        slab = add_box(f"{fid}_slab", x0, slab_x1, 0.0, w, zb, z_slab_top, col, mat_slab)
+        slab_mat = mat_wood_herr if f.get("floor_finish") == "herringbone" else mat_slab
+        slab = add_box(f"{fid}_slab", x0, slab_x1, 0.0, w, zb, z_slab_top, col, slab_mat)
         for cut in f.get("slab_cutouts", []):
             bool_cut(slab, cut["x0"], cut["x1"], cut["y0"], cut["y1"], zb - 0.05, z_slab_top + 0.05, f"{fid}_{cut['id']}")
             if "void" in cut["id"]:
@@ -207,10 +218,39 @@ def main():
                 add_box(f"{fid}_void_rim_e", cut["x1"] - t, cut["x1"], cut["y0"], cut["y1"], zb, z_slab_top + 0.01, col, mat_void)
 
         # Perimeter walls (start at z_slab_top -> zero z-fighting)
-        add_box(f"{fid}_wall_south", x0, x1, 0.0, wt, z_slab_top, z_wall_top, col, mat_ext)
-        add_box(f"{fid}_wall_north", x0, x1, w - wt, w, z_slab_top, z_wall_top, col, mat_ext, is_north=True)
-        rear_w = add_box(f"{fid}_wall_rear", x0, x0 + wt, wt, w - wt, z_slab_top, z_wall_top, col, mat_ext)
-        front_w = add_box(f"{fid}_wall_front", x1 - wt, x1, wt, w - wt, z_slab_top, z_wall_top, col, mat_ext)
+        add_box(f"{fid}_wall_south", x0, x1, 0.0, wt, z_slab_top, z_wall_top, col, wall_ext_mat)
+        add_box(f"{fid}_wall_north", x0, x1, w - wt, w, z_slab_top, z_wall_top, col, wall_ext_mat, is_north=True)
+        rear_w = add_box(f"{fid}_wall_rear", x0, x0 + wt, wt, w - wt, z_slab_top, z_wall_top, col, wall_ext_mat)
+        front_w = add_box(f"{fid}_wall_front", x1 - wt, x1, wt, w - wt, z_slab_top, z_wall_top, col, wall_ext_mat)
+
+        # Optional deep cantilevered recessed facade box (for asymmetric loggia bays like 388 NCT)
+        fos = f.get("front_openings")
+        if fos:
+            for bi, bop in enumerate(fos):
+                by0, by1 = float(bop["y0"]), float(bop["y1"])
+                bz0, bz1 = float(bop["z0"]), float(bop["z1"])
+                bool_cut(front_w, x1 - wt - 0.15, x1 + 0.15, by0, by1, bz0, bz1, f"{fid}_fop_{bi}")
+                recess = float(bop.get("recess_depth", 0.0))
+                if recess > 0.05:
+                    # Loggia pocket interior ceiling/floor/side cheeks behind front wall
+                    add_box(f"{fid}_loggia_bot_{bi}", x1 - recess, x1 - wt, by0, by1, max(z_slab_top, bz0 - 0.06), bz0, col, wall_ext_mat)
+                    add_box(f"{fid}_loggia_top_{bi}", x1 - recess, x1 - wt, by0, by1, bz1, min(z_wall_top, bz1 + 0.08), col, wall_ext_mat)
+                    add_box(f"{fid}_loggia_s_{bi}", x1 - recess, x1 - wt, by0 - 0.08, by0, bz0, bz1, col, wall_ext_mat)
+                    add_box(f"{fid}_loggia_n_{bi}", x1 - recess, x1 - wt, by1, by1 + 0.08, bz0, bz1, col, wall_ext_mat)
+                    add_box(f"{fid}_loggia_glass_{bi}", x1 - recess - 0.04, x1 - recess + 0.02, by0 + 0.04, by1 - 0.04, bz0 + 0.02, bz1 - 0.02, col, mat_glass)
+                elif bop.get("glazing", True):
+                    add_box(f"{fid}_fglass_{bi}", x1 - wt * 0.55, x1 - wt * 0.45, by0 + 0.02, by1 - 0.02, bz0 + 0.02, bz1 - 0.02, col, mat_glass)
+                if bop.get("railing"):
+                    add_railing(f"{fid}_bayrail_{bi}", x1 - wt * 0.45, x1 - wt * 0.15, by0 + 0.03, by1 - 0.03, bz0, min(rh, bz1 - bz0 - 0.15), col)
+                if bop.get("open_void_glass_only"):
+                    pass
+                # Mullions for glazed doors/windows
+                if bop.get("mullions", 0) > 0:
+                    mc = int(bop["mullions"])
+                    gx = (x1 - recess - 0.02) if recess > 0.05 else (x1 - wt * 0.5)
+                    for m_i in range(mc + 1):
+                        my = by0 + (by1 - by0) * (m_i / mc)
+                        add_box(f"{fid}_fmul_{bi}_{m_i}", gx - 0.03, gx + 0.03, my - 0.025, my + 0.025, bz0, bz1, col, mat_dark)
 
         ro = f.get("rear_opening")
         if ro:
@@ -231,14 +271,32 @@ def main():
                     add_box(f"{fid}_fmull_{m}", x1 - wt * 0.72, x1 - wt * 0.28, my - 0.03, my + 0.03, fo["z0"], fo["z1"], col, mat_dark)
 
         for pt in f.get("partitions", []):
+            pmat = mat_glass if pt.get("material") == "glass" else mat_int
             if pt["axis"] == "y":
-                pw = add_box(pt["id"], pt["pos"] - it / 2, pt["pos"] + it / 2, pt["y0"], pt["y1"], z_slab_top, z_wall_top, col, mat_int)
+                pw = add_box(pt["id"], pt["pos"] - it / 2, pt["pos"] + it / 2, pt["y0"], pt["y1"], z_slab_top, z_wall_top, col, pmat)
                 if pt.get("door_y0") is not None:
                     bool_cut(pw, pt["pos"] - 0.2, pt["pos"] + 0.2, pt["door_y0"], pt["door_y1"], z_slab_top - 0.02, z_slab_top + dh, f"{pt['id']}_door")
             else:
-                pw = add_box(pt["id"], pt["x0"], pt["x1"], pt["pos"] - it / 2, pt["pos"] + it / 2, z_slab_top, z_wall_top, col, mat_int)
+                pw = add_box(pt["id"], pt["x0"], pt["x1"], pt["pos"] - it / 2, pt["pos"] + it / 2, z_slab_top, z_wall_top, col, pmat)
                 if pt.get("door_x0") is not None:
                     bool_cut(pw, pt["door_x0"], pt["door_x1"], pt["pos"] - 0.2, pt["pos"] + 0.2, z_slab_top - 0.02, z_slab_top + dh, f"{pt['id']}_door")
+
+        # Optional per-floor front interior overlook railing (e.g., mezzanine)
+        for rl in f.get("railings", []):
+            add_railing(rl["id"], rl["x0"], rl["x1"], rl["y0"], rl["y1"], z_slab_top, float(rl.get("height", rh)), col)
+
+        # Optional signboard fascia box on front edge (anchored solidly with side cheeks if floor is recessed)
+        sb = f.get("front_signboard")
+        if sb:
+            sx0, sx1 = float(sb["x0"]), float(sb["x1"])
+            sy0, sy1 = float(sb["y0"]), float(sb["y1"])
+            sz0, sz1 = float(sb["z0"]), float(sb["z1"])
+            add_box(f"{fid}_sign_board", sx0, sx1, sy0, sy1, sz0 + 0.14, sz1, col, mat_sign)
+            add_box(f"{fid}_sign_soffit", sx0 - 0.55, sx1, sy0, sy1, sz0, sz0 + 0.14, col, mat_teal)
+            if x1 < sx0 - 0.05:
+                # Extend white side walls forward across double-height foyer to hold signboard
+                add_box(f"{fid}_foyer_s", x1, sx0, 0.0, wt, zb, z_wall_top, col, wall_ext_mat)
+                add_box(f"{fid}_foyer_n", x1, sx0, w - wt, w, zb, z_wall_top, col, wall_ext_mat, is_north=True)
 
         # Optional rear WC projection
         if f.get("has_rear_wc") and "rear_wc_floor1" in spec:
@@ -257,15 +315,57 @@ def main():
             add_railing(f"{fid}_bal_rail_n", x1, slab_x1, w - 0.06, w - 0.02, z_slab_top, rh, col, bars=False)
 
         # Auto terrace parapet whenever floor sets back from previous floor!
-        if prev_front_extent is not None and slab_x1 < prev_front_extent - 0.4:
-            add_box(f"{fid}_terrace_parapet_f", prev_front_extent - 0.15, prev_front_extent, 0.0, w, zb + st_t, zb + st_t + 0.90, col, mat_ext)
-            add_box(f"{fid}_terrace_parapet_s", slab_x1, prev_front_extent - 0.15, 0.0, 0.15, zb + st_t, zb + st_t + 0.90, col, mat_ext)
-            add_box(f"{fid}_terrace_parapet_n", slab_x1, prev_front_extent - 0.15, w - 0.15, w, zb + st_t, zb + st_t + 0.90, col, mat_ext, is_north=True)
+        if prev_front_extent is not None and slab_x1 < prev_front_extent - 0.4 and not f.get("suppress_auto_parapet"):
+            pm = mat_steel if f.get("terrace_railing") else wall_ext_mat
+            if f.get("terrace_railing"):
+                add_railing(f"{fid}_terrace_rail_f", prev_front_extent - 0.08, prev_front_extent, 0.02, w - 0.02, zb + st_t, rh, col)
+            else:
+                add_box(f"{fid}_terrace_parapet_f", prev_front_extent - 0.15, prev_front_extent, 0.0, w, zb + st_t, zb + st_t + 0.90, col, pm)
+                add_box(f"{fid}_terrace_parapet_s", slab_x1, prev_front_extent - 0.15, 0.0, 0.15, zb + st_t, zb + st_t + 0.90, col, pm)
+                add_box(f"{fid}_terrace_parapet_n", slab_x1, prev_front_extent - 0.15, w - 0.15, w, zb + st_t, zb + st_t + 0.90, col, pm, is_north=True)
         prev_front_extent = slab_x1
+
+        # Optional exterior entry stair (e.g., sidewalk 0.00 -> raised ground +1.60)
+        exst = f.get("exterior_stair")
+        if exst:
+            old_stair_mat = mat_stair
+            if exst.get("white_stone"):
+                mat_stair = mat_white_stone
+            build_stair(f"{fid}_ext_stair", exst["x0"], exst["x1"], exst["y0"], exst["y1"],
+                        float(exst["z0"]), float(exst["z1"]), int(exst["steps"]), col, along="x", reverse=bool(exst.get("reverse", True)))
+            mat_stair = old_stair_mat
+
+        # Optional sloped ramp down into semi-basement (wedge mesh)
+        rmp = f.get("basement_ramp")
+        if rmp:
+            rx0_, rx1_, ry0_, ry1_ = float(rmp["x0"]), float(rmp["x1"]), float(rmp["y0"]), float(rmp["y1"])
+            rz0_, rz1_ = float(rmp["z0"]), float(rmp["z1"])
+            mesh = bpy.data.meshes.new(f"{fid}_ramp")
+            bm = bmesh.new()
+            v0 = bm.verts.new((rx0_, ry0_, rz0_))
+            v1 = bm.verts.new((rx1_, ry0_, rz1_))
+            v2 = bm.verts.new((rx1_, ry1_, rz1_))
+            v3 = bm.verts.new((rx0_, ry1_, rz0_))
+            v4 = bm.verts.new((rx0_, ry0_, rz0_ - 0.16))
+            v5 = bm.verts.new((rx1_, ry0_, rz0_ - 0.16))
+            v6 = bm.verts.new((rx1_, ry1_, rz0_ - 0.16))
+            v7 = bm.verts.new((rx0_, ry1_, rz0_ - 0.16))
+            for f_vs in [(v0,v1,v2,v3), (v7,v6,v5,v4), (v0,v4,v5,v1), (v2,v6,v7,v3), (v0,v3,v7,v4), (v1,v5,v6,v2)]:
+                bm.faces.new(f_vs)
+            bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+            bm.to_mesh(mesh)
+            bm.free()
+            ro_obj = bpy.data.objects.new(f"{fid}_ramp", mesh)
+            ro_obj.data.materials.append(mat_slab)
+            col.objects.link(ro_obj)
+            arch_objs.append(ro_obj)
 
         # Stairs
         stair = f.get("stair_up")
         if stair:
+            old_stair_mat = mat_stair
+            if stair.get("white_stone"):
+                mat_stair = mat_white_stone
             z_next = z_wall_top + st_t
             if stair["style"] == "straight":
                 build_stair(f"{fid}_stair", stair["x0"], stair["x1"], stair["y0"], stair["y1"],
@@ -279,6 +379,7 @@ def main():
                 add_box(f"{fid}_stair_landing", sl["x0"], sl["x1"], ml["y0"], sl["y0"], z_land - 0.14, z_land, col, mat_stair)
                 build_stair(f"{fid}_stair_s", sl["x0"], sl["x1"], sl["y0"], sl["y1"],
                             z_land, z_next, sl["steps"], col, along="y", reverse=False)
+            mat_stair = old_stair_mat
 
     # Roof slab & parapet
     top_fl = floors[-1]
@@ -316,11 +417,34 @@ def main():
         add_box("ghost_front", gx1 - 0.06, gx1, 0.0, w, gz0, gz1, col_ghost, mat_ghost, is_arch=False, is_ghost=True)
         add_box("ghost_top", gx0, gx1, 0.0, w, gz1 - 0.06, gz1, col_ghost, mat_ghost, is_arch=False, is_ghost=True)
 
+    # Optional vertical elevator core (e.g., 388 NCT confirmed rear stainless-steel elevator)
+    elev = spec.get("elevator_shaft")
+    if isinstance(elev, dict):
+        col_el = get_col("Elevator_Core")
+        ex0, ex1, ey0, ey1 = float(elev["x0"]), float(elev["x1"]), float(elev["y0"]), float(elev["y1"])
+        ez0, ez1 = float(elev["z0"]), float(elev["z1"])
+        ew = 0.12
+        add_box("elev_wall_w", ex0, ex0 + ew, ey0, ey1, ez0, ez1, col_el, mat_int)
+        add_box("elev_wall_s", ex0 + ew, ex1, ey0, ey0 + ew, ez0, ez1, col_el, mat_int)
+        add_box("elev_wall_n", ex0 + ew, ex1, ey1 - ew, ey1, ez0, ez1, col_el, mat_int)
+        fe_wall = add_box("elev_wall_e", ex1 - ew, ex1, ey0 + ew, ey1 - ew, ez0, ez1, col_el, mat_int)
+        dy0, dy1 = float(elev["door_y0"]), float(elev["door_y1"])
+        for df in elev.get("door_levels_z", []):
+            bool_cut(fe_wall, ex1 - 0.25, ex1 + 0.1, dy0, dy1, float(df), float(df) + 2.10, f"elev_door_{df:.2f}")
+            add_box(f"elev_inox_{df:.2f}", ex1 - 0.08, ex1 - 0.03, dy0, dy1, float(df), float(df) + 2.10, col_el, mat_inox)
+        add_box("elev_cap", ex0, ex1, ey0, ey1, ez1 + st_t, ez1 + st_t + 0.18, col_el, mat_slab)
+
     # Street context
     col_ctx = get_col("Context_Street")
     add_box("ctx_sidewalk", l_main, l_main + 3.5, -3.0, w + 3.0, -0.18, 0.0, col_ctx, mat_sidewalk, is_arch=False)
     add_box("ctx_road", l_main + 3.5, l_main + 10.5, -3.0, w + 3.0, -0.28, -0.18, col_ctx, mat_street, is_arch=False)
-    add_box("ctx_ground", -3.0, l_main, -3.0, w + 3.0, -0.25, 0.0, col_ctx, mat_street, is_arch=False)
+    if not has_basement:
+        add_box("ctx_ground", -3.0, l_main, -3.0, w + 3.0, -0.25, 0.0, col_ctx, mat_street, is_arch=False)
+    else:
+        # Leave cavity open beneath building footprint so semi-basement renders cleanly!
+        add_box("ctx_ground_s", -3.0, l_main, -3.0, 0.0, -0.25, 0.0, col_ctx, mat_street, is_arch=False)
+        add_box("ctx_ground_n", -3.0, l_main, w, w + 3.0, -0.25, 0.0, col_ctx, mat_street, is_arch=False)
+        add_box("ctx_ground_r", -3.0, 0.0, 0.0, w, -0.25, 0.0, col_ctx, mat_street, is_arch=False)
 
     tmp_col = bpy.data.collections.get("_Cutters_Tmp")
     if tmp_col:
@@ -401,11 +525,11 @@ def main():
         scene.render.resolution_y = 820
         scene.render.image_settings.file_format = "PNG"
 
-        total_h = max_main.z
+        total_h = max_main.z - min(0.0, min_main.z)
         cx = 0.5 * l_main
         cy = 0.5 * w
-        cz = 0.48 * total_h
-        diag = max(l_main, total_h) * 1.95
+        cz = min_main.z + 0.48 * total_h
+        diag = max(l_main, total_h) * 1.65
 
         def shot(fname, loc, target, ortho_scale, hide_north=False, hide_ghost=False):
             for o in north_walls:
@@ -420,13 +544,15 @@ def main():
             bpy.ops.render.render(write_still=True)
             rendered.append(fname)
 
-        shot("01_exterior_3quarter.png", (l_main + 13.0, w + 18.0, total_h + 7.0), (cx, cy, cz), diag)
-        shot("02_facade_elevation.png", (l_main + 16.0, cy, cz), (cx, cy, cz), max(total_h * 1.75, w * 3.0), hide_ghost=True)
-        shot("03_cutaway_interior.png", (cx, w + 24.0, cz + 6.0), (cx, cy - 0.5, cz), diag * 0.88, hide_north=True, hide_ghost=True)
+        shot("01_exterior_3quarter.png", (l_main + 16.0, w + 20.0, cz + 8.0), (cx, cy, cz), diag * 1.1)
+        shot("02_facade_elevation.png", (l_main + 24.0, cy, cz), (cx, cy, cz), max(total_h * 1.48, w * 3.0), hide_ghost=True)
+        shot("03_cutaway_interior.png", (cx, w + 26.0, cz + 5.0), (cx, cy - 0.5, cz), diag * 1.05, hide_north=True, hide_ghost=True)
         col_roof.hide_render = True
-        shot("04_top_plan_cut.png", (cx, cy, total_h + 18.0), (cx, cy, 0.0), l_main * 1.4, hide_ghost=True)
+        shot("04_top_plan_cut.png", (cx, cy, max_main.z + 18.0), (cx, cy, 0.0), l_main * 1.4, hide_ghost=True)
         col_roof.hide_render = False
 
+    max_floor_x = max(float(f["x_max"]) for f in floors)
+    expected_x = max(l_main, max_floor_x)
     audit = {
         "project": spec.get("project"),
         "slug": slug,
@@ -448,7 +574,8 @@ def main():
             "max": [round(v, 3) for v in max_main],
             "size_xyz": [round(max_main[i] - min_main[i], 3) for i in range(3)],
         },
-        "expected_main_block_xy_m": [l_main, w],
+        "footprint_lot_xy_m": [l_main, w],
+        "expected_main_block_xy_m": [expected_x, w],
         "glb_verification": {
             "file": str(glb_path),
             "bytes": len(glb_bytes),

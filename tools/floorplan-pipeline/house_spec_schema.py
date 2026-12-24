@@ -105,8 +105,10 @@ def validate_spec(spec: dict[str, Any]) -> tuple[list[str], list[str], dict[str,
         if not all(isinstance(v, (int, float)) for v in (zb, gh, x0, x1)):
             errors.append(f"Floor {fid} missing numeric z_base/gross_height/x_min/x_max")
             continue
-        if idx == 0 and abs(zb) > TOL:
+        if idx == 0 and abs(zb) > TOL and fl.get("floor_kind") not in ("basement", "semi_basement"):
             warnings.append(f"Ground floor {fid} z_base={zb} (expected 0.00 sidewalk datum)")
+        if idx == 0 and fl.get("floor_kind") in ("basement", "semi_basement") and zb >= 0:
+            errors.append(f"Basement floor {fid} must have negative z_base, got {zb}")
         if idx > 0 and abs(zb - prev_top) > TOL:
             errors.append(f"Elevation gap/overlap at {fid}: z_base={zb:.3f} != previous top={prev_top:.3f}")
         if gh <= float(g["slab_thickness"]["value"]) + 1.8:
